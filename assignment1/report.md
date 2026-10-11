@@ -1,6 +1,6 @@
 # Assignment 1 报告：广义五子棋 AI 与 GUI
 
-学号/姓名：（待填）　日期：2026-10-11　题目：[Gomoku Game (Assignment - 1)](../作业/Gomoku%20Game%20%28Assignment%20-%201%29.pdf)
+学号：2025591030　姓名：杨西北　日期：2026-10-11　题目：[Gomoku Game (Assignment - 1)](../作业/Gomoku%20Game%20%28Assignment%20-%201%29.pdf)
 
 提交入口：`assignment1/gomoku_ai.py`（类 `GomokuAI`，仅标准库，单文件独立可加载）。
 本报告取代 2026-09-29 的旧版；更早的 B0 期报告与源码冻结在 `baselines/b0/source.zip`，未改动。
