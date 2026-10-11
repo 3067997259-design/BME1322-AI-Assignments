@@ -1,0 +1,75 @@
+{
+  "torch": "2.9.1+cu126",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "simulations_per_move": 32,
+  "cases": [
+    {
+      "case": "cuda-shared-4",
+      "cuda_graphs": true,
+      "startup_s": 9.629489200015087,
+      "collection_s": 13.762303500028793,
+      "games": 8,
+      "faults": 0,
+      "positions": 547,
+      "positions_per_s": 39.74625323434086,
+      "simulations": 17504,
+      "simulations_per_s": 1271.8801034989076,
+      "inference": {
+        "requests": 17033,
+        "batches": 10329,
+        "states": 17033,
+        "max_batch": 4,
+        "errors": 0,
+        "expired": 0,
+        "forward_s": 7.726020697213244,
+        "device": "cuda",
+        "graph_captures": 3,
+        "mean_batch": 1.6490463742859909,
+        "peak_allocated_mib": 38.44677734375
+      }
+    },
+    {
+      "case": "cuda-shared-8",
+      "cuda_graphs": true,
+      "startup_s": 16.454795599973295,
+      "collection_s": 8.241953500022646,
+      "games": 8,
+      "faults": 0,
+      "positions": 487,
+      "positions_per_s": 59.08793346124337,
+      "simulations": 15584,
+      "simulations_per_s": 1890.8138707597877,
+      "inference": {
+        "requests": 15216,
+        "batches": 4588,
+        "states": 15216,
+        "max_batch": 8,
+        "errors": 0,
+        "expired": 0,
+        "forward_s": 5.086255098285619,
+        "device": "cuda",
+        "graph_captures": 4,
+        "mean_batch": 3.3164777680906714,
+        "peak_allocated_mib": 47.34130859375
+      }
+    }
+  ],
+  "source_hashes": {
+    "actors.py": "0a6bc208aae859bc41d30d31077f8f29768865f562630835e5e966bd460a472b",
+    "checkpoints.py": "2b25040f2264100c5113bbbd81133b1812ec0e80718d23e4aff80c5e90c5a9ef",
+    "cli.py": "2b354baa1cfaa3b9fc4fdf583c21359be99d0107a91ac1642870e1de92d1ec9e",
+    "config.py": "e76ed3ce4de6d1b3b013692abb9c9f08db123dc255fa4018768918cf055b884a",
+    "coordinator.py": "428763020e3bbcc64f50f449dd857db65c0fe47841871fdd7a9dbafd8c32ad86",
+    "encoding.py": "7a92e0bcec2cf22577ccd3a2fa7f9e8b0cfbaf86807ca54b3938feffd23a0e22",
+    "evaluation.py": "572e7ec564b00101eb02522fb27ac15f98da75002a26c9a145e2165bc3fac66a",
+    "evaluator.py": "4ab6ac852d7c741426d06418b0d7c97a77b80733455d9143ccc4f5923ab52276",
+    "inference_server.py": "8ff4a5b4fb21b3b92c9931617466133df5ddcca20919924f287915e0ae325d60",
+    "learner.py": "37f5c598009ab7e1a142db609c9bc0274accb831c92d341b6d345648b3b87968",
+    "network.py": "ca93380d30930706fc47eb1cf4cda43d037a53ac23e38d4cda480de21b3e1088",
+    "opponents.py": "742e4db4f7c2e4d9aedd82bcbc41b0a5ce66991e75b48b844070216ed71d5b86",
+    "puct.py": "0a3d429469409547317ede0ffbaff49f0ea1e5698567b961bae456fc0916b44a",
+    "replay.py": "f8ba677c7500e552715c729d1c533b5b379490984caf4e5c694363f789b628c8",
+    "samples.py": "b8b58b080be368b0037c54c37abac0e21752e3b9835673bf84ee74baa91b1871",
+    "__init__.py": "b779ac9afb78537837efbcf8b77df36d4d4152620868618b11cdca77e7047f07"
+  }
+}

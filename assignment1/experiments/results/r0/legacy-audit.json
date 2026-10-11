@@ -1,0 +1,98 @@
+[
+  {
+    "file": "random_b15_k5_t5.0_g40_s20260929.json",
+    "sha256": "c2dbb1789f7111df09823da86710ee2d6bdccf7038641bce78049ad5b45b4d7b",
+    "games": 40,
+    "distinct_move_sequences": 2,
+    "replayed_winners": {
+      "1": 20,
+      "2": 20,
+      "0": 0
+    },
+    "replay_errors": [],
+    "per_impl": {
+      "impl_base": {
+        "calls": 240,
+        "mean_s": 3.3766245512508855,
+        "max_s": 4.503615900001023
+      },
+      "impl_random": {
+        "calls": 220,
+        "mean_s": 7.823818133064461e-05,
+        "max_s": 0.00019029999384656549
+      }
+    }
+  },
+  {
+    "file": "random_b9_k4_t5.0_g40_s20260929.json",
+    "sha256": "135d2729d84547932e531dbec615e26772b5fe88f38d61772889b7b885390b2e",
+    "games": 40,
+    "distinct_move_sequences": 3,
+    "replayed_winners": {
+      "1": 20,
+      "2": 20,
+      "0": 0
+    },
+    "replay_errors": [],
+    "per_impl": {
+      "impl_base": {
+        "calls": 179,
+        "mean_s": 2.514550653631297,
+        "max_s": 4.501253199996427
+      },
+      "impl_random": {
+        "calls": 159,
+        "mean_s": 4.064150937282299e-05,
+        "max_s": 0.00010880001354962587
+      }
+    }
+  },
+  {
+    "file": "self_b15_k5_t5.0_g10_s20260929.json",
+    "sha256": "040a7f3459a5466a37120b52f994a810a2d4dce034c29c91c8cf94af72664cb3",
+    "games": 10,
+    "distinct_move_sequences": 1,
+    "replayed_winners": {
+      "1": 0,
+      "2": 10,
+      "0": 0
+    },
+    "replay_errors": [],
+    "per_impl": {
+      "impl_selfA": {
+        "calls": 50,
+        "mean_s": 3.1517692920035913,
+        "max_s": 4.503657099994598
+      },
+      "impl_selfB": {
+        "calls": 50,
+        "mean_s": 3.15170717000321,
+        "max_s": 4.503539900004398
+      }
+    }
+  },
+  {
+    "file": "self_b9_k4_t5.0_g10_s20260929.json",
+    "sha256": "7aad38fba2433c71cce5926ab90f18fe3af3437b34c21a6512e29b84ec27cd22",
+    "games": 10,
+    "distinct_move_sequences": 3,
+    "replayed_winners": {
+      "1": 0,
+      "2": 10,
+      "0": 0
+    },
+    "replay_errors": [],
+    "per_impl": {
+      "impl_selfA": {
+        "calls": 76,
+        "mean_s": 2.7243468684215544,
+        "max_s": 4.502962300000945
+      },
+      "impl_selfB": {
+        "calls": 76,
+        "mean_s": 2.733262761841424,
+        "max_s": 4.5012601999915205
+      }
+    }
+  }
+]

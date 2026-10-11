@@ -1,0 +1,95 @@
+{
+  "torch": "2.9.1+cu126",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "simulations_per_move": 32,
+  "cases": [
+    {
+      "case": "cpu-local-4",
+      "startup_s": 7.317074599995976,
+      "collection_s": 16.013007499976084,
+      "games": 8,
+      "faults": 0,
+      "positions": 538,
+      "positions_per_s": 33.59768613115328,
+      "simulations": 17216,
+      "simulations_per_s": 1075.125956196905,
+      "inference": {}
+    },
+    {
+      "case": "cuda-local-4",
+      "startup_s": 6.615020700002788,
+      "collection_s": 22.021458600007463,
+      "games": 8,
+      "faults": 0,
+      "positions": 546,
+      "positions_per_s": 24.7939979779457,
+      "simulations": 17472,
+      "simulations_per_s": 793.4079352942624,
+      "inference": {}
+    },
+    {
+      "case": "cuda-shared-4",
+      "startup_s": 9.024351399973966,
+      "collection_s": 67.80944440001622,
+      "games": 8,
+      "faults": 0,
+      "positions": 519,
+      "positions_per_s": 7.653801097946702,
+      "simulations": 16608,
+      "simulations_per_s": 244.92163513429446,
+      "inference": {
+        "requests": 16196,
+        "batches": 4355,
+        "states": 16196,
+        "max_batch": 4,
+        "errors": 0,
+        "expired": 0,
+        "forward_s": 18.471008702064864,
+        "device": "cuda",
+        "mean_batch": 3.7189437428243397,
+        "peak_allocated_mib": 11.60107421875
+      }
+    },
+    {
+      "case": "cuda-shared-8",
+      "startup_s": 15.16701980002108,
+      "collection_s": 26.034569699986605,
+      "games": 8,
+      "faults": 0,
+      "positions": 493,
+      "positions_per_s": 18.936360603657437,
+      "simulations": 15776,
+      "simulations_per_s": 605.963539317038,
+      "inference": {
+        "requests": 15392,
+        "batches": 2387,
+        "states": 15392,
+        "max_batch": 8,
+        "errors": 0,
+        "expired": 0,
+        "forward_s": 11.342281999852275,
+        "device": "cuda",
+        "mean_batch": 6.448261416003351,
+        "peak_allocated_mib": 12.716796875
+      }
+    }
+  ],
+  "source_hashes": {
+    "actors.py": "0a6bc208aae859bc41d30d31077f8f29768865f562630835e5e966bd460a472b",
+    "checkpoints.py": "2b25040f2264100c5113bbbd81133b1812ec0e80718d23e4aff80c5e90c5a9ef",
+    "cli.py": "2b354baa1cfaa3b9fc4fdf583c21359be99d0107a91ac1642870e1de92d1ec9e",
+    "config.py": "2680d50923fe5c917c771e3f3f7d8938db8670618d811d5ca63613fddf9cd1e7",
+    "coordinator.py": "765ae3abcd74eadc562f01e0b2f330a9c7fbeb43cb4db05433bb393652185003",
+    "encoding.py": "7a92e0bcec2cf22577ccd3a2fa7f9e8b0cfbaf86807ca54b3938feffd23a0e22",
+    "evaluation.py": "572e7ec564b00101eb02522fb27ac15f98da75002a26c9a145e2165bc3fac66a",
+    "evaluator.py": "4ab6ac852d7c741426d06418b0d7c97a77b80733455d9143ccc4f5923ab52276",
+    "inference_server.py": "dee34f6e12c994116d8053d4fac32072fcd268e9db58cd3eb7e7a94387a2f764",
+    "learner.py": "37f5c598009ab7e1a142db609c9bc0274accb831c92d341b6d345648b3b87968",
+    "network.py": "ca93380d30930706fc47eb1cf4cda43d037a53ac23e38d4cda480de21b3e1088",
+    "opponents.py": "742e4db4f7c2e4d9aedd82bcbc41b0a5ce66991e75b48b844070216ed71d5b86",
+    "puct.py": "0a3d429469409547317ede0ffbaff49f0ea1e5698567b961bae456fc0916b44a",
+    "replay.py": "f8ba677c7500e552715c729d1c533b5b379490984caf4e5c694363f789b628c8",
+    "samples.py": "b8b58b080be368b0037c54c37abac0e21752e3b9835673bf84ee74baa91b1871",
+    "__init__.py": "b779ac9afb78537837efbcf8b77df36d4d4152620868618b11cdca77e7047f07"
+  }
+}

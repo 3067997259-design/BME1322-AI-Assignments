@@ -1,0 +1,121 @@
+[
+  {
+    "seq": 1,
+    "at": "2026-09-30T03:13:03.581793+00:00",
+    "kind": "initial_checkpoint",
+    "checkpoint_id": "ckpt-0000000-ce1c1069-2f9137ae"
+  },
+  {
+    "seq": 2,
+    "at": "2026-09-30T03:13:03.583772+00:00",
+    "kind": "setup",
+    "device": "cuda",
+    "actor_device": "cpu",
+    "resume": false,
+    "accepted": {
+      "checkpoint_id": "ckpt-0000000-ce1c1069-2f9137ae",
+      "model_sha256": "ce1c10699ea9151edb7de0fa2c2895d1d8b8650058a0dfef8457af3899867e0f",
+      "path": "assignment1\\runs\\gpu-final-preflight\\checkpoints\\ckpt-0000000-ce1c1069-2f9137ae\\model.pt",
+      "dir": "assignment1\\runs\\gpu-final-preflight\\checkpoints\\ckpt-0000000-ce1c1069-2f9137ae",
+      "update": 0,
+      "updated_at": "2026-09-30T03:13:03.579182+00:00"
+    },
+    "live": {
+      "checkpoint_id": "ckpt-0000000-ce1c1069-2f9137ae",
+      "path": "assignment1\\runs\\gpu-final-preflight\\checkpoints\\ckpt-0000000-ce1c1069-2f9137ae\\model.pt",
+      "dir": "assignment1\\runs\\gpu-final-preflight\\checkpoints\\ckpt-0000000-ce1c1069-2f9137ae",
+      "update": 0,
+      "model_sha256": "ce1c10699ea9151edb7de0fa2c2895d1d8b8650058a0dfef8457af3899867e0f"
+    }
+  },
+  {
+    "seq": 3,
+    "at": "2026-09-30T03:13:11.139515+00:00",
+    "kind": "actors_started",
+    "count": 4,
+    "device": "cpu"
+  },
+  {
+    "seq": 4,
+    "at": "2026-09-30T03:13:30.905092+00:00",
+    "kind": "samples",
+    "shards": 4,
+    "games": 8,
+    "completed": 8,
+    "requested": 8,
+    "faults": 0,
+    "truncated": 0,
+    "positions": 536
+  },
+  {
+    "seq": 5,
+    "at": "2026-09-30T03:13:31.804538+00:00",
+    "kind": "finalized",
+    "checkpoint_id": "ckpt-0000004-312f3493-ac89f391",
+    "updates": 4,
+    "positions": 536
+  },
+  {
+    "seq": 1,
+    "at": "2026-09-30T03:14:26.439993+00:00",
+    "kind": "resume_run_dir",
+    "checkpoint": "assignment1\\runs\\gpu-final-preflight\\checkpoints\\ckpt-0000004-312f3493-ac89f391"
+  },
+  {
+    "seq": 5,
+    "at": "2026-09-30T03:14:27.464476+00:00",
+    "kind": "resumed",
+    "checkpoint_id": "ckpt-0000004-312f3493-ac89f391",
+    "updates": 4
+  },
+  {
+    "seq": 6,
+    "at": "2026-09-30T03:14:27.465254+00:00",
+    "kind": "setup",
+    "device": "cuda",
+    "actor_device": "cpu",
+    "resume": true,
+    "accepted": {
+      "checkpoint_id": "ckpt-0000000-ce1c1069-2f9137ae",
+      "model_sha256": "ce1c10699ea9151edb7de0fa2c2895d1d8b8650058a0dfef8457af3899867e0f",
+      "path": "assignment1\\runs\\gpu-final-preflight\\checkpoints\\ckpt-0000000-ce1c1069-2f9137ae\\model.pt",
+      "dir": "assignment1\\runs\\gpu-final-preflight\\checkpoints\\ckpt-0000000-ce1c1069-2f9137ae",
+      "update": 0,
+      "updated_at": "2026-09-30T03:13:03.579182+00:00"
+    },
+    "live": {
+      "checkpoint_id": "ckpt-0000004-312f3493-ac89f391",
+      "path": "assignment1\\runs\\gpu-final-preflight\\checkpoints\\ckpt-0000004-312f3493-ac89f391\\model.pt",
+      "dir": "assignment1\\runs\\gpu-final-preflight\\checkpoints\\ckpt-0000004-312f3493-ac89f391",
+      "update": 4,
+      "model_sha256": "312f3493377a7dcbb543f4297e14267ceee902e7c27f53ecde3fb12562d74792"
+    }
+  },
+  {
+    "seq": 7,
+    "at": "2026-09-30T03:14:34.432756+00:00",
+    "kind": "actors_started",
+    "count": 4,
+    "device": "cpu"
+  },
+  {
+    "seq": 8,
+    "at": "2026-09-30T03:14:55.687728+00:00",
+    "kind": "samples",
+    "shards": 4,
+    "games": 8,
+    "completed": 8,
+    "requested": 8,
+    "faults": 0,
+    "truncated": 0,
+    "positions": 1138
+  },
+  {
+    "seq": 9,
+    "at": "2026-09-30T03:14:56.675007+00:00",
+    "kind": "finalized",
+    "checkpoint_id": "ckpt-0000008-9da2e9b6-446a2d69",
+    "updates": 8,
+    "positions": 1138
+  }
+]

@@ -1,0 +1,34 @@
+{"seq": 1, "at": "2026-10-04T13:51:45.408548+00:00", "kind": "initial_checkpoint", "checkpoint_id": "ckpt-0000000-247dd40c-13eca0c9"}
+{"seq": 2, "at": "2026-10-04T13:51:45.411147+00:00", "kind": "setup", "device": "cuda", "actor_device": "cuda", "resume": false, "accepted": {"checkpoint_id": "ckpt-0000000-247dd40c-13eca0c9", "model_sha256": "247dd40cdea4c79b24c04698bca3ca94e6c70db847499058c947df54c0c0706b", "path": "assignment1\\experiments\\results\\training-speed\\20261004-b4-16a\\run\\checkpoints\\ckpt-0000000-247dd40c-13eca0c9\\model.pt", "dir": "assignment1\\experiments\\results\\training-speed\\20261004-b4-16a\\run\\checkpoints\\ckpt-0000000-247dd40c-13eca0c9", "update": 0, "updated_at": "2026-10-04T13:51:45.406596+00:00"}, "live": {"checkpoint_id": "ckpt-0000000-247dd40c-13eca0c9", "path": "assignment1\\experiments\\results\\training-speed\\20261004-b4-16a\\run\\checkpoints\\ckpt-0000000-247dd40c-13eca0c9\\model.pt", "dir": "assignment1\\experiments\\results\\training-speed\\20261004-b4-16a\\run\\checkpoints\\ckpt-0000000-247dd40c-13eca0c9", "update": 0, "model_sha256": "247dd40cdea4c79b24c04698bca3ca94e6c70db847499058c947df54c0c0706b"}}
+{"seq": 3, "at": "2026-10-04T13:51:49.591967+00:00", "kind": "actors_started", "count": 16, "device": "cuda"}
+{"seq": 4, "at": "2026-10-04T13:51:58.644000+00:00", "kind": "inference", "requests": 9116, "batches": 4306, "states": 35565, "max_batch": 16, "errors": 0, "expired": 0, "forward_s": 4.172343806945719, "device": "cuda", "graph_captures": 5, "mean_batch": 8.25940548072457, "peak_allocated_mib": 56.962890625}
+{"seq": 5, "at": "2026-10-04T13:51:58.800847+00:00", "kind": "samples", "shards": 16, "games": 16, "completed": 16, "requested": 16, "faults": 0, "truncated": 0, "positions": 1169}
+{"seq": 6, "at": "2026-10-04T13:51:59.847048+00:00", "kind": "version_lag_exceeded", "lag": 5, "live": "ckpt-0000000-247dd40c-13eca0c9"}
+{"seq": 7, "at": "2026-10-04T13:51:59.893980+00:00", "kind": "live_published", "checkpoint_id": "ckpt-0000005-27f5fa19-f322e3e1", "update": 5}
+{"seq": 8, "at": "2026-10-04T13:51:59.999379+00:00", "kind": "version_lag_exceeded", "lag": 5, "live": "ckpt-0000005-27f5fa19-f322e3e1"}
+{"seq": 9, "at": "2026-10-04T13:52:00.050027+00:00", "kind": "live_published", "checkpoint_id": "ckpt-0000010-d97a32eb-751906a3", "update": 10}
+{"seq": 10, "at": "2026-10-04T13:52:00.170857+00:00", "kind": "version_lag_exceeded", "lag": 5, "live": "ckpt-0000010-d97a32eb-751906a3"}
+{"seq": 11, "at": "2026-10-04T13:52:00.212198+00:00", "kind": "live_published", "checkpoint_id": "ckpt-0000015-8ba6965f-797f2afe", "update": 15}
+{"seq": 12, "at": "2026-10-04T13:52:00.311676+00:00", "kind": "live_published", "checkpoint_id": "ckpt-0000018-d5f2bb52-49ae0ed2", "update": 18}
+{"seq": 13, "at": "2026-10-04T13:52:10.212760+00:00", "kind": "inference", "requests": 21768, "batches": 9117, "states": 85543, "max_batch": 16, "errors": 0, "expired": 0, "forward_s": 8.955033807083964, "device": "cuda", "graph_captures": 10, "mean_batch": 9.382801360096522, "peak_allocated_mib": 103.9716796875}
+{"seq": 14, "at": "2026-10-04T13:52:10.407769+00:00", "kind": "samples", "shards": 16, "games": 16, "completed": 16, "requested": 16, "faults": 0, "truncated": 0, "positions": 2771}
+{"seq": 15, "at": "2026-10-04T13:52:10.523673+00:00", "kind": "version_lag_exceeded", "lag": 5, "live": "ckpt-0000018-d5f2bb52-49ae0ed2"}
+{"seq": 16, "at": "2026-10-04T13:52:10.566614+00:00", "kind": "live_published", "checkpoint_id": "ckpt-0000023-c2546e55-2594dc86", "update": 23}
+{"seq": 17, "at": "2026-10-04T13:52:10.758449+00:00", "kind": "version_lag_exceeded", "lag": 5, "live": "ckpt-0000023-c2546e55-2594dc86"}
+{"seq": 18, "at": "2026-10-04T13:52:10.805255+00:00", "kind": "live_published", "checkpoint_id": "ckpt-0000028-45bf0b7e-999d5dd7", "update": 28}
+{"seq": 19, "at": "2026-10-04T13:52:10.941642+00:00", "kind": "version_lag_exceeded", "lag": 5, "live": "ckpt-0000028-45bf0b7e-999d5dd7"}
+{"seq": 20, "at": "2026-10-04T13:52:10.990784+00:00", "kind": "live_published", "checkpoint_id": "ckpt-0000033-675d1ab9-695be4e3", "update": 33}
+{"seq": 21, "at": "2026-10-04T13:52:11.096384+00:00", "kind": "version_lag_exceeded", "lag": 5, "live": "ckpt-0000033-675d1ab9-695be4e3"}
+{"seq": 22, "at": "2026-10-04T13:52:11.136572+00:00", "kind": "live_published", "checkpoint_id": "ckpt-0000038-e793d48c-e04066f4", "update": 38}
+{"seq": 23, "at": "2026-10-04T13:52:11.238092+00:00", "kind": "version_lag_exceeded", "lag": 5, "live": "ckpt-0000038-e793d48c-e04066f4"}
+{"seq": 24, "at": "2026-10-04T13:52:11.277122+00:00", "kind": "live_published", "checkpoint_id": "ckpt-0000043-bc6ee523-847677df", "update": 43}
+{"seq": 25, "at": "2026-10-04T13:52:22.422670+00:00", "kind": "inference", "requests": 33351, "batches": 14281, "states": 130402, "max_batch": 16, "errors": 0, "expired": 0, "forward_s": 13.974842108087614, "device": "cuda", "graph_captures": 15, "mean_batch": 9.131153280582593, "peak_allocated_mib": 150.98046875}
+{"seq": 26, "at": "2026-10-04T13:52:22.634681+00:00", "kind": "samples", "shards": 16, "games": 16, "completed": 16, "requested": 16, "faults": 0, "truncated": 0, "positions": 4255}
+{"seq": 27, "at": "2026-10-04T13:52:22.875415+00:00", "kind": "version_lag_exceeded", "lag": 5, "live": "ckpt-0000043-bc6ee523-847677df"}
+{"seq": 28, "at": "2026-10-04T13:52:22.918153+00:00", "kind": "live_published", "checkpoint_id": "ckpt-0000048-49275d4b-a6f08f38", "update": 48}
+{"seq": 29, "at": "2026-10-04T13:52:23.035844+00:00", "kind": "version_lag_exceeded", "lag": 5, "live": "ckpt-0000048-49275d4b-a6f08f38"}
+{"seq": 30, "at": "2026-10-04T13:52:23.079449+00:00", "kind": "live_published", "checkpoint_id": "ckpt-0000053-25329075-4689abcf", "update": 53}
+{"seq": 31, "at": "2026-10-04T13:52:23.187707+00:00", "kind": "version_lag_exceeded", "lag": 5, "live": "ckpt-0000053-25329075-4689abcf"}
+{"seq": 32, "at": "2026-10-04T13:52:23.238216+00:00", "kind": "live_published", "checkpoint_id": "ckpt-0000058-431c4806-1fc5fa10", "update": 58}
+{"seq": 33, "at": "2026-10-04T13:52:23.342057+00:00", "kind": "version_lag_exceeded", "lag": 5, "live": "ckpt-0000058-431c4806-1fc5fa10"}
+{"seq": 34, "at": "2026-10-04T13:52:23.386248+00:00", "kind": "live_published", "checkpoint_id": "ckpt-0000063-4b6b0c67-29354504", "update": 63}

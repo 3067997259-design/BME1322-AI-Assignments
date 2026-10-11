@@ -1,0 +1,27 @@
+{
+  "id": "B0",
+  "description": "R0 修改前的实际工作树；不推断历史实验使用相同源码",
+  "files": {
+    "__init__.py": "b65e0f9fd11bc187307675614f7a131e9752442a2c6dd6ea329dd2a9af0ce0e1",
+    "ai_runner.py": "e949b4de27c5c05099fcbc61ad341d6ce2e8b470d0d9504f0159c6809b333708",
+    "experiments/run_matches.py": "f3182d751b2dbee112cad494925580527e6e5440e225eb54e70c5135d5634fdc",
+    "gomoku_ai.py": "86d0b76540cf3db635524e27cddc9425195f0f3a562ea941401e83cdab80057e",
+    "gomoku_game.py": "1b5a3aef8dcdf440451b072a1f5f7c72996ea294a8b9dde5dae572fcaeb2a12a",
+    "gui.py": "e28f3a0435ae37304fe88d50ace742ec9255e76eb61d1fba1f6c55577ecbb6ef",
+    "main.py": "6d726648ebffddc6fa8a9e263d4faf595148a9da1c2e42f62c3be18231a7b577",
+    "PLAN.md": "e31078ff7746e9de28b117fe32ba03e5e4e2d7e25e72936eddcb79f45d3e2280",
+    "random_ai.py": "86bb8a1fecb85e8a207bc904d4bb262caf38081340890bbd7dfb46e5f83d33f0",
+    "README.md": "a5b5f3433962e9bbb803bf19800a00947e0f61f93cce47c7d1b2c18b2f54ef66",
+    "report.md": "2b16cef35e39b5e6ce5f8b7da53995a4019e50229a7c7edbb2ee97267779200a",
+    "requirements.txt": "a4d91b51405e8d4bd2a30a6de88783b6bfc633973232e13ad92a44879a6cab9b",
+    "RESEARCH_PLAN.md": "c3cfaf3e4c5e0756996c55526c8c46e01f2c921d8c8d24b9705cc6c9e203f719",
+    "tests/__init__.py": "42e8d9270918a17f911b8e770be4341064c55e8f591b833544332d87d541d7de",
+    "tests/test_protocol.py": "7bfaaa1f8070f59fac71e5da10c77d099aec617d5765ffbeead20418a5f17df9",
+    "tests/test_rules.py": "f4a2e323b584f3dcf7d57dc761bb127fa565124d8e43dc30c8f4b04f8caa47ce",
+    "tests/test_runner.py": "790d6bf7c57059ae27eccb6c99da702c56cb2333e42697fccf47bbf20925337f",
+    "tests/test_search.py": "8ed6df3aa21951c84edb20e14c29be755f53bc6888cdfb1ca5797b24786425e8",
+    "vendor/arena.py": "b719af6343b037da60f044ec1cf100133fbbc850175eac837d01ac7600130bf3",
+    "vendor/README.md": "03941f10b73d9b2cb2c4eb13499bccb390b24a9cca5bce385d01f6cbd51603b6"
+  },
+  "snapshot_sha256": "ddb0c384db1260f5a3b4b9bcb6d2823aee02d3407ca8a607cd6729e4c3e6aee8"
+}

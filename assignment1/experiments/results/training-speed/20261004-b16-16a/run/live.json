@@ -1,0 +1,7 @@
+{
+  "checkpoint_id": "ckpt-0000064-42638c62-3d2ffa90",
+  "path": "assignment1\\experiments\\results\\training-speed\\20261004-b16-16a\\run\\checkpoints\\ckpt-0000064-42638c62-3d2ffa90\\model.pt",
+  "dir": "assignment1\\experiments\\results\\training-speed\\20261004-b16-16a\\run\\checkpoints\\ckpt-0000064-42638c62-3d2ffa90",
+  "update": 64,
+  "model_sha256": "42638c628282982d43174bca95bbbfc3609b0757bf0ac54530e5c8f41d8f08e9"
+}

@@ -1,0 +1,38 @@
+{
+  "run_dir": "assignment1\\runs\\preflight-budget-20260929",
+  "device": "cpu",
+  "updates": 0,
+  "positions": 104,
+  "accepted": {
+    "checkpoint_id": "ckpt-0000000-553f74d02e",
+    "model_sha256": "553f74d02e2888842d5f6de32b31ad51608a60cb25032fb5518bc9a918814f9d",
+    "path": "assignment1\\runs\\preflight-budget-20260929\\checkpoints\\ckpt-0000000-553f74d02e\\model.pt",
+    "dir": "assignment1\\runs\\preflight-budget-20260929\\checkpoints\\ckpt-0000000-553f74d02e",
+    "update": 0,
+    "updated_at": "2026-09-29T09:58:29.401237+00:00"
+  },
+  "audit": {
+    "events": 4,
+    "total_updates": 0,
+    "total_positions": 0,
+    "total_games": 1,
+    "total_simulations": 1664,
+    "total_eval_games": 0,
+    "rollbacks": 0,
+    "promotions": 0
+  },
+  "last_checkpoint": {
+    "checkpoint_id": "ckpt-0000000-553f74d02e",
+    "update": 0,
+    "parent": null,
+    "model_sha256": "553f74d02e2888842d5f6de32b31ad51608a60cb25032fb5518bc9a918814f9d",
+    "model_file": "model.pt",
+    "created_at": "2026-09-29T09:58:29.398460+00:00",
+    "metrics": {
+      "seed_initialization": true
+    },
+    "path": "assignment1\\runs\\preflight-budget-20260929\\checkpoints\\ckpt-0000000-553f74d02e\\model.pt",
+    "dir": "assignment1\\runs\\preflight-budget-20260929\\checkpoints\\ckpt-0000000-553f74d02e"
+  },
+  "elapsed_s": 6.148786900012055
+}

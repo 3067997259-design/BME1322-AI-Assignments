@@ -1,0 +1,2018 @@
+{
+  "torch": "2.9.1+cu126",
+  "cuda": "12.6",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "source_hashes": {
+    "actors.py": "78021f424f3864496e0d30aac05262eead718ca6ba256b75f25540df3184a491",
+    "checkpoints.py": "128f7b2970b5cb98133a2a1c1eebb3dd23dc22dd865b7e86392737242c52c3f2",
+    "cli.py": "911b09d828e4a166c8a1059cafe56dea840bdbd5548cd442a7f1c0ce50c15eea",
+    "config.py": "2a3629d93512e82345d4a34a8f130c3317cd276aa52ab6f0fc74920daf5dc9cc",
+    "coordinator.py": "90ed40ea1af3d994b2b273adbf956e1a3a0b598fb723c2ce8417469eb96f5078",
+    "encoding.py": "7a92e0bcec2cf22577ccd3a2fa7f9e8b0cfbaf86807ca54b3938feffd23a0e22",
+    "evaluation.py": "838b34ec95af5da127e98c347ae25718348685fffcd0ca0b687c94c3a86df8ae",
+    "evaluator.py": "fcf58f9443bab9758ac612f6faea08341cab5fefdd02319f26dab8acf6540c33",
+    "learner.py": "37f5c598009ab7e1a142db609c9bc0274accb831c92d341b6d345648b3b87968",
+    "network.py": "ca93380d30930706fc47eb1cf4cda43d037a53ac23e38d4cda480de21b3e1088",
+    "opponents.py": "742e4db4f7c2e4d9aedd82bcbc41b0a5ce66991e75b48b844070216ed71d5b86",
+    "puct.py": "b6ef866a7888b324308ef3c47a999c8a0ba975a6684fcee00e60d25b6e297f93",
+    "replay.py": "8ec1aa98a9c6f8807bebb580d470fa1988d526256d3dfc55f2209fa287047cb7",
+    "samples.py": "b8b58b080be368b0037c54c37abac0e21752e3b9835673bf84ee74baa91b1871",
+    "__init__.py": "b779ac9afb78537837efbcf8b77df36d4d4152620868618b11cdca77e7047f07"
+  },
+  "measurements": [
+    {
+      "device": "cpu",
+      "threads": 1,
+      "network": {
+        "channels": 64,
+        "blocks": 4,
+        "groups": 8,
+        "value_hidden": 128
+      },
+      "inference": [
+        {
+          "batch": 1,
+          "median_ms": 2.4074999964796007,
+          "positions_per_s": 415.36864027508346
+        },
+        {
+          "batch": 8,
+          "median_ms": 13.658699986990541,
+          "positions_per_s": 585.7072787029318
+        },
+        {
+          "batch": 32,
+          "median_ms": 54.58369999541901,
+          "positions_per_s": 586.2556038283523
+        }
+      ],
+      "search": [
+        {
+          "n": 5,
+          "k": 3,
+          "mode": "cold",
+          "simulations": [
+            64,
+            64,
+            64
+          ],
+          "median_ms": 197.54140000441112,
+          "simulations_per_s": 315.9270162519464,
+          "new_network_states": 195,
+          "cache_hits": 0
+        },
+        {
+          "n": 5,
+          "k": 3,
+          "mode": "warm-repeat",
+          "simulations": [
+            64,
+            64,
+            64
+          ],
+          "median_ms": 8.375299978069961,
+          "simulations_per_s": 7312.25222189778,
+          "new_network_states": 0,
+          "cache_hits": 195
+        },
+        {
+          "n": 15,
+          "k": 5,
+          "mode": "cold",
+          "simulations": [
+            64,
+            64,
+            64
+          ],
+          "median_ms": 247.44629999622703,
+          "simulations_per_s": 257.8800140657929,
+          "new_network_states": 195,
+          "cache_hits": 0
+        },
+        {
+          "n": 15,
+          "k": 5,
+          "mode": "warm-repeat",
+          "simulations": [
+            64,
+            64,
+            64
+          ],
+          "median_ms": 47.090400010347366,
+          "simulations_per_s": 1357.2213723019634,
+          "new_network_states": 0,
+          "cache_hits": 195
+        }
+      ],
+      "learner": {
+        "batch": 32,
+        "positions_per_s": 188.83376384563184,
+        "last_metrics": {
+          "loss": 5.423678874969482,
+          "policy_loss": 5.4199604988098145,
+          "value_loss": 0.0037183829117566347,
+          "grad_norm": 2.198279619216919,
+          "policy_positions": 32,
+          "value_positions": 32,
+          "update": 6
+        },
+        "synthetic_states": true
+      }
+    },
+    {
+      "device": "cpu",
+      "threads": 4,
+      "network": {
+        "channels": 64,
+        "blocks": 4,
+        "groups": 8,
+        "value_hidden": 128
+      },
+      "inference": [
+        {
+          "batch": 1,
+          "median_ms": 1.3976000191178173,
+          "positions_per_s": 715.5122970241605
+        },
+        {
+          "batch": 8,
+          "median_ms": 6.225899996934459,
+          "positions_per_s": 1284.9547862861725
+        },
+        {
+          "batch": 32,
+          "median_ms": 21.18539999355562,
+          "positions_per_s": 1510.474194951904
+        }
+      ],
+      "search": [
+        {
+          "n": 5,
+          "k": 3,
+          "mode": "cold",
+          "simulations": [
+            64,
+            64,
+            64
+          ],
+          "median_ms": 127.44599999859929,
+          "simulations_per_s": 504.27067355526225,
+          "new_network_states": 195,
+          "cache_hits": 0
+        },
+        {
+          "n": 5,
+          "k": 3,
+          "mode": "warm-repeat",
+          "simulations": [
+            64,
+            64,
+            64
+          ],
+          "median_ms": 9.934400004567578,
+          "simulations_per_s": 6544.524927846706,
+          "new_network_states": 0,
+          "cache_hits": 195
+        },
+        {
+          "n": 15,
+          "k": 5,
+          "mode": "cold",
+          "simulations": [
+            64,
+            64,
+            64
+          ],
+          "median_ms": 175.235500006238,
+          "simulations_per_s": 356.42265267265674,
+          "new_network_states": 195,
+          "cache_hits": 0
+        },
+        {
+          "n": 15,
+          "k": 5,
+          "mode": "warm-repeat",
+          "simulations": [
+            64,
+            64,
+            64
+          ],
+          "median_ms": 56.72949997824617,
+          "simulations_per_s": 1133.5311503007654,
+          "new_network_states": 0,
+          "cache_hits": 195
+        }
+      ],
+      "learner": {
+        "batch": 32,
+        "positions_per_s": 507.30149524474604,
+        "last_metrics": {
+          "loss": 5.423679351806641,
+          "policy_loss": 5.419960975646973,
+          "value_loss": 0.003718392224982381,
+          "grad_norm": 2.198282241821289,
+          "policy_positions": 32,
+          "value_positions": 32,
+          "update": 6
+        },
+        "synthetic_states": true
+      }
+    },
+    {
+      "device": "cuda",
+      "threads": 1,
+      "network": {
+        "channels": 64,
+        "blocks": 4,
+        "groups": 8,
+        "value_hidden": 128
+      },
+      "inference": [
+        {
+          "batch": 1,
+          "median_ms": 2.5968000118155032,
+          "positions_per_s": 385.0893389748828
+        },
+        {
+          "batch": 8,
+          "median_ms": 4.573399986838922,
+          "positions_per_s": 1749.2456428525732
+        },
+        {
+          "batch": 32,
+          "median_ms": 5.640799994580448,
+          "positions_per_s": 5672.954196345354
+        }
+      ],
+      "search": [
+        {
+          "n": 5,
+          "k": 3,
+          "mode": "cold",
+          "simulations": [
+            64,
+            64,
+            64
+          ],
+          "median_ms": 227.4446000228636,
+          "simulations_per_s": 293.37853806793356,
+          "new_network_states": 195,
+          "cache_hits": 0
+        },
+        {
+          "n": 5,
+          "k": 3,
+          "mode": "warm-repeat",
+          "simulations": [
+            64,
+            64,
+            64
+          ],
+          "median_ms": 9.120600007008761,
+          "simulations_per_s": 7092.565362035552,
+          "new_network_states": 0,
+          "cache_hits": 195
+        },
+        {
+          "n": 15,
+          "k": 5,
+          "mode": "cold",
+          "simulations": [
+            64,
+            64,
+            64
+          ],
+          "median_ms": 230.88009998900816,
+          "simulations_per_s": 283.1751903116012,
+          "new_network_states": 195,
+          "cache_hits": 0
+        },
+        {
+          "n": 15,
+          "k": 5,
+          "mode": "warm-repeat",
+          "simulations": [
+            64,
+            64,
+            64
+          ],
+          "median_ms": 49.09099999349564,
+          "simulations_per_s": 1300.3496042439365,
+          "new_network_states": 0,
+          "cache_hits": 195
+        }
+      ],
+      "learner": {
+        "batch": 32,
+        "positions_per_s": 2659.7911060136685,
+        "last_metrics": {
+          "loss": 5.419474124908447,
+          "policy_loss": 5.417880058288574,
+          "value_loss": 0.0015940676676109433,
+          "grad_norm": 1.4525436162948608,
+          "policy_positions": 32,
+          "value_positions": 32,
+          "update": 6
+        },
+        "synthetic_states": true
+      },
+      "peak_allocated_mib": 60.37353515625
+    }
+  ],
+  "trajectory": [
+    {
+      "device": "cpu",
+      "threads": 1,
+      "n": 15,
+      "k": 5,
+      "simulations_per_move": 16,
+      "moves": 92,
+      "elapsed_s": 4.5639751000271644,
+      "winner": 2,
+      "completed": true,
+      "positions_per_s": 20.15786633004471,
+      "history": [
+        {
+          "player": 1,
+          "move": [
+            13,
+            6
+          ],
+          "simulations": 16,
+          "seconds": 0.05966140000964515
+        },
+        {
+          "player": 2,
+          "move": [
+            3,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.05692959998850711
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            2
+          ],
+          "simulations": 16,
+          "seconds": 0.055470699997385964
+        },
+        {
+          "player": 2,
+          "move": [
+            12,
+            5
+          ],
+          "simulations": 16,
+          "seconds": 0.05664280001656152
+        },
+        {
+          "player": 1,
+          "move": [
+            11,
+            4
+          ],
+          "simulations": 16,
+          "seconds": 0.0542307999858167
+        },
+        {
+          "player": 2,
+          "move": [
+            11,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.05464759998722002
+        },
+        {
+          "player": 1,
+          "move": [
+            1,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.05262030000449158
+        },
+        {
+          "player": 2,
+          "move": [
+            4,
+            11
+          ],
+          "simulations": 16,
+          "seconds": 0.05828090000431985
+        },
+        {
+          "player": 1,
+          "move": [
+            13,
+            13
+          ],
+          "simulations": 16,
+          "seconds": 0.05038770000101067
+        },
+        {
+          "player": 2,
+          "move": [
+            8,
+            3
+          ],
+          "simulations": 16,
+          "seconds": 0.06194760001380928
+        },
+        {
+          "player": 1,
+          "move": [
+            3,
+            10
+          ],
+          "simulations": 16,
+          "seconds": 0.040820599999278784
+        },
+        {
+          "player": 2,
+          "move": [
+            10,
+            2
+          ],
+          "simulations": 16,
+          "seconds": 0.059675299999071285
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            5
+          ],
+          "simulations": 16,
+          "seconds": 0.038303200009977445
+        },
+        {
+          "player": 2,
+          "move": [
+            2,
+            5
+          ],
+          "simulations": 16,
+          "seconds": 0.057817599998088554
+        },
+        {
+          "player": 1,
+          "move": [
+            12,
+            7
+          ],
+          "simulations": 16,
+          "seconds": 0.04260970000177622
+        },
+        {
+          "player": 2,
+          "move": [
+            10,
+            4
+          ],
+          "simulations": 16,
+          "seconds": 0.05495170000358485
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.05267199999070726
+        },
+        {
+          "player": 2,
+          "move": [
+            11,
+            6
+          ],
+          "simulations": 16,
+          "seconds": 0.05815409999922849
+        },
+        {
+          "player": 1,
+          "move": [
+            3,
+            5
+          ],
+          "simulations": 16,
+          "seconds": 0.05165469998610206
+        },
+        {
+          "player": 2,
+          "move": [
+            12,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.05499880001298152
+        },
+        {
+          "player": 1,
+          "move": [
+            14,
+            0
+          ],
+          "simulations": 16,
+          "seconds": 0.04974770001717843
+        },
+        {
+          "player": 2,
+          "move": [
+            12,
+            6
+          ],
+          "simulations": 16,
+          "seconds": 0.05463669999153353
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            10
+          ],
+          "simulations": 16,
+          "seconds": 0.05144119999022223
+        },
+        {
+          "player": 2,
+          "move": [
+            7,
+            3
+          ],
+          "simulations": 16,
+          "seconds": 0.05877850000979379
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            3
+          ],
+          "simulations": 16,
+          "seconds": 0.049996099987765774
+        },
+        {
+          "player": 2,
+          "move": [
+            10,
+            7
+          ],
+          "simulations": 16,
+          "seconds": 0.05341170000610873
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.050073099992005154
+        },
+        {
+          "player": 2,
+          "move": [
+            12,
+            1
+          ],
+          "simulations": 16,
+          "seconds": 0.05259659999865107
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            3
+          ],
+          "simulations": 16,
+          "seconds": 0.05382030000328086
+        },
+        {
+          "player": 2,
+          "move": [
+            2,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.05644919999758713
+        },
+        {
+          "player": 1,
+          "move": [
+            12,
+            8
+          ],
+          "simulations": 16,
+          "seconds": 0.04757019999669865
+        },
+        {
+          "player": 2,
+          "move": [
+            3,
+            7
+          ],
+          "simulations": 16,
+          "seconds": 0.05643570001120679
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            11
+          ],
+          "simulations": 16,
+          "seconds": 0.050096899998607114
+        },
+        {
+          "player": 2,
+          "move": [
+            5,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.05318109999643639
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            0
+          ],
+          "simulations": 16,
+          "seconds": 0.050815299997339025
+        },
+        {
+          "player": 2,
+          "move": [
+            12,
+            10
+          ],
+          "simulations": 16,
+          "seconds": 0.05153450000216253
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.054357699991669506
+        },
+        {
+          "player": 2,
+          "move": [
+            8,
+            8
+          ],
+          "simulations": 16,
+          "seconds": 0.05276159997447394
+        },
+        {
+          "player": 1,
+          "move": [
+            11,
+            11
+          ],
+          "simulations": 16,
+          "seconds": 0.056009599997196347
+        },
+        {
+          "player": 2,
+          "move": [
+            8,
+            2
+          ],
+          "simulations": 16,
+          "seconds": 0.06418509999639355
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            4
+          ],
+          "simulations": 16,
+          "seconds": 0.04850149998674169
+        },
+        {
+          "player": 2,
+          "move": [
+            8,
+            6
+          ],
+          "simulations": 16,
+          "seconds": 0.053692399989813566
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            7
+          ],
+          "simulations": 16,
+          "seconds": 0.0491240999836009
+        },
+        {
+          "player": 2,
+          "move": [
+            9,
+            8
+          ],
+          "simulations": 16,
+          "seconds": 0.05205479997675866
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            9
+          ],
+          "simulations": 16,
+          "seconds": 0.048671299999114126
+        },
+        {
+          "player": 2,
+          "move": [
+            3,
+            6
+          ],
+          "simulations": 16,
+          "seconds": 0.054928099998505786
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            2
+          ],
+          "simulations": 16,
+          "seconds": 0.05057900000247173
+        },
+        {
+          "player": 2,
+          "move": [
+            14,
+            14
+          ],
+          "simulations": 16,
+          "seconds": 0.05762740000500344
+        },
+        {
+          "player": 1,
+          "move": [
+            2,
+            6
+          ],
+          "simulations": 16,
+          "seconds": 0.03563080000458285
+        },
+        {
+          "player": 2,
+          "move": [
+            7,
+            13
+          ],
+          "simulations": 16,
+          "seconds": 0.05638140000519343
+        },
+        {
+          "player": 1,
+          "move": [
+            3,
+            8
+          ],
+          "simulations": 16,
+          "seconds": 0.04000129998894408
+        },
+        {
+          "player": 2,
+          "move": [
+            8,
+            7
+          ],
+          "simulations": 16,
+          "seconds": 0.06466429997817613
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            8
+          ],
+          "simulations": 16,
+          "seconds": 0.03948060001130216
+        },
+        {
+          "player": 2,
+          "move": [
+            1,
+            7
+          ],
+          "simulations": 16,
+          "seconds": 0.058399500005180016
+        },
+        {
+          "player": 1,
+          "move": [
+            12,
+            9
+          ],
+          "simulations": 16,
+          "seconds": 0.035665800009155646
+        },
+        {
+          "player": 2,
+          "move": [
+            7,
+            7
+          ],
+          "simulations": 16,
+          "seconds": 0.059660700004315004
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            6
+          ],
+          "simulations": 16,
+          "seconds": 0.03531649999786168
+        },
+        {
+          "player": 2,
+          "move": [
+            6,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.061041300010401756
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            6
+          ],
+          "simulations": 16,
+          "seconds": 0.032141000003321096
+        },
+        {
+          "player": 2,
+          "move": [
+            1,
+            9
+          ],
+          "simulations": 16,
+          "seconds": 0.05905989999882877
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            10
+          ],
+          "simulations": 16,
+          "seconds": 0.03437939999275841
+        },
+        {
+          "player": 2,
+          "move": [
+            1,
+            6
+          ],
+          "simulations": 16,
+          "seconds": 0.05667130000074394
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            13
+          ],
+          "simulations": 16,
+          "seconds": 0.04461270000319928
+        },
+        {
+          "player": 2,
+          "move": [
+            3,
+            11
+          ],
+          "simulations": 16,
+          "seconds": 0.05637659999774769
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            3
+          ],
+          "simulations": 16,
+          "seconds": 0.044013399980030954
+        },
+        {
+          "player": 2,
+          "move": [
+            3,
+            13
+          ],
+          "simulations": 16,
+          "seconds": 0.057525499985786155
+        },
+        {
+          "player": 1,
+          "move": [
+            12,
+            14
+          ],
+          "simulations": 16,
+          "seconds": 0.035086599993519485
+        },
+        {
+          "player": 2,
+          "move": [
+            14,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.058362599986139685
+        },
+        {
+          "player": 1,
+          "move": [
+            12,
+            3
+          ],
+          "simulations": 16,
+          "seconds": 0.03401149998535402
+        },
+        {
+          "player": 2,
+          "move": [
+            3,
+            0
+          ],
+          "simulations": 16,
+          "seconds": 0.05761079999501817
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            0
+          ],
+          "simulations": 16,
+          "seconds": 0.0329881000216119
+        },
+        {
+          "player": 2,
+          "move": [
+            3,
+            1
+          ],
+          "simulations": 16,
+          "seconds": 0.05831619998207316
+        },
+        {
+          "player": 1,
+          "move": [
+            13,
+            14
+          ],
+          "simulations": 16,
+          "seconds": 0.03973819999373518
+        },
+        {
+          "player": 2,
+          "move": [
+            3,
+            2
+          ],
+          "simulations": 16,
+          "seconds": 0.061712499998975545
+        },
+        {
+          "player": 1,
+          "move": [
+            12,
+            4
+          ],
+          "simulations": 16,
+          "seconds": 0.030804500012891367
+        },
+        {
+          "player": 2,
+          "move": [
+            7,
+            0
+          ],
+          "simulations": 16,
+          "seconds": 0.055923799984157085
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.03018449997762218
+        },
+        {
+          "player": 2,
+          "move": [
+            9,
+            5
+          ],
+          "simulations": 16,
+          "seconds": 0.056575900001917034
+        },
+        {
+          "player": 1,
+          "move": [
+            3,
+            14
+          ],
+          "simulations": 16,
+          "seconds": 0.0317207999760285
+        },
+        {
+          "player": 2,
+          "move": [
+            0,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.05775870001525618
+        },
+        {
+          "player": 1,
+          "move": [
+            14,
+            5
+          ],
+          "simulations": 16,
+          "seconds": 0.031019699992612004
+        },
+        {
+          "player": 2,
+          "move": [
+            4,
+            1
+          ],
+          "simulations": 16,
+          "seconds": 0.05306819998077117
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            13
+          ],
+          "simulations": 16,
+          "seconds": 0.030372400011401623
+        },
+        {
+          "player": 2,
+          "move": [
+            5,
+            2
+          ],
+          "simulations": 16,
+          "seconds": 0.05463569998391904
+        },
+        {
+          "player": 1,
+          "move": [
+            3,
+            4
+          ],
+          "simulations": 16,
+          "seconds": 0.035101600020425394
+        },
+        {
+          "player": 2,
+          "move": [
+            6,
+            14
+          ],
+          "simulations": 16,
+          "seconds": 0.056125400005839765
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            3
+          ],
+          "simulations": 16,
+          "seconds": 0.03310679999412969
+        },
+        {
+          "player": 2,
+          "move": [
+            11,
+            5
+          ],
+          "simulations": 16,
+          "seconds": 0.05206390001694672
+        },
+        {
+          "player": 1,
+          "move": [
+            12,
+            2
+          ],
+          "simulations": 16,
+          "seconds": 0.03123970000888221
+        },
+        {
+          "player": 2,
+          "move": [
+            0,
+            5
+          ],
+          "simulations": 16,
+          "seconds": 0.053480600006878376
+        },
+        {
+          "player": 1,
+          "move": [
+            14,
+            1
+          ],
+          "simulations": 16,
+          "seconds": 0.03264290001243353
+        },
+        {
+          "player": 2,
+          "move": [
+            6,
+            8
+          ],
+          "simulations": 16,
+          "seconds": 0.023473999986890703
+        }
+      ],
+      "evaluator_stats": {
+        "batches": 1275,
+        "states": 1275,
+        "cache_hits": 274
+      }
+    },
+    {
+      "device": "cuda",
+      "threads": 1,
+      "n": 15,
+      "k": 5,
+      "simulations_per_move": 16,
+      "moves": 92,
+      "elapsed_s": 4.443490200006636,
+      "winner": 2,
+      "completed": true,
+      "positions_per_s": 20.70444534790751,
+      "history": [
+        {
+          "player": 1,
+          "move": [
+            13,
+            6
+          ],
+          "simulations": 16,
+          "seconds": 0.06483570000273176
+        },
+        {
+          "player": 2,
+          "move": [
+            3,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.04896210000151768
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            2
+          ],
+          "simulations": 16,
+          "seconds": 0.052895300003001466
+        },
+        {
+          "player": 2,
+          "move": [
+            12,
+            5
+          ],
+          "simulations": 16,
+          "seconds": 0.05350319997523911
+        },
+        {
+          "player": 1,
+          "move": [
+            11,
+            4
+          ],
+          "simulations": 16,
+          "seconds": 0.048881900002015755
+        },
+        {
+          "player": 2,
+          "move": [
+            11,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.05560339998919517
+        },
+        {
+          "player": 1,
+          "move": [
+            1,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.04406869999365881
+        },
+        {
+          "player": 2,
+          "move": [
+            4,
+            11
+          ],
+          "simulations": 16,
+          "seconds": 0.05158630001824349
+        },
+        {
+          "player": 1,
+          "move": [
+            13,
+            13
+          ],
+          "simulations": 16,
+          "seconds": 0.04660729999886826
+        },
+        {
+          "player": 2,
+          "move": [
+            8,
+            3
+          ],
+          "simulations": 16,
+          "seconds": 0.05727389999083243
+        },
+        {
+          "player": 1,
+          "move": [
+            3,
+            10
+          ],
+          "simulations": 16,
+          "seconds": 0.04143879999173805
+        },
+        {
+          "player": 2,
+          "move": [
+            10,
+            2
+          ],
+          "simulations": 16,
+          "seconds": 0.054129900003317744
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            5
+          ],
+          "simulations": 16,
+          "seconds": 0.031154399999650195
+        },
+        {
+          "player": 2,
+          "move": [
+            2,
+            5
+          ],
+          "simulations": 16,
+          "seconds": 0.053347199980635196
+        },
+        {
+          "player": 1,
+          "move": [
+            12,
+            7
+          ],
+          "simulations": 16,
+          "seconds": 0.04136309999739751
+        },
+        {
+          "player": 2,
+          "move": [
+            10,
+            4
+          ],
+          "simulations": 16,
+          "seconds": 0.04883099999278784
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.04592490001232363
+        },
+        {
+          "player": 2,
+          "move": [
+            11,
+            6
+          ],
+          "simulations": 16,
+          "seconds": 0.04599340001004748
+        },
+        {
+          "player": 1,
+          "move": [
+            3,
+            5
+          ],
+          "simulations": 16,
+          "seconds": 0.05044699998688884
+        },
+        {
+          "player": 2,
+          "move": [
+            12,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.05658109998330474
+        },
+        {
+          "player": 1,
+          "move": [
+            14,
+            0
+          ],
+          "simulations": 16,
+          "seconds": 0.053882400010479614
+        },
+        {
+          "player": 2,
+          "move": [
+            12,
+            6
+          ],
+          "simulations": 16,
+          "seconds": 0.06135290002566762
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            10
+          ],
+          "simulations": 16,
+          "seconds": 0.046385199995711446
+        },
+        {
+          "player": 2,
+          "move": [
+            7,
+            3
+          ],
+          "simulations": 16,
+          "seconds": 0.06091870000818744
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            3
+          ],
+          "simulations": 16,
+          "seconds": 0.044235599983949214
+        },
+        {
+          "player": 2,
+          "move": [
+            10,
+            7
+          ],
+          "simulations": 16,
+          "seconds": 0.06465419998858124
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.047814999998081475
+        },
+        {
+          "player": 2,
+          "move": [
+            12,
+            1
+          ],
+          "simulations": 16,
+          "seconds": 0.04587619999074377
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            3
+          ],
+          "simulations": 16,
+          "seconds": 0.05228439997881651
+        },
+        {
+          "player": 2,
+          "move": [
+            2,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.04583780001848936
+        },
+        {
+          "player": 1,
+          "move": [
+            12,
+            8
+          ],
+          "simulations": 16,
+          "seconds": 0.04033379998872988
+        },
+        {
+          "player": 2,
+          "move": [
+            3,
+            7
+          ],
+          "simulations": 16,
+          "seconds": 0.04975040000863373
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            11
+          ],
+          "simulations": 16,
+          "seconds": 0.052732600015588105
+        },
+        {
+          "player": 2,
+          "move": [
+            5,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.05160849998355843
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            0
+          ],
+          "simulations": 16,
+          "seconds": 0.04915800000890158
+        },
+        {
+          "player": 2,
+          "move": [
+            12,
+            10
+          ],
+          "simulations": 16,
+          "seconds": 0.053757999994559214
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.05774659998132847
+        },
+        {
+          "player": 2,
+          "move": [
+            8,
+            8
+          ],
+          "simulations": 16,
+          "seconds": 0.050065900024492294
+        },
+        {
+          "player": 1,
+          "move": [
+            11,
+            11
+          ],
+          "simulations": 16,
+          "seconds": 0.04319749999558553
+        },
+        {
+          "player": 2,
+          "move": [
+            8,
+            2
+          ],
+          "simulations": 16,
+          "seconds": 0.04362740000942722
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            4
+          ],
+          "simulations": 16,
+          "seconds": 0.04052599999704398
+        },
+        {
+          "player": 2,
+          "move": [
+            8,
+            6
+          ],
+          "simulations": 16,
+          "seconds": 0.0503253000206314
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            7
+          ],
+          "simulations": 16,
+          "seconds": 0.04006989998742938
+        },
+        {
+          "player": 2,
+          "move": [
+            9,
+            8
+          ],
+          "simulations": 16,
+          "seconds": 0.056565599981695414
+        },
+        {
+          "player": 1,
+          "move": [
+            7,
+            9
+          ],
+          "simulations": 16,
+          "seconds": 0.05709630000637844
+        },
+        {
+          "player": 2,
+          "move": [
+            3,
+            6
+          ],
+          "simulations": 16,
+          "seconds": 0.04752409999491647
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            2
+          ],
+          "simulations": 16,
+          "seconds": 0.04755760001717135
+        },
+        {
+          "player": 2,
+          "move": [
+            14,
+            14
+          ],
+          "simulations": 16,
+          "seconds": 0.05255280001438223
+        },
+        {
+          "player": 1,
+          "move": [
+            2,
+            6
+          ],
+          "simulations": 16,
+          "seconds": 0.0419945000030566
+        },
+        {
+          "player": 2,
+          "move": [
+            7,
+            13
+          ],
+          "simulations": 16,
+          "seconds": 0.04955209998297505
+        },
+        {
+          "player": 1,
+          "move": [
+            3,
+            8
+          ],
+          "simulations": 16,
+          "seconds": 0.03734500001883134
+        },
+        {
+          "player": 2,
+          "move": [
+            8,
+            7
+          ],
+          "simulations": 16,
+          "seconds": 0.06924250000156462
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            8
+          ],
+          "simulations": 16,
+          "seconds": 0.03470659998129122
+        },
+        {
+          "player": 2,
+          "move": [
+            1,
+            7
+          ],
+          "simulations": 16,
+          "seconds": 0.05581620000884868
+        },
+        {
+          "player": 1,
+          "move": [
+            12,
+            9
+          ],
+          "simulations": 16,
+          "seconds": 0.0427886999968905
+        },
+        {
+          "player": 2,
+          "move": [
+            7,
+            7
+          ],
+          "simulations": 16,
+          "seconds": 0.05178850001539104
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            6
+          ],
+          "simulations": 16,
+          "seconds": 0.04049640000448562
+        },
+        {
+          "player": 2,
+          "move": [
+            6,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.05190960000618361
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            6
+          ],
+          "simulations": 16,
+          "seconds": 0.036623000021791086
+        },
+        {
+          "player": 2,
+          "move": [
+            1,
+            9
+          ],
+          "simulations": 16,
+          "seconds": 0.06653830001596361
+        },
+        {
+          "player": 1,
+          "move": [
+            9,
+            10
+          ],
+          "simulations": 16,
+          "seconds": 0.04459929998847656
+        },
+        {
+          "player": 2,
+          "move": [
+            1,
+            6
+          ],
+          "simulations": 16,
+          "seconds": 0.06674419998307712
+        },
+        {
+          "player": 1,
+          "move": [
+            6,
+            13
+          ],
+          "simulations": 16,
+          "seconds": 0.049753100000089034
+        },
+        {
+          "player": 2,
+          "move": [
+            3,
+            11
+          ],
+          "simulations": 16,
+          "seconds": 0.06441979997907765
+        },
+        {
+          "player": 1,
+          "move": [
+            10,
+            3
+          ],
+          "simulations": 16,
+          "seconds": 0.04464340000413358
+        },
+        {
+          "player": 2,
+          "move": [
+            3,
+            13
+          ],
+          "simulations": 16,
+          "seconds": 0.05005479999817908
+        },
+        {
+          "player": 1,
+          "move": [
+            12,
+            14
+          ],
+          "simulations": 16,
+          "seconds": 0.03107379999710247
+        },
+        {
+          "player": 2,
+          "move": [
+            14,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.07376040000235662
+        },
+        {
+          "player": 1,
+          "move": [
+            12,
+            3
+          ],
+          "simulations": 16,
+          "seconds": 0.03137640000204556
+        },
+        {
+          "player": 2,
+          "move": [
+            3,
+            0
+          ],
+          "simulations": 16,
+          "seconds": 0.05468920001294464
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            0
+          ],
+          "simulations": 16,
+          "seconds": 0.03153419998125173
+        },
+        {
+          "player": 2,
+          "move": [
+            3,
+            1
+          ],
+          "simulations": 16,
+          "seconds": 0.043928900005994365
+        },
+        {
+          "player": 1,
+          "move": [
+            13,
+            14
+          ],
+          "simulations": 16,
+          "seconds": 0.03334399999585003
+        },
+        {
+          "player": 2,
+          "move": [
+            3,
+            2
+          ],
+          "simulations": 16,
+          "seconds": 0.06679840001743287
+        },
+        {
+          "player": 1,
+          "move": [
+            12,
+            4
+          ],
+          "simulations": 16,
+          "seconds": 0.02900509999017231
+        },
+        {
+          "player": 2,
+          "move": [
+            7,
+            0
+          ],
+          "simulations": 16,
+          "seconds": 0.04828119999729097
+        },
+        {
+          "player": 1,
+          "move": [
+            8,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.033554599998751655
+        },
+        {
+          "player": 2,
+          "move": [
+            9,
+            5
+          ],
+          "simulations": 16,
+          "seconds": 0.05422779999207705
+        },
+        {
+          "player": 1,
+          "move": [
+            3,
+            14
+          ],
+          "simulations": 16,
+          "seconds": 0.033680499996989965
+        },
+        {
+          "player": 2,
+          "move": [
+            0,
+            12
+          ],
+          "simulations": 16,
+          "seconds": 0.07690610000281595
+        },
+        {
+          "player": 1,
+          "move": [
+            14,
+            5
+          ],
+          "simulations": 16,
+          "seconds": 0.038304699992295355
+        },
+        {
+          "player": 2,
+          "move": [
+            4,
+            1
+          ],
+          "simulations": 16,
+          "seconds": 0.04771759998402558
+        },
+        {
+          "player": 1,
+          "move": [
+            4,
+            13
+          ],
+          "simulations": 16,
+          "seconds": 0.02361549998749979
+        },
+        {
+          "player": 2,
+          "move": [
+            5,
+            2
+          ],
+          "simulations": 16,
+          "seconds": 0.065066500013927
+        },
+        {
+          "player": 1,
+          "move": [
+            3,
+            4
+          ],
+          "simulations": 16,
+          "seconds": 0.0387648000032641
+        },
+        {
+          "player": 2,
+          "move": [
+            6,
+            14
+          ],
+          "simulations": 16,
+          "seconds": 0.06058710001525469
+        },
+        {
+          "player": 1,
+          "move": [
+            5,
+            3
+          ],
+          "simulations": 16,
+          "seconds": 0.027039499982492998
+        },
+        {
+          "player": 2,
+          "move": [
+            11,
+            5
+          ],
+          "simulations": 16,
+          "seconds": 0.04264460000558756
+        },
+        {
+          "player": 1,
+          "move": [
+            12,
+            2
+          ],
+          "simulations": 16,
+          "seconds": 0.02826329998788424
+        },
+        {
+          "player": 2,
+          "move": [
+            0,
+            5
+          ],
+          "simulations": 16,
+          "seconds": 0.06408579999697395
+        },
+        {
+          "player": 1,
+          "move": [
+            14,
+            1
+          ],
+          "simulations": 16,
+          "seconds": 0.030333200003951788
+        },
+        {
+          "player": 2,
+          "move": [
+            6,
+            8
+          ],
+          "simulations": 16,
+          "seconds": 0.024036699993303046
+        }
+      ],
+      "evaluator_stats": {
+        "batches": 1275,
+        "states": 1275,
+        "cache_hits": 274
+      }
+    }
+  ]
+}

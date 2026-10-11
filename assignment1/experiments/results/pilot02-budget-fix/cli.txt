@@ -1,0 +1,50 @@
+{
+  "run_dir": "assignment1\\runs\\eval-budget-fix-smoke",
+  "device": "cuda",
+  "actor_device": "cpu",
+  "inference": {},
+  "updates": 1,
+  "positions": 10,
+  "accepted": {
+    "checkpoint_id": "ckpt-0000000-4475e8f5-782b9661",
+    "model_sha256": "4475e8f50143504f6e48e48777faa1a7dc3ffafedb4c280899e837ca038dca8c",
+    "path": "assignment1\\runs\\eval-budget-fix-smoke\\checkpoints\\ckpt-0000000-4475e8f5-782b9661\\model.pt",
+    "dir": "assignment1\\runs\\eval-budget-fix-smoke\\checkpoints\\ckpt-0000000-4475e8f5-782b9661",
+    "update": 0,
+    "updated_at": "2026-09-30T04:46:51.151903+00:00"
+  },
+  "live": {
+    "checkpoint_id": "ckpt-0000001-7d548b47-486e8124",
+    "path": "assignment1\\runs\\eval-budget-fix-smoke\\checkpoints\\ckpt-0000001-7d548b47-486e8124\\model.pt",
+    "dir": "assignment1\\runs\\eval-budget-fix-smoke\\checkpoints\\ckpt-0000001-7d548b47-486e8124",
+    "update": 1,
+    "model_sha256": "7d548b47ff161363fbb8c1bc07b161cd24a2c8be9654c993185ac861fbf18d88"
+  },
+  "audit": {
+    "events": 9,
+    "total_updates": 1,
+    "total_positions": 8,
+    "total_games": 2,
+    "total_simulations": 80,
+    "total_eval_games": 4,
+    "rollbacks": 0,
+    "promotions": 0,
+    "teacher_updates": 0,
+    "truncated_games": 0
+  },
+  "last_checkpoint": {
+    "checkpoint_id": "ckpt-0000001-7d548b47-486e8124",
+    "update": 1,
+    "parent": "ckpt-0000000-4475e8f5-782b9661",
+    "model_sha256": "7d548b47ff161363fbb8c1bc07b161cd24a2c8be9654c993185ac861fbf18d88",
+    "state_sha256": "486e81240e123caedb9769c24161a31d56e8217b179112ae66621ff288a1fc95",
+    "model_file": "model.pt",
+    "created_at": "2026-09-30T04:46:52.176726+00:00",
+    "metrics": {
+      "final": true
+    },
+    "path": "assignment1\\runs\\eval-budget-fix-smoke\\checkpoints\\ckpt-0000001-7d548b47-486e8124\\model.pt",
+    "dir": "assignment1\\runs\\eval-budget-fix-smoke\\checkpoints\\ckpt-0000001-7d548b47-486e8124"
+  },
+  "elapsed_s": 2.0198649999802
+}

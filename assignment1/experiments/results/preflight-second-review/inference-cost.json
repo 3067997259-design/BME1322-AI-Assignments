@@ -1,0 +1,51 @@
+{
+  "torch": "2.9.1+cu126",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "rows": [
+    {
+      "batch": 1,
+      "cpu_ms": 2.309199975570664,
+      "cuda_eager_resident_ms": 1.764650020049885,
+      "cuda_eager_roundtrip_ms": 2.0695500425063074,
+      "cuda_graph_resident_ms": 0.25459995958954096,
+      "cuda_graph_roundtrip_ms": 0.2942499704658985,
+      "max_error": 0.0
+    },
+    {
+      "batch": 4,
+      "cpu_ms": 6.823200004873797,
+      "cuda_eager_resident_ms": 1.6962499939836562,
+      "cuda_eager_roundtrip_ms": 1.795999996829778,
+      "cuda_graph_resident_ms": 0.2949499757960439,
+      "cuda_graph_roundtrip_ms": 0.33264997182413936,
+      "max_error": 0.0
+    },
+    {
+      "batch": 8,
+      "cpu_ms": 12.508299987530336,
+      "cuda_eager_resident_ms": 1.7368999833706766,
+      "cuda_eager_roundtrip_ms": 1.780050020897761,
+      "cuda_graph_resident_ms": 0.3721499815583229,
+      "cuda_graph_roundtrip_ms": 0.42905000736936927,
+      "max_error": 0.0
+    },
+    {
+      "batch": 32,
+      "cpu_ms": 48.047699994640425,
+      "cuda_eager_resident_ms": 1.6303499869536608,
+      "cuda_eager_roundtrip_ms": 1.7073500202968717,
+      "cuda_graph_resident_ms": 0.9080999880097806,
+      "cuda_graph_roundtrip_ms": 1.045150012942031,
+      "max_error": 0.0
+    },
+    {
+      "batch": 64,
+      "cpu_ms": 103.86189998826012,
+      "cuda_eager_resident_ms": 3.0062500154599547,
+      "cuda_eager_roundtrip_ms": 2.4403000134043396,
+      "cuda_graph_resident_ms": 1.9749500206671655,
+      "cuda_graph_roundtrip_ms": 2.1574500133283436,
+      "max_error": 0.0
+    }
+  ]
+}

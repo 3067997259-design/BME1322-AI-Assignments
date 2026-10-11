@@ -1,0 +1,8 @@
+{
+  "checkpoint_id": "ckpt-0000001-40493896-d0734ea4",
+  "model_sha256": "40493896b7294c0ee32242d32524c4a2dd263679cb498ccda30cc4eba83df88f",
+  "path": "assignment1\\experiments\\results\\preflight-fixed\\nonempty-rollback\\checkpoints\\ckpt-0000001-40493896-d0734ea4\\model.pt",
+  "dir": "assignment1\\experiments\\results\\preflight-fixed\\nonempty-rollback\\checkpoints\\ckpt-0000001-40493896-d0734ea4",
+  "update": 1,
+  "updated_at": "2026-09-29T10:30:26.065498+00:00"
+}

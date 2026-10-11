@@ -1,0 +1,56 @@
+{
+  "schema": "gomoku-net-ai/v1",
+  "name": "net-pilot10-u4022",
+  "entry": "gomoku_ai.py",
+  "protocol": "GomokuAI(player_id, board_size, win_length) / get_move(board, last_opponent_move, time_limit) -> (r, c)",
+  "weights": {
+    "file": "model.pt",
+    "sha256": "c4051c910791d6392ac879fcbbcd7a629165b4f4e974fd72de235caf78dd24d0",
+    "bytes": 1281655
+  },
+  "source_run": {
+    "run": "rtx3060-pilot-10-balanced",
+    "update": 4022,
+    "checkpoint": "ckpt-0004022-c4051c91-941915a9",
+    "note": "与 runs/rtx3060-pilot-10-balanced/live.json 的 model_sha256 完全一致，来源可追溯"
+  },
+  "architecture": {
+    "schema": "gomoku-net/v1",
+    "channels": 64,
+    "blocks": 4,
+    "groups": 8,
+    "value_hidden": 128,
+    "params": 317730,
+    "input": "(B, 5, 15, 15) padding；通道 0/1 己方/对方，2 有效区，3/4 为 N/15、K/15"
+  },
+  "search": {
+    "implementation": "assignment1/training/puct.py:search（复用，未复制）",
+    "max_simulations": 512,
+    "c_puct": 1.5,
+    "temperature": 0.0,
+    "add_noise": false,
+    "tactical_checks": true,
+    "batch_eval": true,
+    "batch_eval_leaves": 8,
+    "max_nodes": 20000,
+    "soft_fraction": 0.9,
+    "note": "实际模拟数由 time_limit 决定；一步胜/唯一必挡命中时战术检查会直接收窄根节点"
+  },
+  "dependencies": [
+    "torch",
+    "numpy",
+    "仓库内模块 assignment1/training/{encoding,network,evaluator,puct,tactics}.py（按文件位置定位仓库根，不依赖 CWD）"
+  ],
+  "measured_strength": {
+    "vs_b1_alpha_beta": {
+      "sims_512": 0.4213,
+      "sims_512_ci95": [0.340, 0.505],
+      "by_color_sims_512": {"black_wins": 26, "black_games": 57, "white_wins": 9, "white_games": 57},
+      "unit": "114 局、57 开局对、规则加权得分；见 PILOT_10_RESULTS.md"
+    },
+    "vs_pilot07_u4023_matched_steps": {"sims_512": 0.5657, "ci95": [0.496, 0.637]},
+    "vs_pilot12_u4001_matched_steps": {"sims_512": 0.5800, "ci95": [0.507, 0.653],
+                                        "unit": "该场 A 为 pilot-10，故取 1-0.4200=0.5800"}
+  },
+  "caveat": "对 B1 约 128 模拟即饱和；比较棋力请用 ≥256 模拟。自由规则先手优势极大（本权重对 B1 执黑 26-31、执白 9-48），单循环排名很大程度取决于配对时的颜色分配。"
+}

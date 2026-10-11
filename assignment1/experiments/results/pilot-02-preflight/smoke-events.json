@@ -1,0 +1,2128 @@
+[
+  {
+    "seq": 1,
+    "at": "2026-09-30T04:03:12.991414+00:00",
+    "kind": "initial_checkpoint",
+    "checkpoint_id": "ckpt-0000000-6e1f8857-60c40714"
+  },
+  {
+    "seq": 2,
+    "at": "2026-09-30T04:03:12.994128+00:00",
+    "kind": "setup",
+    "device": "cpu",
+    "actor_device": "cpu",
+    "resume": false,
+    "accepted": {
+      "checkpoint_id": "ckpt-0000000-6e1f8857-60c40714",
+      "model_sha256": "6e1f8857cc8d1553d9ceb462a8ad6894577b293b9b7f93bbc0474f7817da0cb5",
+      "path": "assignment1\\runs\\pilot02-eval-smoke\\checkpoints\\ckpt-0000000-6e1f8857-60c40714\\model.pt",
+      "dir": "assignment1\\runs\\pilot02-eval-smoke\\checkpoints\\ckpt-0000000-6e1f8857-60c40714",
+      "update": 0,
+      "updated_at": "2026-09-30T04:03:12.989611+00:00"
+    },
+    "live": {
+      "checkpoint_id": "ckpt-0000000-6e1f8857-60c40714",
+      "path": "assignment1\\runs\\pilot02-eval-smoke\\checkpoints\\ckpt-0000000-6e1f8857-60c40714\\model.pt",
+      "dir": "assignment1\\runs\\pilot02-eval-smoke\\checkpoints\\ckpt-0000000-6e1f8857-60c40714",
+      "update": 0,
+      "model_sha256": "6e1f8857cc8d1553d9ceb462a8ad6894577b293b9b7f93bbc0474f7817da0cb5"
+    }
+  },
+  {
+    "seq": 3,
+    "at": "2026-09-30T04:03:13.059454+00:00",
+    "kind": "samples",
+    "shards": 1,
+    "games": 2,
+    "completed": 2,
+    "requested": 2,
+    "faults": 0,
+    "truncated": 0,
+    "positions": 15
+  },
+  {
+    "seq": 4,
+    "at": "2026-09-30T04:03:13.073706+00:00",
+    "kind": "update",
+    "sources": {
+      "self": 4
+    },
+    "loss": 4.030731201171875,
+    "policy_loss": 3.1003804206848145,
+    "value_loss": 0.9303507804870605,
+    "grad_norm": 19.96184730529785,
+    "policy_positions": 4,
+    "value_positions": 4,
+    "update": 1
+  },
+  {
+    "seq": 5,
+    "at": "2026-09-30T04:03:13.081952+00:00",
+    "kind": "update",
+    "sources": {
+      "self": 4
+    },
+    "loss": 2.997030019760132,
+    "policy_loss": 2.9970288276672363,
+    "value_loss": 1.150075149780605e-06,
+    "grad_norm": 7.372007846832275,
+    "policy_positions": 4,
+    "value_positions": 4,
+    "update": 2
+  },
+  {
+    "seq": 6,
+    "at": "2026-09-30T04:03:13.089096+00:00",
+    "kind": "update",
+    "sources": {
+      "self": 4
+    },
+    "loss": 5.655439376831055,
+    "policy_loss": 2.6589744091033936,
+    "value_loss": 2.9964652061462402,
+    "grad_norm": 5.414984703063965,
+    "policy_positions": 4,
+    "value_positions": 4,
+    "update": 3
+  },
+  {
+    "seq": 7,
+    "at": "2026-09-30T04:03:14.134283+00:00",
+    "kind": "evaluation_evidence",
+    "phase": "screen",
+    "seed": 319330618,
+    "update": 3,
+    "candidate": {
+      "kind": "net",
+      "model_id": "candidate-u3",
+      "path": null
+    },
+    "accepted": {
+      "kind": "net",
+      "model_id": "accepted-ckpt-0000000-6e1f8857-60c40714",
+      "path": "assignment1\\runs\\pilot02-eval-smoke\\checkpoints\\ckpt-0000000-6e1f8857-60c40714\\model.pt"
+    },
+    "search": {
+      "simulations": 4,
+      "c_puct": 1.5,
+      "dirichlet_alpha": 0.5,
+      "dirichlet_epsilon": 0.25,
+      "temperature": 1.0,
+      "temperature_moves": 2,
+      "eval_simulations": 4,
+      "max_nodes": 512,
+      "batch_eval": false,
+      "time_limit_s": 58.02262159995735
+    },
+    "candidate_result": {
+      "score": 0.6666666666666666,
+      "wins": 8,
+      "losses": 4,
+      "draws": 0,
+      "faults": 0,
+      "fault_details": [],
+      "truncated": false,
+      "elapsed_s": 0.4310315999900922,
+      "pair_scores": [
+        0.5,
+        0.5,
+        0.5,
+        1.0,
+        0.5,
+        1.0
+      ],
+      "per_rule": {
+        "(5, 3)": {
+          "games": 12,
+          "score": 0.6666666666666666,
+          "pair_scores": [
+            0.5,
+            0.5,
+            0.5,
+            1.0,
+            0.5,
+            1.0
+          ]
+        }
+      },
+      "rule_weights": {
+        "(5, 3)": 1.0
+      },
+      "color_detail": [
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            1
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            1
+          ],
+          "candidate_color": 2,
+          "winner": 2,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            1
+          ],
+          "candidate_color": 1,
+          "winner": 1,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            1
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            0
+          ],
+          "candidate_color": 1,
+          "winner": 1,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            0
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            2,
+            2
+          ],
+          "candidate_color": 1,
+          "winner": 1,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            2,
+            2
+          ],
+          "candidate_color": 2,
+          "winner": 2,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            2
+          ],
+          "candidate_color": 1,
+          "winner": 1,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            2
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            2
+          ],
+          "candidate_color": 1,
+          "winner": 1,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            2
+          ],
+          "candidate_color": 2,
+          "winner": 2,
+          "score": 1.0
+        }
+      ],
+      "intervals": {
+        "lower": 0.5,
+        "upper": 0.8333333333333334,
+        "rules": {
+          "(5, 3)": {
+            "lower": 0.5,
+            "upper": 0.8333333333333334,
+            "pairs": 6
+          }
+        },
+        "sufficient": true
+      }
+    },
+    "anchor_result": {
+      "score": 0.0,
+      "wins": 0,
+      "losses": 6,
+      "draws": 0,
+      "faults": 0,
+      "fault_details": [],
+      "truncated": false,
+      "elapsed_s": 0.28811389999464154,
+      "pair_scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "per_rule": {
+        "(5, 3)": {
+          "games": 6,
+          "score": 0.0,
+          "pair_scores": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "rule_weights": {
+        "(5, 3)": 1.0
+      },
+      "color_detail": [
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            1
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            1
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            1
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            1
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            0
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            0
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        }
+      ],
+      "intervals": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "rules": {
+          "(5, 3)": {
+            "lower": 0.0,
+            "upper": 1.0,
+            "pairs": 3
+          }
+        },
+        "sufficient": false
+      }
+    },
+    "accepted_anchor": {
+      "score": 0.0,
+      "wins": 0,
+      "losses": 6,
+      "draws": 0,
+      "faults": 0,
+      "fault_details": [],
+      "truncated": false,
+      "elapsed_s": 0.31166120001580566,
+      "pair_scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "per_rule": {
+        "(5, 3)": {
+          "games": 6,
+          "score": 0.0,
+          "pair_scores": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "rule_weights": {
+        "(5, 3)": 1.0
+      },
+      "color_detail": [
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            1
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            1
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            1
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            1
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            0
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            0
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        }
+      ],
+      "intervals": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "rules": {
+          "(5, 3)": {
+            "lower": 0.0,
+            "upper": 1.0,
+            "pairs": 3
+          }
+        },
+        "sufficient": false
+      }
+    }
+  },
+  {
+    "seq": 8,
+    "at": "2026-09-30T04:03:14.135093+00:00",
+    "kind": "screening",
+    "score": 0.6666666666666666,
+    "anchor": 0.0,
+    "faults": 0,
+    "truncated": false,
+    "pair_scores": [
+      0.5,
+      0.5,
+      0.5,
+      1.0,
+      0.5,
+      1.0
+    ],
+    "accepted": "ckpt-0000000-6e1f8857-60c40714"
+  },
+  {
+    "seq": 9,
+    "at": "2026-09-30T04:03:14.135604+00:00",
+    "kind": "screening_decision",
+    "decision": "confirm",
+    "reason": "candidate_above_screen_high"
+  },
+  {
+    "seq": 10,
+    "at": "2026-09-30T04:03:15.030825+00:00",
+    "kind": "evaluation_evidence",
+    "phase": "confirm",
+    "seed": 70024663,
+    "update": 3,
+    "candidate": {
+      "kind": "net",
+      "model_id": "candidate-u3",
+      "path": null
+    },
+    "accepted": {
+      "kind": "net",
+      "model_id": "accepted-ckpt-0000000-6e1f8857-60c40714",
+      "path": "assignment1\\runs\\pilot02-eval-smoke\\checkpoints\\ckpt-0000000-6e1f8857-60c40714\\model.pt"
+    },
+    "search": {
+      "simulations": 4,
+      "c_puct": 1.5,
+      "dirichlet_alpha": 0.5,
+      "dirichlet_epsilon": 0.25,
+      "temperature": 1.0,
+      "temperature_moves": 2,
+      "eval_simulations": 4,
+      "max_nodes": 512,
+      "batch_eval": false,
+      "time_limit_s": 57.1192396999686
+    },
+    "candidate_result": {
+      "score": 0.6666666666666666,
+      "wins": 8,
+      "losses": 4,
+      "draws": 0,
+      "faults": 0,
+      "fault_details": [],
+      "truncated": false,
+      "elapsed_s": 0.3480711000156589,
+      "pair_scores": [
+        0.5,
+        1.0,
+        1.0,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "per_rule": {
+        "(5, 3)": {
+          "games": 12,
+          "score": 0.6666666666666666,
+          "pair_scores": [
+            0.5,
+            1.0,
+            1.0,
+            0.5,
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "rule_weights": {
+        "(5, 3)": 1.0
+      },
+      "color_detail": [
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            2
+          ],
+          "candidate_color": 1,
+          "winner": 1,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            2
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            1
+          ],
+          "candidate_color": 1,
+          "winner": 1,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            1
+          ],
+          "candidate_color": 2,
+          "winner": 2,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            1
+          ],
+          "candidate_color": 1,
+          "winner": 1,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            1
+          ],
+          "candidate_color": 2,
+          "winner": 2,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            0
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            0
+          ],
+          "candidate_color": 2,
+          "winner": 2,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            2
+          ],
+          "candidate_color": 1,
+          "winner": 1,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            2
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            2,
+            2
+          ],
+          "candidate_color": 1,
+          "winner": 1,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            2,
+            2
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        }
+      ],
+      "intervals": {
+        "lower": 0.5,
+        "upper": 0.8333333333333334,
+        "rules": {
+          "(5, 3)": {
+            "lower": 0.5,
+            "upper": 0.8333333333333334,
+            "pairs": 6
+          }
+        },
+        "sufficient": true
+      }
+    },
+    "anchor_result": {
+      "score": 0.0,
+      "wins": 0,
+      "losses": 6,
+      "draws": 0,
+      "faults": 0,
+      "fault_details": [],
+      "truncated": false,
+      "elapsed_s": 0.2629941999912262,
+      "pair_scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "per_rule": {
+        "(5, 3)": {
+          "games": 6,
+          "score": 0.0,
+          "pair_scores": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "rule_weights": {
+        "(5, 3)": 1.0
+      },
+      "color_detail": [
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            2
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            2
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            1
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            1
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            1
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            1
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        }
+      ],
+      "intervals": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "rules": {
+          "(5, 3)": {
+            "lower": 0.0,
+            "upper": 1.0,
+            "pairs": 3
+          }
+        },
+        "sufficient": false
+      }
+    },
+    "accepted_anchor": {
+      "score": 0.16666666666666666,
+      "wins": 1,
+      "losses": 5,
+      "draws": 0,
+      "faults": 0,
+      "fault_details": [],
+      "truncated": false,
+      "elapsed_s": 0.2801780000445433,
+      "pair_scores": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "per_rule": {
+        "(5, 3)": {
+          "games": 6,
+          "score": 0.16666666666666666,
+          "pair_scores": [
+            0.5,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "rule_weights": {
+        "(5, 3)": 1.0
+      },
+      "color_detail": [
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            2
+          ],
+          "candidate_color": 1,
+          "winner": 1,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            2
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            1
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            1
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            1
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            1
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        }
+      ],
+      "intervals": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "rules": {
+          "(5, 3)": {
+            "lower": 0.0,
+            "upper": 1.0,
+            "pairs": 3
+          }
+        },
+        "sufficient": false
+      }
+    }
+  },
+  {
+    "seq": 11,
+    "at": "2026-09-30T04:03:15.032223+00:00",
+    "kind": "confirming",
+    "score": 0.6666666666666666,
+    "anchor": 0.0,
+    "faults": 0,
+    "truncated": false,
+    "rule_scores": {
+      "(5, 3)": 0.6666666666666666
+    },
+    "accepted": "ckpt-0000000-6e1f8857-60c40714"
+  },
+  {
+    "seq": 12,
+    "at": "2026-09-30T04:03:15.033360+00:00",
+    "kind": "confirm_decision",
+    "decision": "continue",
+    "reason": "confirm_inconclusive"
+  },
+  {
+    "seq": 13,
+    "at": "2026-09-30T04:03:15.047420+00:00",
+    "kind": "live_published",
+    "checkpoint_id": "ckpt-0000003-bf7390b7-eba9a28a",
+    "update": 3
+  },
+  {
+    "seq": 14,
+    "at": "2026-09-30T04:03:15.128537+00:00",
+    "kind": "samples",
+    "shards": 1,
+    "games": 2,
+    "completed": 2,
+    "requested": 2,
+    "faults": 0,
+    "truncated": 0,
+    "positions": 33
+  },
+  {
+    "seq": 15,
+    "at": "2026-09-30T04:03:15.136564+00:00",
+    "kind": "update",
+    "sources": {
+      "self": 4
+    },
+    "loss": 4.372419834136963,
+    "policy_loss": 3.3726966381073,
+    "value_loss": 0.9997233152389526,
+    "grad_norm": 7.499495029449463,
+    "policy_positions": 4,
+    "value_positions": 4,
+    "update": 4
+  },
+  {
+    "seq": 16,
+    "at": "2026-09-30T04:03:15.947555+00:00",
+    "kind": "evaluation_evidence",
+    "phase": "screen",
+    "seed": 1466457460,
+    "update": 4,
+    "candidate": {
+      "kind": "net",
+      "model_id": "candidate-u4",
+      "path": null
+    },
+    "accepted": {
+      "kind": "net",
+      "model_id": "accepted-ckpt-0000000-6e1f8857-60c40714",
+      "path": "assignment1\\runs\\pilot02-eval-smoke\\checkpoints\\ckpt-0000000-6e1f8857-60c40714\\model.pt"
+    },
+    "search": {
+      "simulations": 4,
+      "c_puct": 1.5,
+      "dirichlet_alpha": 0.5,
+      "dirichlet_epsilon": 0.25,
+      "temperature": 1.0,
+      "temperature_moves": 2,
+      "eval_simulations": 4,
+      "max_nodes": 512,
+      "batch_eval": false,
+      "time_limit_s": 56.202494099969044
+    },
+    "candidate_result": {
+      "score": 0.6666666666666666,
+      "wins": 8,
+      "losses": 4,
+      "draws": 0,
+      "faults": 0,
+      "fault_details": [],
+      "truncated": false,
+      "elapsed_s": 0.3315342999994755,
+      "pair_scores": [
+        0.0,
+        0.5,
+        1.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "per_rule": {
+        "(5, 3)": {
+          "games": 12,
+          "score": 0.6666666666666666,
+          "pair_scores": [
+            0.0,
+            0.5,
+            1.0,
+            0.5,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "rule_weights": {
+        "(5, 3)": 1.0
+      },
+      "color_detail": [
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            1
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            1
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            0
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            0
+          ],
+          "candidate_color": 2,
+          "winner": 2,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            2
+          ],
+          "candidate_color": 1,
+          "winner": 1,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            2
+          ],
+          "candidate_color": 2,
+          "winner": 2,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            2
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            2
+          ],
+          "candidate_color": 2,
+          "winner": 2,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            2,
+            2
+          ],
+          "candidate_color": 1,
+          "winner": 1,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            2,
+            2
+          ],
+          "candidate_color": 2,
+          "winner": 2,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            1
+          ],
+          "candidate_color": 1,
+          "winner": 1,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            1
+          ],
+          "candidate_color": 2,
+          "winner": 2,
+          "score": 1.0
+        }
+      ],
+      "intervals": {
+        "lower": 0.4166666666666667,
+        "upper": 0.9166666666666666,
+        "rules": {
+          "(5, 3)": {
+            "lower": 0.4166666666666667,
+            "upper": 0.9166666666666666,
+            "pairs": 6
+          }
+        },
+        "sufficient": true
+      }
+    },
+    "anchor_result": {
+      "score": 0.0,
+      "wins": 0,
+      "losses": 6,
+      "draws": 0,
+      "faults": 0,
+      "fault_details": [],
+      "truncated": false,
+      "elapsed_s": 0.2401032000198029,
+      "pair_scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "per_rule": {
+        "(5, 3)": {
+          "games": 6,
+          "score": 0.0,
+          "pair_scores": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "rule_weights": {
+        "(5, 3)": 1.0
+      },
+      "color_detail": [
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            1
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            1
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            0
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            0
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            2
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            2
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        }
+      ],
+      "intervals": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "rules": {
+          "(5, 3)": {
+            "lower": 0.0,
+            "upper": 1.0,
+            "pairs": 3
+          }
+        },
+        "sufficient": false
+      }
+    },
+    "accepted_anchor": {
+      "score": 0.0,
+      "wins": 0,
+      "losses": 6,
+      "draws": 0,
+      "faults": 0,
+      "fault_details": [],
+      "truncated": false,
+      "elapsed_s": 0.23539729998447,
+      "pair_scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "per_rule": {
+        "(5, 3)": {
+          "games": 6,
+          "score": 0.0,
+          "pair_scores": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "rule_weights": {
+        "(5, 3)": 1.0
+      },
+      "color_detail": [
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            1
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            1
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            0
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            0
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            2
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            2
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        }
+      ],
+      "intervals": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "rules": {
+          "(5, 3)": {
+            "lower": 0.0,
+            "upper": 1.0,
+            "pairs": 3
+          }
+        },
+        "sufficient": false
+      }
+    }
+  },
+  {
+    "seq": 17,
+    "at": "2026-09-30T04:03:15.948495+00:00",
+    "kind": "screening",
+    "score": 0.6666666666666666,
+    "anchor": 0.0,
+    "faults": 0,
+    "truncated": false,
+    "pair_scores": [
+      0.0,
+      0.5,
+      1.0,
+      0.5,
+      1.0,
+      1.0
+    ],
+    "accepted": "ckpt-0000000-6e1f8857-60c40714"
+  },
+  {
+    "seq": 18,
+    "at": "2026-09-30T04:03:15.948912+00:00",
+    "kind": "screening_decision",
+    "decision": "confirm",
+    "reason": "candidate_above_screen_high"
+  },
+  {
+    "seq": 19,
+    "at": "2026-09-30T04:03:17.048181+00:00",
+    "kind": "evaluation_evidence",
+    "phase": "confirm",
+    "seed": 1390096445,
+    "update": 4,
+    "candidate": {
+      "kind": "net",
+      "model_id": "candidate-u4",
+      "path": null
+    },
+    "accepted": {
+      "kind": "net",
+      "model_id": "accepted-ckpt-0000000-6e1f8857-60c40714",
+      "path": "assignment1\\runs\\pilot02-eval-smoke\\checkpoints\\ckpt-0000000-6e1f8857-60c40714\\model.pt"
+    },
+    "search": {
+      "simulations": 4,
+      "c_puct": 1.5,
+      "dirichlet_alpha": 0.5,
+      "dirichlet_epsilon": 0.25,
+      "temperature": 1.0,
+      "temperature_moves": 2,
+      "eval_simulations": 4,
+      "max_nodes": 512,
+      "batch_eval": false,
+      "time_limit_s": 55.10177519998979
+    },
+    "candidate_result": {
+      "score": 0.3333333333333333,
+      "wins": 4,
+      "losses": 8,
+      "draws": 0,
+      "faults": 0,
+      "fault_details": [],
+      "truncated": false,
+      "elapsed_s": 0.3563162999926135,
+      "pair_scores": [
+        0.5,
+        0.0,
+        0.5,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "per_rule": {
+        "(5, 3)": {
+          "games": 12,
+          "score": 0.3333333333333333,
+          "pair_scores": [
+            0.5,
+            0.0,
+            0.5,
+            0.0,
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "rule_weights": {
+        "(5, 3)": 1.0
+      },
+      "color_detail": [
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            1
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            1
+          ],
+          "candidate_color": 2,
+          "winner": 2,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            0
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            0
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            2
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            2
+          ],
+          "candidate_color": 2,
+          "winner": 2,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            2,
+            2
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            2,
+            2
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            1
+          ],
+          "candidate_color": 1,
+          "winner": 1,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            1
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            2
+          ],
+          "candidate_color": 1,
+          "winner": 1,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            2
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        }
+      ],
+      "intervals": {
+        "lower": 0.16666666666666666,
+        "upper": 0.5,
+        "rules": {
+          "(5, 3)": {
+            "lower": 0.16666666666666666,
+            "upper": 0.5,
+            "pairs": 6
+          }
+        },
+        "sufficient": true
+      }
+    },
+    "anchor_result": {
+      "score": 0.16666666666666666,
+      "wins": 1,
+      "losses": 5,
+      "draws": 0,
+      "faults": 0,
+      "fault_details": [],
+      "truncated": false,
+      "elapsed_s": 0.38577699998859316,
+      "pair_scores": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "per_rule": {
+        "(5, 3)": {
+          "games": 6,
+          "score": 0.16666666666666666,
+          "pair_scores": [
+            0.0,
+            0.0,
+            0.5
+          ]
+        }
+      },
+      "rule_weights": {
+        "(5, 3)": 1.0
+      },
+      "color_detail": [
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            1
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            1
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            0
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            0
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            2
+          ],
+          "candidate_color": 1,
+          "winner": 1,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            2
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        }
+      ],
+      "intervals": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "rules": {
+          "(5, 3)": {
+            "lower": 0.0,
+            "upper": 1.0,
+            "pairs": 3
+          }
+        },
+        "sufficient": false
+      }
+    },
+    "accepted_anchor": {
+      "score": 0.0,
+      "wins": 0,
+      "losses": 6,
+      "draws": 0,
+      "faults": 0,
+      "fault_details": [],
+      "truncated": false,
+      "elapsed_s": 0.35351029998855665,
+      "pair_scores": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "per_rule": {
+        "(5, 3)": {
+          "games": 6,
+          "score": 0.0,
+          "pair_scores": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "rule_weights": {
+        "(5, 3)": 1.0
+      },
+      "color_detail": [
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            1
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            1
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            0
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            0
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            2
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            0,
+            2
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        }
+      ],
+      "intervals": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "rules": {
+          "(5, 3)": {
+            "lower": 0.0,
+            "upper": 1.0,
+            "pairs": 3
+          }
+        },
+        "sufficient": false
+      }
+    }
+  },
+  {
+    "seq": 20,
+    "at": "2026-09-30T04:03:17.049051+00:00",
+    "kind": "confirming",
+    "score": 0.3333333333333333,
+    "anchor": 0.16666666666666666,
+    "faults": 0,
+    "truncated": false,
+    "rule_scores": {
+      "(5, 3)": 0.3333333333333333
+    },
+    "accepted": "ckpt-0000000-6e1f8857-60c40714"
+  },
+  {
+    "seq": 21,
+    "at": "2026-09-30T04:03:17.049954+00:00",
+    "kind": "confirm_decision",
+    "decision": "continue",
+    "reason": "confirm_inconclusive"
+  },
+  {
+    "seq": 22,
+    "at": "2026-09-30T04:03:17.064409+00:00",
+    "kind": "finalized",
+    "checkpoint_id": "ckpt-0000004-6779869d-fb14ed78",
+    "updates": 4,
+    "positions": 33
+  }
+]

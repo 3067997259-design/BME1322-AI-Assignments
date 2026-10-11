@@ -1,0 +1,87 @@
+{
+  "dataset": {
+    "schema": "gomoku-teacher-dataset/v1",
+    "teacher_sha256": "112cd1e433691e30eac1c69e18501a628f27718dd24a86819024aab79c88d407",
+    "games_per_rule": 30,
+    "seed": 20260930,
+    "shards": {
+      "train": {
+        "file": "train-49acda6b78ee.npz",
+        "sha256": "49acda6b78ee5e077ac3f6f16f1cb7fd10849abebbc037607ab39300a4ffe1ec",
+        "count": 528,
+        "sources": {
+          "teacher": 528
+        },
+        "schema": "gomoku-shard/v1"
+      },
+      "validation": {
+        "file": "validation-4f0b46242e15.npz",
+        "sha256": "4f0b46242e156f7b6062c865e1157742816e7e60cdaacd117cde0d7f8e2c94de",
+        "count": 143,
+        "sources": {
+          "teacher": 143
+        },
+        "schema": "gomoku-shard/v1"
+      }
+    },
+    "deduplication": {
+      "raw": {
+        "train": 528,
+        "validation": 143
+      },
+      "purged_train_overlap": 0,
+      "unique": {
+        "train": 528,
+        "validation": 143
+      }
+    },
+    "split": "opening D4 family; train positions overlapping validation D4 families purged"
+  },
+  "teacher": "B1",
+  "value_head_trained": false,
+  "before": {
+    "5x3": {
+      "positions": 21,
+      "ce": 3.708222162155878,
+      "top1": 0.0,
+      "top3": 0.0
+    },
+    "9x4": {
+      "positions": 53,
+      "ce": 4.3619888593565745,
+      "top1": 0.018867924528301886,
+      "top3": 0.03773584905660377
+    },
+    "15x5": {
+      "positions": 69,
+      "ce": 5.500387440557065,
+      "top1": 0.014492753623188406,
+      "top3": 0.028985507246376812
+    }
+  },
+  "status": "ready_for_selfplay",
+  "updates": 200,
+  "value_head_unchanged": true,
+  "after": {
+    "5x3": {
+      "positions": 21,
+      "ce": 1.6193295433407737,
+      "top1": 0.5238095238095238,
+      "top3": 0.8571428571428571
+    },
+    "9x4": {
+      "positions": 53,
+      "ce": 2.021767094450177,
+      "top1": 0.3584905660377358,
+      "top3": 0.5660377358490566
+    },
+    "15x5": {
+      "positions": 69,
+      "ce": 1.8352556090424026,
+      "top1": 0.391304347826087,
+      "top3": 0.6666666666666666
+    }
+  },
+  "seed_checkpoint": "ckpt-0000200-9cd203a3-bbf5241b",
+  "checkpoint": "ckpt-0000200-9cd203a3-149b6a36"
+}

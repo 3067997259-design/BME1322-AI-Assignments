@@ -1,0 +1,50 @@
+{
+  "run_dir": "assignment1\\runs\\gpu-final-preflight",
+  "device": "cuda",
+  "actor_device": "cpu",
+  "inference": {},
+  "updates": 8,
+  "positions": 1138,
+  "accepted": {
+    "checkpoint_id": "ckpt-0000000-ce1c1069-2f9137ae",
+    "model_sha256": "ce1c10699ea9151edb7de0fa2c2895d1d8b8650058a0dfef8457af3899867e0f",
+    "path": "assignment1\\runs\\gpu-final-preflight\\checkpoints\\ckpt-0000000-ce1c1069-2f9137ae\\model.pt",
+    "dir": "assignment1\\runs\\gpu-final-preflight\\checkpoints\\ckpt-0000000-ce1c1069-2f9137ae",
+    "update": 0,
+    "updated_at": "2026-09-30T03:13:03.579182+00:00"
+  },
+  "live": {
+    "checkpoint_id": "ckpt-0000008-9da2e9b6-446a2d69",
+    "path": "assignment1\\runs\\gpu-final-preflight\\checkpoints\\ckpt-0000008-9da2e9b6-446a2d69\\model.pt",
+    "dir": "assignment1\\runs\\gpu-final-preflight\\checkpoints\\ckpt-0000008-9da2e9b6-446a2d69",
+    "update": 8,
+    "model_sha256": "9da2e9b60a64e5f39e46fa5536816c90a4baee08aad502f4d2b4f81a6f9d81de"
+  },
+  "audit": {
+    "events": 9,
+    "total_updates": 8,
+    "total_positions": 512,
+    "total_games": 16,
+    "total_simulations": 36416,
+    "total_eval_games": 0,
+    "rollbacks": 0,
+    "promotions": 0,
+    "teacher_updates": 0,
+    "truncated_games": 0
+  },
+  "last_checkpoint": {
+    "checkpoint_id": "ckpt-0000008-9da2e9b6-446a2d69",
+    "update": 8,
+    "parent": "ckpt-0000000-ce1c1069-2f9137ae",
+    "model_sha256": "9da2e9b60a64e5f39e46fa5536816c90a4baee08aad502f4d2b4f81a6f9d81de",
+    "state_sha256": "446a2d695e51a3fdf20b7606fb09c7ad6055238d2177b4484a64af8c01378c84",
+    "model_file": "model.pt",
+    "created_at": "2026-09-30T03:14:56.653268+00:00",
+    "metrics": {
+      "final": true
+    },
+    "path": "assignment1\\runs\\gpu-final-preflight\\checkpoints\\ckpt-0000008-9da2e9b6-446a2d69\\model.pt",
+    "dir": "assignment1\\runs\\gpu-final-preflight\\checkpoints\\ckpt-0000008-9da2e9b6-446a2d69"
+  },
+  "elapsed_s": 31.838590500003193
+}

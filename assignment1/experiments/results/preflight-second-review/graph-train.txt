@@ -1,0 +1,62 @@
+{
+  "run_dir": "assignment1\\runs\\gpu-graph-final-preflight",
+  "device": "cuda",
+  "actor_device": "cuda",
+  "inference": {
+    "requests": 18583,
+    "batches": 5387,
+    "states": 18583,
+    "max_batch": 8,
+    "errors": 0,
+    "expired": 0,
+    "forward_s": 6.479767500481103,
+    "device": "cuda",
+    "graph_captures": 4,
+    "mean_batch": 3.449600891033971,
+    "peak_allocated_mib": 48.16162109375
+  },
+  "updates": 4,
+  "positions": 589,
+  "accepted": {
+    "checkpoint_id": "ckpt-0000000-8ec8929d-91fd4504",
+    "model_sha256": "8ec8929d72c213f17a3140428fa54cae77fd72c400cf7fd79ea7448315aeadd5",
+    "path": "assignment1\\runs\\gpu-graph-final-preflight\\checkpoints\\ckpt-0000000-8ec8929d-91fd4504\\model.pt",
+    "dir": "assignment1\\runs\\gpu-graph-final-preflight\\checkpoints\\ckpt-0000000-8ec8929d-91fd4504",
+    "update": 0,
+    "updated_at": "2026-09-30T03:17:28.315031+00:00"
+  },
+  "live": {
+    "checkpoint_id": "ckpt-0000004-fd86afc0-a489d448",
+    "path": "assignment1\\runs\\gpu-graph-final-preflight\\checkpoints\\ckpt-0000004-fd86afc0-a489d448\\model.pt",
+    "dir": "assignment1\\runs\\gpu-graph-final-preflight\\checkpoints\\ckpt-0000004-fd86afc0-a489d448",
+    "update": 4,
+    "model_sha256": "fd86afc01afc6ac6e60da3faf26ff7085155e7cfb25a032113fca0309f244c16"
+  },
+  "audit": {
+    "events": 6,
+    "total_updates": 4,
+    "total_positions": 256,
+    "total_games": 8,
+    "total_simulations": 18848,
+    "total_eval_games": 0,
+    "rollbacks": 0,
+    "promotions": 0,
+    "teacher_updates": 0,
+    "truncated_games": 0
+  },
+  "last_checkpoint": {
+    "checkpoint_id": "ckpt-0000004-fd86afc0-a489d448",
+    "update": 4,
+    "parent": "ckpt-0000000-8ec8929d-91fd4504",
+    "model_sha256": "fd86afc01afc6ac6e60da3faf26ff7085155e7cfb25a032113fca0309f244c16",
+    "state_sha256": "a489d4484bd2a170b2894285a18aee6047ae8e29c5efd634499c7f29d8d15d48",
+    "model_file": "model.pt",
+    "created_at": "2026-09-30T03:17:58.250727+00:00",
+    "metrics": {
+      "final": true
+    },
+    "path": "assignment1\\runs\\gpu-graph-final-preflight\\checkpoints\\ckpt-0000004-fd86afc0-a489d448\\model.pt",
+    "dir": "assignment1\\runs\\gpu-graph-final-preflight\\checkpoints\\ckpt-0000004-fd86afc0-a489d448"
+  },
+  "elapsed_s": 35.58216519997222
+}

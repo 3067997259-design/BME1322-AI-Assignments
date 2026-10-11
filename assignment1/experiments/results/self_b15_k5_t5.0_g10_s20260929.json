@@ -1,0 +1,1263 @@
+{
+  "config": {
+    "board": 15,
+    "win": 5,
+    "time": 5.0
+  },
+  "opponent": "self",
+  "games_requested": 10,
+  "seed": 20260929,
+  "results": [
+    {
+      "game_idx": 1,
+      "winner_color": "white",
+      "reason": "5-in-a-row",
+      "moves": 10,
+      "fault": null,
+      "side_impl": {
+        "1": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfA",
+          "side": 1
+        },
+        "2": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfB",
+          "side": 2
+        }
+      },
+      "moves_log": [
+        {
+          "move_no": 1,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            7,
+            7
+          ],
+          "elapsed_s": 0.0025202000106219202
+        },
+        {
+          "move_no": 2,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            8,
+            6
+          ],
+          "elapsed_s": 4.5019404999911785
+        },
+        {
+          "move_no": 3,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            7,
+            6
+          ],
+          "elapsed_s": 4.501844699989306
+        },
+        {
+          "move_no": 4,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            7,
+            5
+          ],
+          "elapsed_s": 4.500628300011158
+        },
+        {
+          "move_no": 5,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            6,
+            6
+          ],
+          "elapsed_s": 4.502392199996393
+        },
+        {
+          "move_no": 6,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            6,
+            4
+          ],
+          "elapsed_s": 4.5018139999883715
+        },
+        {
+          "move_no": 7,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            5,
+            5
+          ],
+          "elapsed_s": 4.503268600004958
+        },
+        {
+          "move_no": 8,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            5,
+            3
+          ],
+          "elapsed_s": 4.500916400022106
+        },
+        {
+          "move_no": 9,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            4,
+            2
+          ],
+          "elapsed_s": 0.002060300001176074
+        },
+        {
+          "move_no": 10,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            9,
+            7
+          ],
+          "elapsed_s": 0.0015055000258143991
+        }
+      ]
+    },
+    {
+      "game_idx": 2,
+      "winner_color": "white",
+      "reason": "5-in-a-row",
+      "moves": 10,
+      "fault": null,
+      "side_impl": {
+        "1": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfB",
+          "side": 1
+        },
+        "2": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfA",
+          "side": 2
+        }
+      },
+      "moves_log": [
+        {
+          "move_no": 1,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            7,
+            7
+          ],
+          "elapsed_s": 0.0022327000042423606
+        },
+        {
+          "move_no": 2,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            8,
+            6
+          ],
+          "elapsed_s": 4.500646899978165
+        },
+        {
+          "move_no": 3,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            7,
+            6
+          ],
+          "elapsed_s": 4.5027180000033695
+        },
+        {
+          "move_no": 4,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            7,
+            5
+          ],
+          "elapsed_s": 4.501142799999798
+        },
+        {
+          "move_no": 5,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            6,
+            6
+          ],
+          "elapsed_s": 4.500679999997374
+        },
+        {
+          "move_no": 6,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            6,
+            4
+          ],
+          "elapsed_s": 4.50132000001031
+        },
+        {
+          "move_no": 7,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            5,
+            5
+          ],
+          "elapsed_s": 4.50118079999811
+        },
+        {
+          "move_no": 8,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            5,
+            3
+          ],
+          "elapsed_s": 4.502104599989252
+        },
+        {
+          "move_no": 9,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            4,
+            2
+          ],
+          "elapsed_s": 0.002008699986618012
+        },
+        {
+          "move_no": 10,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            9,
+            7
+          ],
+          "elapsed_s": 0.001019700022879988
+        }
+      ]
+    },
+    {
+      "game_idx": 3,
+      "winner_color": "white",
+      "reason": "5-in-a-row",
+      "moves": 10,
+      "fault": null,
+      "side_impl": {
+        "1": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfA",
+          "side": 1
+        },
+        "2": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfB",
+          "side": 2
+        }
+      },
+      "moves_log": [
+        {
+          "move_no": 1,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            7,
+            7
+          ],
+          "elapsed_s": 0.002366700005950406
+        },
+        {
+          "move_no": 2,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            8,
+            6
+          ],
+          "elapsed_s": 4.500980100012384
+        },
+        {
+          "move_no": 3,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            7,
+            6
+          ],
+          "elapsed_s": 4.500127200008137
+        },
+        {
+          "move_no": 4,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            7,
+            5
+          ],
+          "elapsed_s": 4.501560700009577
+        },
+        {
+          "move_no": 5,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            6,
+            6
+          ],
+          "elapsed_s": 4.500647699984256
+        },
+        {
+          "move_no": 6,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            6,
+            4
+          ],
+          "elapsed_s": 4.501778999983799
+        },
+        {
+          "move_no": 7,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            5,
+            5
+          ],
+          "elapsed_s": 4.500452300009783
+        },
+        {
+          "move_no": 8,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            5,
+            3
+          ],
+          "elapsed_s": 4.500527399999555
+        },
+        {
+          "move_no": 9,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            4,
+            2
+          ],
+          "elapsed_s": 0.0022554000024683774
+        },
+        {
+          "move_no": 10,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            9,
+            7
+          ],
+          "elapsed_s": 0.0011236999998800457
+        }
+      ]
+    },
+    {
+      "game_idx": 4,
+      "winner_color": "white",
+      "reason": "5-in-a-row",
+      "moves": 10,
+      "fault": null,
+      "side_impl": {
+        "1": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfB",
+          "side": 1
+        },
+        "2": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfA",
+          "side": 2
+        }
+      },
+      "moves_log": [
+        {
+          "move_no": 1,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            7,
+            7
+          ],
+          "elapsed_s": 0.002292400022270158
+        },
+        {
+          "move_no": 2,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            8,
+            6
+          ],
+          "elapsed_s": 4.502318000013474
+        },
+        {
+          "move_no": 3,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            7,
+            6
+          ],
+          "elapsed_s": 4.5032631999929436
+        },
+        {
+          "move_no": 4,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            7,
+            5
+          ],
+          "elapsed_s": 4.500724400015315
+        },
+        {
+          "move_no": 5,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            6,
+            6
+          ],
+          "elapsed_s": 4.500205599993933
+        },
+        {
+          "move_no": 6,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            6,
+            4
+          ],
+          "elapsed_s": 4.502050300012343
+        },
+        {
+          "move_no": 7,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            5,
+            5
+          ],
+          "elapsed_s": 4.500307800015435
+        },
+        {
+          "move_no": 8,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            5,
+            3
+          ],
+          "elapsed_s": 4.501312400010647
+        },
+        {
+          "move_no": 9,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            4,
+            2
+          ],
+          "elapsed_s": 0.003151100012473762
+        },
+        {
+          "move_no": 10,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            9,
+            7
+          ],
+          "elapsed_s": 0.0007945999968796968
+        }
+      ]
+    },
+    {
+      "game_idx": 5,
+      "winner_color": "white",
+      "reason": "5-in-a-row",
+      "moves": 10,
+      "fault": null,
+      "side_impl": {
+        "1": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfA",
+          "side": 1
+        },
+        "2": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfB",
+          "side": 2
+        }
+      },
+      "moves_log": [
+        {
+          "move_no": 1,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            7,
+            7
+          ],
+          "elapsed_s": 0.0013891999842599034
+        },
+        {
+          "move_no": 2,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            8,
+            6
+          ],
+          "elapsed_s": 4.502618099999381
+        },
+        {
+          "move_no": 3,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            7,
+            6
+          ],
+          "elapsed_s": 4.5018938000139315
+        },
+        {
+          "move_no": 4,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            7,
+            5
+          ],
+          "elapsed_s": 4.502368300018134
+        },
+        {
+          "move_no": 5,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            6,
+            6
+          ],
+          "elapsed_s": 4.502165100013372
+        },
+        {
+          "move_no": 6,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            6,
+            4
+          ],
+          "elapsed_s": 4.501962999987882
+        },
+        {
+          "move_no": 7,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            5,
+            5
+          ],
+          "elapsed_s": 4.502366100001382
+        },
+        {
+          "move_no": 8,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            5,
+            3
+          ],
+          "elapsed_s": 4.502478200010955
+        },
+        {
+          "move_no": 9,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            4,
+            2
+          ],
+          "elapsed_s": 0.0022981000074651092
+        },
+        {
+          "move_no": 10,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            9,
+            7
+          ],
+          "elapsed_s": 0.0010796000133268535
+        }
+      ]
+    },
+    {
+      "game_idx": 6,
+      "winner_color": "white",
+      "reason": "5-in-a-row",
+      "moves": 10,
+      "fault": null,
+      "side_impl": {
+        "1": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfB",
+          "side": 1
+        },
+        "2": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfA",
+          "side": 2
+        }
+      },
+      "moves_log": [
+        {
+          "move_no": 1,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            7,
+            7
+          ],
+          "elapsed_s": 0.002130100008798763
+        },
+        {
+          "move_no": 2,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            8,
+            6
+          ],
+          "elapsed_s": 4.5011474000057206
+        },
+        {
+          "move_no": 3,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            7,
+            6
+          ],
+          "elapsed_s": 4.501751500007231
+        },
+        {
+          "move_no": 4,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            7,
+            5
+          ],
+          "elapsed_s": 4.502163900004234
+        },
+        {
+          "move_no": 5,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            6,
+            6
+          ],
+          "elapsed_s": 4.500479500013171
+        },
+        {
+          "move_no": 6,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            6,
+            4
+          ],
+          "elapsed_s": 4.501817600015784
+        },
+        {
+          "move_no": 7,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            5,
+            5
+          ],
+          "elapsed_s": 4.500307999987854
+        },
+        {
+          "move_no": 8,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            5,
+            3
+          ],
+          "elapsed_s": 4.501284199999645
+        },
+        {
+          "move_no": 9,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            4,
+            2
+          ],
+          "elapsed_s": 0.0022179999796207994
+        },
+        {
+          "move_no": 10,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            9,
+            7
+          ],
+          "elapsed_s": 0.001029300008667633
+        }
+      ]
+    },
+    {
+      "game_idx": 7,
+      "winner_color": "white",
+      "reason": "5-in-a-row",
+      "moves": 10,
+      "fault": null,
+      "side_impl": {
+        "1": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfA",
+          "side": 1
+        },
+        "2": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfB",
+          "side": 2
+        }
+      },
+      "moves_log": [
+        {
+          "move_no": 1,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            7,
+            7
+          ],
+          "elapsed_s": 0.0017297000158578157
+        },
+        {
+          "move_no": 2,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            8,
+            6
+          ],
+          "elapsed_s": 4.50109030000749
+        },
+        {
+          "move_no": 3,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            7,
+            6
+          ],
+          "elapsed_s": 4.5016157000209205
+        },
+        {
+          "move_no": 4,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            7,
+            5
+          ],
+          "elapsed_s": 4.50313830000232
+        },
+        {
+          "move_no": 5,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            6,
+            6
+          ],
+          "elapsed_s": 4.501348099991446
+        },
+        {
+          "move_no": 6,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            6,
+            4
+          ],
+          "elapsed_s": 4.502444900019327
+        },
+        {
+          "move_no": 7,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            5,
+            5
+          ],
+          "elapsed_s": 4.503071199986152
+        },
+        {
+          "move_no": 8,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            5,
+            3
+          ],
+          "elapsed_s": 4.502663499995833
+        },
+        {
+          "move_no": 9,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            4,
+            2
+          ],
+          "elapsed_s": 0.0021380000107456
+        },
+        {
+          "move_no": 10,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            9,
+            7
+          ],
+          "elapsed_s": 0.0011400999792385846
+        }
+      ]
+    },
+    {
+      "game_idx": 8,
+      "winner_color": "white",
+      "reason": "5-in-a-row",
+      "moves": 10,
+      "fault": null,
+      "side_impl": {
+        "1": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfB",
+          "side": 1
+        },
+        "2": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfA",
+          "side": 2
+        }
+      },
+      "moves_log": [
+        {
+          "move_no": 1,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            7,
+            7
+          ],
+          "elapsed_s": 0.0022393999970518053
+        },
+        {
+          "move_no": 2,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            8,
+            6
+          ],
+          "elapsed_s": 4.502016100013861
+        },
+        {
+          "move_no": 3,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            7,
+            6
+          ],
+          "elapsed_s": 4.501561599987326
+        },
+        {
+          "move_no": 4,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            7,
+            5
+          ],
+          "elapsed_s": 4.502774499997031
+        },
+        {
+          "move_no": 5,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            6,
+            6
+          ],
+          "elapsed_s": 4.500341300008586
+        },
+        {
+          "move_no": 6,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            6,
+            4
+          ],
+          "elapsed_s": 4.503238000004785
+        },
+        {
+          "move_no": 7,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            5,
+            5
+          ],
+          "elapsed_s": 4.500239799992414
+        },
+        {
+          "move_no": 8,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            5,
+            3
+          ],
+          "elapsed_s": 4.503657099994598
+        },
+        {
+          "move_no": 9,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            4,
+            2
+          ],
+          "elapsed_s": 0.002344700013054535
+        },
+        {
+          "move_no": 10,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            9,
+            7
+          ],
+          "elapsed_s": 0.001239599980181083
+        }
+      ]
+    },
+    {
+      "game_idx": 9,
+      "winner_color": "white",
+      "reason": "5-in-a-row",
+      "moves": 10,
+      "fault": null,
+      "side_impl": {
+        "1": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfA",
+          "side": 1
+        },
+        "2": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfB",
+          "side": 2
+        }
+      },
+      "moves_log": [
+        {
+          "move_no": 1,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            7,
+            7
+          ],
+          "elapsed_s": 0.0022746000031474978
+        },
+        {
+          "move_no": 2,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            8,
+            6
+          ],
+          "elapsed_s": 4.501055900007486
+        },
+        {
+          "move_no": 3,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            7,
+            6
+          ],
+          "elapsed_s": 4.502903000015067
+        },
+        {
+          "move_no": 4,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            7,
+            5
+          ],
+          "elapsed_s": 4.503539900004398
+        },
+        {
+          "move_no": 5,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            6,
+            6
+          ],
+          "elapsed_s": 4.500533700018423
+        },
+        {
+          "move_no": 6,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            6,
+            4
+          ],
+          "elapsed_s": 4.50264610000886
+        },
+        {
+          "move_no": 7,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            5,
+            5
+          ],
+          "elapsed_s": 4.501134499994805
+        },
+        {
+          "move_no": 8,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            5,
+            3
+          ],
+          "elapsed_s": 4.501220999984071
+        },
+        {
+          "move_no": 9,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            4,
+            2
+          ],
+          "elapsed_s": 0.0021209000260569155
+        },
+        {
+          "move_no": 10,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            9,
+            7
+          ],
+          "elapsed_s": 0.0010528999846428633
+        }
+      ]
+    },
+    {
+      "game_idx": 10,
+      "winner_color": "white",
+      "reason": "5-in-a-row",
+      "moves": 10,
+      "fault": null,
+      "side_impl": {
+        "1": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfB",
+          "side": 1
+        },
+        "2": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfA",
+          "side": 2
+        }
+      },
+      "moves_log": [
+        {
+          "move_no": 1,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            7,
+            7
+          ],
+          "elapsed_s": 0.0022088000259827822
+        },
+        {
+          "move_no": 2,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            8,
+            6
+          ],
+          "elapsed_s": 4.5024151999969035
+        },
+        {
+          "move_no": 3,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            7,
+            6
+          ],
+          "elapsed_s": 4.502812100021401
+        },
+        {
+          "move_no": 4,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            7,
+            5
+          ],
+          "elapsed_s": 4.50057969999034
+        },
+        {
+          "move_no": 5,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            6,
+            6
+          ],
+          "elapsed_s": 4.503079100017203
+        },
+        {
+          "move_no": 6,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            6,
+            4
+          ],
+          "elapsed_s": 4.502326200017706
+        },
+        {
+          "move_no": 7,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            5,
+            5
+          ],
+          "elapsed_s": 4.5003578000178095
+        },
+        {
+          "move_no": 8,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            5,
+            3
+          ],
+          "elapsed_s": 4.501753899996402
+        },
+        {
+          "move_no": 9,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            4,
+            2
+          ],
+          "elapsed_s": 0.001970799989067018
+        },
+        {
+          "move_no": 10,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            9,
+            7
+          ],
+          "elapsed_s": 0.0006711999885737896
+        }
+      ]
+    }
+  ],
+  "per_color": {
+    "BLACK": {
+      "win": 0,
+      "lose": 10,
+      "draw": 0
+    },
+    "WHITE": {
+      "win": 10,
+      "lose": 0,
+      "draw": 0
+    }
+  },
+  "fault_count": 0,
+  "moves_time_sum": 315.1738231003401,
+  "moves_time_max": 4.503657099994598,
+  "moves_count": 100,
+  "self_play_avg_moves": 10.0,
+  "meta": {
+    "py": "3.13.14",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "time": "2026-09-29T11:21:02",
+    "cwd": "D:\\SHTU 第二学年 第一学期\\人工智能\\BME1322-AI-Assignments",
+    "argv": [
+      "--opponent",
+      "self",
+      "--board",
+      "15",
+      "--win",
+      "5",
+      "--time",
+      "5.0",
+      "--games",
+      "10",
+      "--seed",
+      "20260929"
+    ],
+    "git": {
+      "head": "e52cb58",
+      "dirty": true
+    }
+  }
+}

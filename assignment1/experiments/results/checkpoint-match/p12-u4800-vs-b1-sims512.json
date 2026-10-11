@@ -1,0 +1,130 @@
+{
+  "schema": "checkpoint-match/v1",
+  "a": {
+    "path": "assignment1\\runs\\rtx3060-pilot-12-coach\\checkpoints\\ckpt-0004800-95332459-33b79d30\\model.pt",
+    "update": 4800,
+    "run": "rtx3060-pilot-12-coach",
+    "model_id": "A"
+  },
+  "b": {
+    "path": null,
+    "update": null,
+    "run": "b1",
+    "model_id": "B1"
+  },
+  "settings": {
+    "openings_per_rule": 64,
+    "rules": "5x3,9x4,15x5",
+    "simulations": 512,
+    "seed": 20261010,
+    "device": "cuda",
+    "temperature": 0.0,
+    "add_noise": false,
+    "multi_prefix": false,
+    "b_path": "assignment1/gomoku_ai.py",
+    "b1_time_limit_s": 0.1,
+    "time_limit_s": 0.0
+  },
+  "elapsed_s": 695.8,
+  "a_score": 0.4092592592592592,
+  "a_score_unweighted": 0.3158,
+  "a_score_ci95": [
+    0.3398,
+    0.4769
+  ],
+  "games": 114,
+  "a_wins": 36,
+  "a_losses": 78,
+  "draws": 0,
+  "faults": 0,
+  "fault_details": [],
+  "truncated": false,
+  "per_rule": {
+    "(5, 3)": {
+      "games": 12,
+      "score": 0.5
+    },
+    "(9, 4)": {
+      "games": 30,
+      "score": 0.5333
+    },
+    "(15, 5)": {
+      "games": 72,
+      "score": 0.1944
+    }
+  },
+  "by_color": {
+    "A_black": {
+      "games": 57,
+      "wins": 26,
+      "losses": 31,
+      "draws": 0
+    },
+    "A_white": {
+      "games": 57,
+      "wins": 10,
+      "losses": 47,
+      "draws": 0
+    }
+  },
+  "pair_scores": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    1.0,
+    0.5,
+    1.0,
+    0.0,
+    1.0,
+    0.5,
+    0.0,
+    0.0,
+    0.5,
+    1.0,
+    0.0,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.5,
+    0.0,
+    0.0,
+    0.5,
+    0.0,
+    0.0
+  ],
+  "pairs": 57
+}

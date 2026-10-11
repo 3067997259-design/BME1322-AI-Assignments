@@ -1,0 +1,7 @@
+{
+  "checkpoint_id": "ckpt-0000000-247dd40c-1b708bb7",
+  "path": "assignment1\\experiments\\results\\training-speed\\20261004-oldbench-8a\\cuda-shared-8\\checkpoints\\ckpt-0000000-247dd40c-1b708bb7\\model.pt",
+  "dir": "assignment1\\experiments\\results\\training-speed\\20261004-oldbench-8a\\cuda-shared-8\\checkpoints\\ckpt-0000000-247dd40c-1b708bb7",
+  "update": 0,
+  "model_sha256": "247dd40cdea4c79b24c04698bca3ca94e6c70db847499058c947df54c0c0706b"
+}

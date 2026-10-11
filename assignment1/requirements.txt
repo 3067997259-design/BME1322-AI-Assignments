@@ -1,0 +1,9 @@
+# Assignment 1 基础版依赖说明
+#
+# 基础版无第三方 pip 依赖：仅使用 Python 标准库 + numpy（numpy 也是题面允许项，
+# 当前实现暂不需要，如后续使用须先在此钉版本并说明用途）。
+# GUI 使用标准库自带的 Tkinter（tkinter/ttk），无需 pip 安装。
+#
+# 验证环境：Windows 11 · Python 3.13.x。
+# 检查本机 GUI 是否可用（会短暂弹出一个 Tk 测试窗口，关闭即可）：
+#   python -m tkinter

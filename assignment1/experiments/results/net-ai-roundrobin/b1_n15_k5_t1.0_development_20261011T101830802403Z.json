@@ -1,0 +1,3237 @@
+{
+  "schema_version": 2,
+  "config": {
+    "board": 15,
+    "win": 5,
+    "time": 1.0
+  },
+  "seed": 20260929,
+  "split": "development",
+  "requested_games": 8,
+  "implementations": {
+    "A": {
+      "file": "gomoku_ai.py",
+      "sha256": "92236509e2ae70dae68430d7b48c8499e277e1adf8d4d3f5f3e8060f0c488081"
+    },
+    "B": {
+      "file": "gomoku_ai.py",
+      "sha256": "112cd1e433691e30eac1c69e18501a628f27718dd24a86819024aab79c88d407"
+    }
+  },
+  "meta": {
+    "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "argv": [
+      "D:\\SHTU 第二学年 第一学期\\人工智能\\BME1322-AI-Assignments\\assignment1\\experiments\\run_matches.py",
+      "--ai-a",
+      "assignment1/net_ai/gomoku_ai.py",
+      "--opponent",
+      "b1",
+      "--board",
+      "15",
+      "--win",
+      "5",
+      "--time",
+      "1.0",
+      "--games",
+      "8",
+      "--split",
+      "development",
+      "--output-dir",
+      "assignment1/experiments/results/net-ai-roundrobin"
+    ],
+    "time": "2026-10-11T10:18:29.739847+00:00",
+    "source_hashes": {
+      "__init__.py": "b65e0f9fd11bc187307675614f7a131e9752442a2c6dd6ea329dd2a9af0ce0e1",
+      "ai_runner.py": "e71bfd44e1cdd87f2de6b62d9c9962023ac0e310fe13fbfe3e702eb5b765b8fc",
+      "compare_runs.py": "649fa3c91a7cef6df7eaefcd2b4761016aa5ab500fff5a50c40cf75977185de1",
+      "experiments\\audit_legacy.py": "5f6acb925d4be248f897b5d69b91dd71b106defcea4f38ebe53b107cea004a7c",
+      "experiments\\benchmark_actor_inference.py": "76db182d7a32bc80b2d80260beeb4bb84ac2c758a0a6445f96ec48af048e86ad",
+      "experiments\\benchmark_eval.py": "8ac4efec4f6c8497841cbe98ddddb03b98afcd1c31e052746849d56892377363",
+      "experiments\\check_b1_strategy_fixes.py": "435fc67d72cdd950aa20e75007782203344e5f0380b2a6a755a0d7b4eb28828f",
+      "experiments\\diagnose_inference_cost.py": "30f275dbfdab95bb72581df4e413fc4ffe1c4fe012b5bf8411e06ae4bbca6781",
+      "experiments\\match_checkpoints.py": "77939d3bd438a1462de2acc4df7950a205482907c2650330ced3b750d4981bc6",
+      "experiments\\preflight_performance.py": "e73a0019d992a44cbfa4598fd014e534498fea11b21e94cdedd09ee473c2f85b",
+      "experiments\\preflight_training.py": "b55ed80e812b13934098dda952b489c0ef86a0d5bb365faad2dac50047c7f3a1",
+      "experiments\\run_matches.py": "098be737580d3433c19a65337727943eb2a07693b69afc45a59311687feac4fc",
+      "experiments\\run_r1.py": "cf0afee42b3b30325d3909a0ee141ab6e4d031d12bf8d7cd84a65fea91d78226",
+      "experiments\\tactics.py": "46f1efd09611f73e15691db9b047cba6a6294c8e732cd446948edef2b3a7458f",
+      "experiments\\tune_training_speed.py": "e463e72e140914a7aff8e0c8695677123de92951c93ca2670c541ff8fbfb4c6f",
+      "gomoku_ai.py": "112cd1e433691e30eac1c69e18501a628f27718dd24a86819024aab79c88d407",
+      "gomoku_game.py": "0b0c856fe071eda1cf738332044e1697111a9b62d485fa2a178047ab519f999b",
+      "gui.py": "ba869fd75f2839f94d452bcf71e4e01657e84d9a6ed775b03e258a5902ac93e9",
+      "main.py": "6d726648ebffddc6fa8a9e263d4faf595148a9da1c2e42f62c3be18231a7b577",
+      "make_cloud_bundle.py": "c5a360a3491ff8fb84bad000cc03cc94ffb50639d785c2a7e431654e6a21cd48",
+      "mcts_ai.py": "8a308446d9a212c70502390acf3569560249e73cd85661bb8efbcbd0c36606aa",
+      "mcts_random_ai.py": "c4901d0bc0f2f9be9748f4becb70f88a143635dea86701c0d2b98d2b40b43674",
+      "net_ai\\gomoku_ai.py": "92236509e2ae70dae68430d7b48c8499e277e1adf8d4d3f5f3e8060f0c488081",
+      "net_ai_cap96\\gomoku_ai.py": "f1ad42b29ba59295f4a85b748b6989b99360e2e167fcaa9d6dcb058cbf8ac5b4",
+      "random_ai.py": "86bb8a1fecb85e8a207bc904d4bb262caf38081340890bbd7dfb46e5f83d33f0",
+      "records.py": "659ebd312e768c1dd4945f28fba2f8ef0a22f0ae035bcf00ea7ac64c72932d10",
+      "runs\\b1-opponent-pilot-01\\supervise.py": "fcb62351d1c6884e1706c826a5e0b234ea4000e2844083daa8571701304f8da2",
+      "runs\\rtx3060-pilot-01\\supervise.py": "714ac767b9d1567918018dc008b49e0c4c3b0a7f900c72b746b08e76064e788b",
+      "runs\\rtx3060-pilot-02\\supervise-resume-01.py": "d9bcc8acd1731b0856446c3f4fe2f3ca8c42f9c3198047b10586c5b22dbc8b83",
+      "runs\\rtx3060-pilot-02\\supervise.py": "3e7513601bd0be27b0a30d6e3abf083ded25c08a3eb764f239b14e930ba818dd",
+      "training\\__init__.py": "b779ac9afb78537837efbcf8b77df36d4d4152620868618b11cdca77e7047f07",
+      "training\\actors.py": "7b34b67d8c0200e62681cd361cf7886b9708a6b0d3e6e37408f04c4ea7644906",
+      "training\\adapter.py": "dee50be065c3febac5642bc349fa1bdad2348aad074e4f38d80ecc32522d5840",
+      "training\\b1_evaluation.py": "914fe5b197ebd9953d296041a59ec246baf142a45e296d740fa70fabf65da9e4",
+      "training\\b1_policy.py": "1c8e918aea4a24eb2cd22b9853142d524d1484d3b3b3a91d0b69d228520eb1bd",
+      "training\\b1_stage.py": "225788d47e9f2647b0e68ad77ce38fddcfca66f38728b6b6a673f8bfdd96af70",
+      "training\\behavior_cloning.py": "e5fc77a4ddcd0eb0febf9c1389b5f998324df6601def673535790a4850121dbc",
+      "training\\checkpoints.py": "7e3a5d9e6e7d40ed97ee7eec2ceddabde574219902a313f9e3ab0ff1b86f2cc3",
+      "training\\cli.py": "23355c343d5878db3f4542994b5fb17b9f554047ac02ad2466816883af40b0d3",
+      "training\\config.py": "55d2d2f648bf9e0755c47a3bc450ab76ac319bdadefae0b942bc129e9bd3274b",
+      "training\\coordinator.py": "4b9bec5198d0e03f0ed57f26501243f2e345d57e9ce7ac7b923d971a4c7772e4",
+      "training\\encoding.py": "b2bcdfb30b3a2ef2efa6bb519b42d4723edffcca4070a3fc0a7b32bb0cb2a0df",
+      "training\\evaluation.py": "ede5bb954607e7baf7ccaf2cb29d63c75b44e3d97699d0f7d91921b151d769ec",
+      "training\\evaluator.py": "88efbecaf251a76975c93d4047f437acadd5749b2f49d64050cfa844bcd17f5f",
+      "training\\inference_server.py": "6f716e11b1d5d83209f062046b41457527becfa3210db542f465bbf32d408c6f",
+      "training\\learner.py": "748229ac390872967f55c0fb21cf64cfa08c5adcd6459e0777189db8c3808c20",
+      "training\\network.py": "ca93380d30930706fc47eb1cf4cda43d037a53ac23e38d4cda480de21b3e1088",
+      "training\\openings.py": "f95a1161074f0f3794ea7e158f876c6c37ab737156e63df07e27399dee1e9db7",
+      "training\\opponents.py": "526f7c294265389b9ce7a7d6f3f13aa266a7335add04533b74143947cf34a441",
+      "training\\puct.py": "a3432467394ccc9248014ee1fc9c59a34f7d4926042b35b79b25a4704665c4e1",
+      "training\\replay.py": "4e9ca3c9f4499f4d6ef6f0104483ae6d2831f2674e0c043003227f2209622819",
+      "training\\samples.py": "b8b58b080be368b0037c54c37abac0e21752e3b9835673bf84ee74baa91b1871",
+      "training\\tactics.py": "e8b6fad540a32302bda0610874faa5bf95af66fd969ef1eb759b61ba015487ef",
+      "vendor\\arena.py": "b719af6343b037da60f044ec1cf100133fbbc850175eac837d01ac7600130bf3",
+      "verify_cloud_env.py": "4dcb4a7117664a1542aaf085803e24dc2751fb2600602dd9f6ccbefbf5981803"
+    }
+  },
+  "games": [
+    {
+      "labels": {
+        "1": "A",
+        "2": "B"
+      },
+      "record": {
+        "schema_version": 1,
+        "created_at": "2026-10-11T10:18:36.064423+00:00",
+        "config": {
+          "board": 15,
+          "win": 5
+        },
+        "metadata": {
+          "time_limit_s": 1.0,
+          "seed": 20260929,
+          "opening": {
+            "id": 0,
+            "moves": [
+              [
+                7,
+                7
+              ],
+              [
+                6,
+                9
+              ]
+            ],
+            "family": "c6534dc98297e54c8aabe0f71435e2d0112c69b12fff8c78def6ee7529206dc0"
+          },
+          "players": {
+            "1": {
+              "label": "A",
+              "source": {
+                "file": "gomoku_ai.py",
+                "sha256": "92236509e2ae70dae68430d7b48c8499e277e1adf8d4d3f5f3e8060f0c488081"
+              }
+            }
+          },
+          "failure_player": 1
+        },
+        "moves": [
+          {
+            "move_no": 1,
+            "player": 1,
+            "move": [
+              7,
+              7
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 2,
+            "player": 2,
+            "move": [
+              6,
+              9
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          }
+        ],
+        "outcome": {
+          "winner": 2,
+          "reason": "exception",
+          "detail": "initialization: AI 初始化超时"
+        },
+        "final_board": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "attempts": [],
+      "fault_impl": "A"
+    },
+    {
+      "labels": {
+        "1": "B",
+        "2": "A"
+      },
+      "record": {
+        "schema_version": 1,
+        "created_at": "2026-10-11T10:18:41.598635+00:00",
+        "config": {
+          "board": 15,
+          "win": 5
+        },
+        "metadata": {
+          "time_limit_s": 1.0,
+          "seed": 20260929,
+          "opening": {
+            "id": 0,
+            "moves": [
+              [
+                7,
+                7
+              ],
+              [
+                6,
+                9
+              ]
+            ],
+            "family": "c6534dc98297e54c8aabe0f71435e2d0112c69b12fff8c78def6ee7529206dc0"
+          },
+          "players": {
+            "1": {
+              "label": "B",
+              "source": {
+                "file": "gomoku_ai.py",
+                "sha256": "112cd1e433691e30eac1c69e18501a628f27718dd24a86819024aab79c88d407"
+              },
+              "name": "B1-AlphaBeta"
+            },
+            "2": {
+              "label": "A",
+              "source": {
+                "file": "gomoku_ai.py",
+                "sha256": "92236509e2ae70dae68430d7b48c8499e277e1adf8d4d3f5f3e8060f0c488081"
+              }
+            }
+          },
+          "failure_player": 2
+        },
+        "moves": [
+          {
+            "move_no": 1,
+            "player": 1,
+            "move": [
+              7,
+              7
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 2,
+            "player": 2,
+            "move": [
+              6,
+              9
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          }
+        ],
+        "outcome": {
+          "winner": 1,
+          "reason": "exception",
+          "detail": "initialization: AI 初始化超时"
+        },
+        "final_board": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "attempts": [],
+      "fault_impl": "A"
+    },
+    {
+      "labels": {
+        "1": "A",
+        "2": "B"
+      },
+      "record": {
+        "schema_version": 1,
+        "created_at": "2026-10-11T10:18:46.850202+00:00",
+        "config": {
+          "board": 15,
+          "win": 5
+        },
+        "metadata": {
+          "time_limit_s": 1.0,
+          "seed": 20260930,
+          "opening": {
+            "id": 1,
+            "moves": [
+              [
+                7,
+                7
+              ],
+              [
+                9,
+                8
+              ],
+              [
+                8,
+                5
+              ],
+              [
+                9,
+                6
+              ]
+            ],
+            "family": "8e8ffb9cdce842c810206733688d7f6aca0e351a8a8521d12f3acfaf64bd6dc5"
+          },
+          "players": {
+            "1": {
+              "label": "A",
+              "source": {
+                "file": "gomoku_ai.py",
+                "sha256": "92236509e2ae70dae68430d7b48c8499e277e1adf8d4d3f5f3e8060f0c488081"
+              }
+            }
+          },
+          "failure_player": 1
+        },
+        "moves": [
+          {
+            "move_no": 1,
+            "player": 1,
+            "move": [
+              7,
+              7
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 2,
+            "player": 2,
+            "move": [
+              9,
+              8
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 3,
+            "player": 1,
+            "move": [
+              8,
+              5
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 4,
+            "player": 2,
+            "move": [
+              9,
+              6
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          }
+        ],
+        "outcome": {
+          "winner": 2,
+          "reason": "exception",
+          "detail": "initialization: AI 初始化超时"
+        },
+        "final_board": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "attempts": [],
+      "fault_impl": "A"
+    },
+    {
+      "labels": {
+        "1": "B",
+        "2": "A"
+      },
+      "record": {
+        "schema_version": 1,
+        "created_at": "2026-10-11T10:18:52.377952+00:00",
+        "config": {
+          "board": 15,
+          "win": 5
+        },
+        "metadata": {
+          "time_limit_s": 1.0,
+          "seed": 20260930,
+          "opening": {
+            "id": 1,
+            "moves": [
+              [
+                7,
+                7
+              ],
+              [
+                9,
+                8
+              ],
+              [
+                8,
+                5
+              ],
+              [
+                9,
+                6
+              ]
+            ],
+            "family": "8e8ffb9cdce842c810206733688d7f6aca0e351a8a8521d12f3acfaf64bd6dc5"
+          },
+          "players": {
+            "1": {
+              "label": "B",
+              "source": {
+                "file": "gomoku_ai.py",
+                "sha256": "112cd1e433691e30eac1c69e18501a628f27718dd24a86819024aab79c88d407"
+              },
+              "name": "B1-AlphaBeta"
+            },
+            "2": {
+              "label": "A",
+              "source": {
+                "file": "gomoku_ai.py",
+                "sha256": "92236509e2ae70dae68430d7b48c8499e277e1adf8d4d3f5f3e8060f0c488081"
+              }
+            }
+          },
+          "failure_player": 2
+        },
+        "moves": [
+          {
+            "move_no": 1,
+            "player": 1,
+            "move": [
+              7,
+              7
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 2,
+            "player": 2,
+            "move": [
+              9,
+              8
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 3,
+            "player": 1,
+            "move": [
+              8,
+              5
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 4,
+            "player": 2,
+            "move": [
+              9,
+              6
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          }
+        ],
+        "outcome": {
+          "winner": 1,
+          "reason": "exception",
+          "detail": "initialization: AI 初始化超时"
+        },
+        "final_board": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "attempts": [],
+      "fault_impl": "A"
+    },
+    {
+      "labels": {
+        "1": "A",
+        "2": "B"
+      },
+      "record": {
+        "schema_version": 1,
+        "created_at": "2026-10-11T10:19:00.355630+00:00",
+        "config": {
+          "board": 15,
+          "win": 5
+        },
+        "metadata": {
+          "time_limit_s": 1.0,
+          "seed": 20260931,
+          "opening": {
+            "id": 2,
+            "moves": [
+              [
+                7,
+                7
+              ],
+              [
+                6,
+                6
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                7,
+                4
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                2
+              ]
+            ],
+            "family": "fb0bae22e9cdeadb98f22ba7cbc33eb5dceee331de06b39395563467493b68ee"
+          },
+          "players": {
+            "1": {
+              "label": "A",
+              "source": {
+                "file": "gomoku_ai.py",
+                "sha256": "92236509e2ae70dae68430d7b48c8499e277e1adf8d4d3f5f3e8060f0c488081"
+              },
+              "name": "net-pilot07-u5000"
+            },
+            "2": {
+              "label": "B",
+              "source": {
+                "file": "gomoku_ai.py",
+                "sha256": "112cd1e433691e30eac1c69e18501a628f27718dd24a86819024aab79c88d407"
+              },
+              "name": "B1-AlphaBeta"
+            }
+          }
+        },
+        "moves": [
+          {
+            "move_no": 1,
+            "player": 1,
+            "move": [
+              7,
+              7
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 2,
+            "player": 2,
+            "move": [
+              6,
+              6
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 3,
+            "player": 1,
+            "move": [
+              8,
+              8
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 4,
+            "player": 2,
+            "move": [
+              7,
+              4
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 5,
+            "player": 1,
+            "move": [
+              8,
+              10
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 6,
+            "player": 2,
+            "move": [
+              8,
+              2
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 7,
+            "player": 1,
+            "move": [
+              8,
+              9
+            ],
+            "elapsed_s": 0.9059089999936987,
+            "search_info": {
+              "expanded_nodes": 209,
+              "visits": 208,
+              "root_tactic": "none",
+              "value_semantics": "alternating",
+              "batch_eval": true,
+              "batch_leaves": 8,
+              "decision": "deadline",
+              "complete": false,
+              "elapsed_s": 0.9057160000083968
+            },
+            "impl": "A"
+          },
+          {
+            "move_no": 8,
+            "player": 2,
+            "move": [
+              7,
+              6
+            ],
+            "elapsed_s": 0.6142454000073485,
+            "search_info": {
+              "version": "B1-AlphaBeta",
+              "completed_depth": 4,
+              "nodes": 302,
+              "prunes": 98,
+              "decision": "search_iterative_deepening",
+              "time_budget_s": 1.0,
+              "candidates": 16,
+              "root_value": -1000000,
+              "elapsed_s": 0.614212900021812
+            },
+            "impl": "B"
+          },
+          {
+            "move_no": 9,
+            "player": 1,
+            "move": [
+              8,
+              7
+            ],
+            "elapsed_s": 0.9022195000143256,
+            "search_info": {
+              "expanded_nodes": 191,
+              "visits": 192,
+              "root_tactic": "none",
+              "value_semantics": "alternating",
+              "batch_eval": true,
+              "batch_leaves": 8,
+              "decision": "deadline",
+              "complete": false,
+              "elapsed_s": 0.9020173999888357
+            },
+            "impl": "A"
+          },
+          {
+            "move_no": 10,
+            "player": 2,
+            "move": [
+              8,
+              6
+            ],
+            "elapsed_s": 0.0017699000018183142,
+            "search_info": {
+              "version": "B1-AlphaBeta",
+              "completed_depth": 0,
+              "nodes": 0,
+              "prunes": 0,
+              "decision": "forced_loss",
+              "time_budget_s": 1.0,
+              "elapsed_s": 0.0017491000180598348
+            },
+            "impl": "B"
+          },
+          {
+            "move_no": 11,
+            "player": 1,
+            "move": [
+              8,
+              11
+            ],
+            "elapsed_s": 0.03214490000391379,
+            "search_info": {
+              "expanded_nodes": 1,
+              "visits": 512,
+              "root_tactic": "immediate_win",
+              "value_semantics": "alternating",
+              "batch_eval": true,
+              "batch_leaves": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.03190060000633821
+            },
+            "impl": "A"
+          }
+        ],
+        "outcome": {
+          "winner": 1,
+          "reason": "win",
+          "detail": "5-in-a-row"
+        },
+        "final_board": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "attempts": [
+        {
+          "player": 1,
+          "impl": "A",
+          "move": [
+            8,
+            9
+          ],
+          "elapsed_s": 0.9059089999936987,
+          "kind": "ok",
+          "error": null,
+          "search_info": {
+            "expanded_nodes": 209,
+            "visits": 208,
+            "root_tactic": "none",
+            "value_semantics": "alternating",
+            "batch_eval": true,
+            "batch_leaves": 8,
+            "decision": "deadline",
+            "complete": false,
+            "elapsed_s": 0.9057160000083968
+          }
+        },
+        {
+          "player": 2,
+          "impl": "B",
+          "move": [
+            7,
+            6
+          ],
+          "elapsed_s": 0.6142454000073485,
+          "kind": "ok",
+          "error": null,
+          "search_info": {
+            "version": "B1-AlphaBeta",
+            "completed_depth": 4,
+            "nodes": 302,
+            "prunes": 98,
+            "decision": "search_iterative_deepening",
+            "time_budget_s": 1.0,
+            "candidates": 16,
+            "root_value": -1000000,
+            "elapsed_s": 0.614212900021812
+          }
+        },
+        {
+          "player": 1,
+          "impl": "A",
+          "move": [
+            8,
+            7
+          ],
+          "elapsed_s": 0.9022195000143256,
+          "kind": "ok",
+          "error": null,
+          "search_info": {
+            "expanded_nodes": 191,
+            "visits": 192,
+            "root_tactic": "none",
+            "value_semantics": "alternating",
+            "batch_eval": true,
+            "batch_leaves": 8,
+            "decision": "deadline",
+            "complete": false,
+            "elapsed_s": 0.9020173999888357
+          }
+        },
+        {
+          "player": 2,
+          "impl": "B",
+          "move": [
+            8,
+            6
+          ],
+          "elapsed_s": 0.0017699000018183142,
+          "kind": "ok",
+          "error": null,
+          "search_info": {
+            "version": "B1-AlphaBeta",
+            "completed_depth": 0,
+            "nodes": 0,
+            "prunes": 0,
+            "decision": "forced_loss",
+            "time_budget_s": 1.0,
+            "elapsed_s": 0.0017491000180598348
+          }
+        },
+        {
+          "player": 1,
+          "impl": "A",
+          "move": [
+            8,
+            11
+          ],
+          "elapsed_s": 0.03214490000391379,
+          "kind": "ok",
+          "error": null,
+          "search_info": {
+            "expanded_nodes": 1,
+            "visits": 512,
+            "root_tactic": "immediate_win",
+            "value_semantics": "alternating",
+            "batch_eval": true,
+            "batch_leaves": 8,
+            "decision": "fixed_simulations",
+            "complete": true,
+            "elapsed_s": 0.03190060000633821
+          }
+        }
+      ],
+      "fault_impl": null
+    },
+    {
+      "labels": {
+        "1": "B",
+        "2": "A"
+      },
+      "record": {
+        "schema_version": 1,
+        "created_at": "2026-10-11T10:19:05.841612+00:00",
+        "config": {
+          "board": 15,
+          "win": 5
+        },
+        "metadata": {
+          "time_limit_s": 1.0,
+          "seed": 20260931,
+          "opening": {
+            "id": 2,
+            "moves": [
+              [
+                7,
+                7
+              ],
+              [
+                6,
+                6
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                7,
+                4
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                2
+              ]
+            ],
+            "family": "fb0bae22e9cdeadb98f22ba7cbc33eb5dceee331de06b39395563467493b68ee"
+          },
+          "players": {
+            "1": {
+              "label": "B",
+              "source": {
+                "file": "gomoku_ai.py",
+                "sha256": "112cd1e433691e30eac1c69e18501a628f27718dd24a86819024aab79c88d407"
+              },
+              "name": "B1-AlphaBeta"
+            },
+            "2": {
+              "label": "A",
+              "source": {
+                "file": "gomoku_ai.py",
+                "sha256": "92236509e2ae70dae68430d7b48c8499e277e1adf8d4d3f5f3e8060f0c488081"
+              }
+            }
+          },
+          "failure_player": 2
+        },
+        "moves": [
+          {
+            "move_no": 1,
+            "player": 1,
+            "move": [
+              7,
+              7
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 2,
+            "player": 2,
+            "move": [
+              6,
+              6
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 3,
+            "player": 1,
+            "move": [
+              8,
+              8
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 4,
+            "player": 2,
+            "move": [
+              7,
+              4
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 5,
+            "player": 1,
+            "move": [
+              8,
+              10
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 6,
+            "player": 2,
+            "move": [
+              8,
+              2
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          }
+        ],
+        "outcome": {
+          "winner": 1,
+          "reason": "exception",
+          "detail": "initialization: AI 初始化超时"
+        },
+        "final_board": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "attempts": [],
+      "fault_impl": "A"
+    },
+    {
+      "labels": {
+        "1": "A",
+        "2": "B"
+      },
+      "record": {
+        "schema_version": 1,
+        "created_at": "2026-10-11T10:19:11.036979+00:00",
+        "config": {
+          "board": 15,
+          "win": 5
+        },
+        "metadata": {
+          "time_limit_s": 1.0,
+          "seed": 20260932,
+          "opening": {
+            "id": 3,
+            "moves": [
+              [
+                7,
+                7
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            "family": "8438eed8e58096a96ccfabde656cd0beb86f50b9583faca0b4cef61a73cfc648"
+          },
+          "players": {
+            "1": {
+              "label": "A",
+              "source": {
+                "file": "gomoku_ai.py",
+                "sha256": "92236509e2ae70dae68430d7b48c8499e277e1adf8d4d3f5f3e8060f0c488081"
+              }
+            }
+          },
+          "failure_player": 1
+        },
+        "moves": [
+          {
+            "move_no": 1,
+            "player": 1,
+            "move": [
+              7,
+              7
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 2,
+            "player": 2,
+            "move": [
+              5,
+              7
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          }
+        ],
+        "outcome": {
+          "winner": 2,
+          "reason": "exception",
+          "detail": "initialization: AI 初始化超时"
+        },
+        "final_board": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "attempts": [],
+      "fault_impl": "A"
+    },
+    {
+      "labels": {
+        "1": "B",
+        "2": "A"
+      },
+      "record": {
+        "schema_version": 1,
+        "created_at": "2026-10-11T10:19:16.525485+00:00",
+        "config": {
+          "board": 15,
+          "win": 5
+        },
+        "metadata": {
+          "time_limit_s": 1.0,
+          "seed": 20260932,
+          "opening": {
+            "id": 3,
+            "moves": [
+              [
+                7,
+                7
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            "family": "8438eed8e58096a96ccfabde656cd0beb86f50b9583faca0b4cef61a73cfc648"
+          },
+          "players": {
+            "1": {
+              "label": "B",
+              "source": {
+                "file": "gomoku_ai.py",
+                "sha256": "112cd1e433691e30eac1c69e18501a628f27718dd24a86819024aab79c88d407"
+              },
+              "name": "B1-AlphaBeta"
+            },
+            "2": {
+              "label": "A",
+              "source": {
+                "file": "gomoku_ai.py",
+                "sha256": "92236509e2ae70dae68430d7b48c8499e277e1adf8d4d3f5f3e8060f0c488081"
+              }
+            }
+          },
+          "failure_player": 2
+        },
+        "moves": [
+          {
+            "move_no": 1,
+            "player": 1,
+            "move": [
+              7,
+              7
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 2,
+            "player": 2,
+            "move": [
+              5,
+              7
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          }
+        ],
+        "outcome": {
+          "winner": 1,
+          "reason": "exception",
+          "detail": "initialization: AI 初始化超时"
+        },
+        "final_board": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "attempts": [],
+      "fault_impl": "A"
+    }
+  ],
+  "summary": {
+    "A": {
+      "wins": 1,
+      "losses": 7,
+      "draws": 0,
+      "faults": 7,
+      "per_color": {
+        "1": {
+          "win": 1,
+          "lose": 3,
+          "draw": 0
+        },
+        "2": {
+          "win": 0,
+          "lose": 4,
+          "draw": 0
+        }
+      },
+      "win_rate": 0.125,
+      "win_rate_wilson95_descriptive": [
+        0.02241690886329617,
+        0.4708948057698615
+      ],
+      "calls": 3,
+      "mean_s": 0.613424466670646,
+      "p95_s": 0.9059089999936987,
+      "max_s": 0.9059089999936987,
+      "mean_completed_depth": null
+    },
+    "B": {
+      "wins": 7,
+      "losses": 1,
+      "draws": 0,
+      "faults": 0,
+      "per_color": {
+        "1": {
+          "win": 4,
+          "lose": 0,
+          "draw": 0
+        },
+        "2": {
+          "win": 3,
+          "lose": 1,
+          "draw": 0
+        }
+      },
+      "win_rate": 0.875,
+      "win_rate_wilson95_descriptive": [
+        0.5291051942301386,
+        0.9775830911367038
+      ],
+      "calls": 2,
+      "mean_s": 0.3080076500045834,
+      "p95_s": 0.6142454000073485,
+      "max_s": 0.6142454000073485,
+      "mean_completed_depth": 2
+    }
+  },
+  "limitations": "墙钟预算会使搜索深度受负载影响；配对/重复开局相关，区间仅作描述。",
+  "completed_games": 8,
+  "distinct_opening_families": 4
+}

@@ -1,0 +1,5 @@
+# 研究训练产物不进入课程提交
+.venv-training/
+runs/
+__pycache__/
+*.pyc

@@ -1,0 +1,19 @@
+{
+  "assignment1\\training\\actors.py": "8632b538e3c47c668b44fc89ba608f0d8404384561f0607f4cef0f7f736b2084",
+  "assignment1\\training\\behavior_cloning.py": "e5fc77a4ddcd0eb0febf9c1389b5f998324df6601def673535790a4850121dbc",
+  "assignment1\\training\\checkpoints.py": "2b25040f2264100c5113bbbd81133b1812ec0e80718d23e4aff80c5e90c5a9ef",
+  "assignment1\\training\\cli.py": "b874314198cd3e19503355e43ad674bc7261194763d99300b2707ef9a94f123f",
+  "assignment1\\training\\config.py": "e76ed3ce4de6d1b3b013692abb9c9f08db123dc255fa4018768918cf055b884a",
+  "assignment1\\training\\coordinator.py": "df44b8cf756f89df1fd559d1c40a920d60ec704803a638d572db7dad3f103ae9",
+  "assignment1\\training\\encoding.py": "7a92e0bcec2cf22577ccd3a2fa7f9e8b0cfbaf86807ca54b3938feffd23a0e22",
+  "assignment1\\training\\evaluation.py": "81c6fbb4b141ea2d2da822e3b4b88b0cc0fc9be0ff40e86b1aa1f22d4a1779b6",
+  "assignment1\\training\\evaluator.py": "4ab6ac852d7c741426d06418b0d7c97a77b80733455d9143ccc4f5923ab52276",
+  "assignment1\\training\\inference_server.py": "405af4a8eb5ca8f7db28eb906f07205095cb2358a4f78fb02a3d3282d07004a4",
+  "assignment1\\training\\learner.py": "37f5c598009ab7e1a142db609c9bc0274accb831c92d341b6d345648b3b87968",
+  "assignment1\\training\\network.py": "ca93380d30930706fc47eb1cf4cda43d037a53ac23e38d4cda480de21b3e1088",
+  "assignment1\\training\\opponents.py": "742e4db4f7c2e4d9aedd82bcbc41b0a5ce66991e75b48b844070216ed71d5b86",
+  "assignment1\\training\\puct.py": "0a3d429469409547317ede0ffbaff49f0ea1e5698567b961bae456fc0916b44a",
+  "assignment1\\training\\replay.py": "f8ba677c7500e552715c729d1c533b5b379490984caf4e5c694363f789b628c8",
+  "assignment1\\training\\samples.py": "b8b58b080be368b0037c54c37abac0e21752e3b9835673bf84ee74baa91b1871",
+  "assignment1\\training\\__init__.py": "b779ac9afb78537837efbcf8b77df36d4d4152620868618b11cdca77e7047f07"
+}

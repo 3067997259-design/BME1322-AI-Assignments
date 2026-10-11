@@ -1,0 +1,12 @@
+{
+  "checkpoint_id": "ckpt-0000000-6a7952c7-6eb9890a",
+  "update": 0,
+  "parent": null,
+  "model_sha256": "6a7952c7d91dc7125d791a5fde752288d24b204820cc9f9586dac517c7008b1f",
+  "state_sha256": "6eb9890a59553521e88e2f46bf5a56dc66733026b8ddf41db8823e572c14a454",
+  "model_file": "model.pt",
+  "created_at": "2026-09-29T10:30:26.022314+00:00",
+  "metrics": {
+    "seed_initialization": true
+  }
+}

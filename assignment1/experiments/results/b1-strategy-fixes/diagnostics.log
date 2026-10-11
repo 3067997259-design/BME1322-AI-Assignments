@@ -1,0 +1,97 @@
+{
+  "scope": "frozen-weight engineering diagnostics, no learner updates",
+  "torch": "2.9.1+cu126",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "tactics": [
+    {
+      "game_id": "b1-opponent-stage-u654-g2039-5",
+      "ply": 12,
+      "simulations": 32,
+      "expected": [
+        83
+      ],
+      "action": 83,
+      "complete": true,
+      "visits": 32,
+      "pi_present": true,
+      "passed": true
+    },
+    {
+      "game_id": "b1-opponent-stage-u654-g2039-5",
+      "ply": 12,
+      "simulations": 128,
+      "expected": [
+        83
+      ],
+      "action": 83,
+      "complete": true,
+      "visits": 128,
+      "pi_present": true,
+      "passed": true
+    },
+    {
+      "game_id": "b1-opponent-stage-u655-g2042-0",
+      "ply": 11,
+      "simulations": 32,
+      "expected": [
+        176
+      ],
+      "action": 176,
+      "complete": true,
+      "visits": 32,
+      "pi_present": true,
+      "passed": true
+    },
+    {
+      "game_id": "b1-opponent-stage-u655-g2042-0",
+      "ply": 11,
+      "simulations": 128,
+      "expected": [
+        176
+      ],
+      "action": 176,
+      "complete": true,
+      "visits": 128,
+      "pi_present": true,
+      "passed": true
+    }
+  ],
+  "new_child_processes_alive": [],
+  "frozen": {
+    "files_checked": 24446,
+    "hashes_checked": 32,
+    "changed_files": [],
+    "changed_hashes": [],
+    "new_run_files": [],
+    "passed": true
+  },
+  "passed": true
+}
+{
+  "requested": 6,
+  "completed_jobs": 6,
+  "elapsed_s": 5.445243699999992,
+  "positions": 32,
+  "teacher_advice": 3,
+  "value_semantics": [
+    "fixed_b1/v2",
+    "none"
+  ],
+  "inference": {
+    "requests": 137,
+    "batches": 131,
+    "states": 137,
+    "max_batch": 5,
+    "errors": 0,
+    "expired": 0,
+    "forward_s": 0.8940921000903472,
+    "device": "cuda",
+    "graph_captures": 3,
+    "mean_batch": 1.0458015267175573,
+    "peak_allocated_mib": 38.607421875
+  },
+  "learner_updates": 0,
+  "optimizer_empty": true,
+  "weights_unchanged": true,
+  "validation_exclusions": 0
+}

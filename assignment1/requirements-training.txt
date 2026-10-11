@@ -1,0 +1,20 @@
+# 研究/训练子系统依赖（与基础版 assignment1/requirements.txt 分离）
+#
+# 基础版提交与官方裁判仍只依赖标准库；本文件只服务于本地研究环境。
+# 使用固定基础解释器创建独立环境（在仓库根目录运行）：
+#   <可用python> -m venv assignment1/.venv-training
+#   assignment1/.venv-training/Scripts/python -m pip install -r assignment1/requirements-training.txt
+# CPU-only 轮子源（无 GPU 时的联调环境）：
+#   pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+#
+# 注意：不要用 WindowsApps 的应用别名解释器创建 venv；启动前审计中该别名导致
+# “did not find executable”。已改用固定解释器重建，pyvenv.cfg 的 home 不再指向
+# WindowsApps 别名。
+#
+# 验证环境 A（本文件锁定，CPU）：Python 3.13.x · torch 2.6.0+cpu · numpy 2.2.6。
+# 验证环境 B（启动前审计使用的 GPU 主机环境，非本文件锁定）：
+#   Python 3.13.5 · torch 2.9.1+cu126 · RTX 3060 Laptop 6 GiB · 驱动 566.07。
+# 正式训练设备按环境 B 或更新实测；GPU 采样吞吐尚未验收。
+torch==2.6.0
+numpy==2.2.6
+

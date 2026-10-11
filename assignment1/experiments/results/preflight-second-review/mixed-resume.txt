@@ -1,0 +1,62 @@
+{
+  "run_dir": "assignment1\\runs\\rtx3060-mixed-acceptance",
+  "device": "cuda",
+  "actor_device": "cuda",
+  "inference": {
+    "requests": 14281,
+    "batches": 8759,
+    "states": 14281,
+    "max_batch": 8,
+    "errors": 0,
+    "expired": 0,
+    "forward_s": 6.880840502970386,
+    "device": "cuda",
+    "graph_captures": 8,
+    "mean_batch": 1.6304372645279142,
+    "peak_allocated_mib": 85.9921875
+  },
+  "updates": 8,
+  "positions": 778,
+  "accepted": {
+    "checkpoint_id": "ckpt-0000000-645e2c60-0e825845",
+    "model_sha256": "645e2c60d0e20a0c54cdc9b81d1d7624702f8e4e2a2cc2e8fe356e2428c20d07",
+    "path": "assignment1\\runs\\rtx3060-mixed-acceptance\\checkpoints\\ckpt-0000000-645e2c60-0e825845\\model.pt",
+    "dir": "assignment1\\runs\\rtx3060-mixed-acceptance\\checkpoints\\ckpt-0000000-645e2c60-0e825845",
+    "update": 0,
+    "updated_at": "2026-09-30T03:22:44.438459+00:00"
+  },
+  "live": {
+    "checkpoint_id": "ckpt-0000008-78e323a9-dd94be3b",
+    "path": "assignment1\\runs\\rtx3060-mixed-acceptance\\checkpoints\\ckpt-0000008-78e323a9-dd94be3b\\model.pt",
+    "dir": "assignment1\\runs\\rtx3060-mixed-acceptance\\checkpoints\\ckpt-0000008-78e323a9-dd94be3b",
+    "update": 8,
+    "model_sha256": "78e323a90dbc2fb3b55d13b0d00fa2a61c59e6e6a1d98cc614ee288d21f0a876"
+  },
+  "audit": {
+    "events": 14,
+    "total_updates": 8,
+    "total_positions": 512,
+    "total_games": 24,
+    "total_simulations": 24896,
+    "total_eval_games": 0,
+    "rollbacks": 0,
+    "promotions": 0,
+    "teacher_updates": 0,
+    "truncated_games": 0
+  },
+  "last_checkpoint": {
+    "checkpoint_id": "ckpt-0000008-78e323a9-dd94be3b",
+    "update": 8,
+    "parent": "ckpt-0000000-645e2c60-0e825845",
+    "model_sha256": "78e323a90dbc2fb3b55d13b0d00fa2a61c59e6e6a1d98cc614ee288d21f0a876",
+    "state_sha256": "dd94be3b7f2ec0db022b9dca6165185b93b98baa2449e91ee2a5be6be1104b01",
+    "model_file": "model.pt",
+    "created_at": "2026-09-30T03:23:35.212703+00:00",
+    "metrics": {
+      "final": true
+    },
+    "path": "assignment1\\runs\\rtx3060-mixed-acceptance\\checkpoints\\ckpt-0000008-78e323a9-dd94be3b\\model.pt",
+    "dir": "assignment1\\runs\\rtx3060-mixed-acceptance\\checkpoints\\ckpt-0000008-78e323a9-dd94be3b"
+  },
+  "elapsed_s": 28.221741000015754
+}

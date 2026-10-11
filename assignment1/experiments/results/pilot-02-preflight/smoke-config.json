@@ -1,0 +1,95 @@
+{
+  "schema": "gomoku-training-config/v1",
+  "rules": {
+    "mix": {
+      "5x3": 1.0
+    },
+    "eval_names": [
+      "5x3"
+    ]
+  },
+  "run": {
+    "name": "pilot02-eval-smoke",
+    "seed": 20260929,
+    "runs_dir": "assignment1/runs",
+    "max_updates": 4,
+    "max_seconds": 60,
+    "max_wall_seconds": 0.0,
+    "prints_every": 1,
+    "games_per_iteration": 2
+  },
+  "network": {
+    "channels": 32,
+    "blocks": 2,
+    "groups": 4,
+    "value_hidden": 64
+  },
+  "search": {
+    "simulations": 4,
+    "c_puct": 1.5,
+    "dirichlet_alpha": 0.5,
+    "dirichlet_epsilon": 0.25,
+    "temperature": 1.0,
+    "temperature_moves": 2,
+    "eval_simulations": 4,
+    "max_nodes": 512,
+    "batch_eval": false
+  },
+  "opponents": {
+    "self": 1.0,
+    "history": 0.0,
+    "b1": 0.0,
+    "b1_path": "assignment1/gomoku_ai.py",
+    "history_pool_max": 8,
+    "history_add_interval": 1
+  },
+  "replay": {
+    "capacity_positions": 4096,
+    "shard_size": 64,
+    "min_positions": 8,
+    "value_targets": true
+  },
+  "learner": {
+    "batch_size": 4,
+    "lr": 0.003,
+    "weight_decay": 0.0001,
+    "value_weight": 1.0,
+    "policy_weight": 1.0,
+    "amp": false,
+    "warmstart_steps": 0,
+    "device": "cpu",
+    "torch_threads": 2
+  },
+  "evaluation": {
+    "interval_updates": 2,
+    "screen_openings": 6,
+    "confirm_openings": 6,
+    "screen_low": 0.4,
+    "anchor_drop": 0.1,
+    "promote_lower": 0.5,
+    "rollback_upper": 0.45,
+    "bootstrap_resamples": 200,
+    "confidence": 0.95,
+    "max_consecutive_rollbacks": 3,
+    "eval_time_limit_s": 0.0
+  },
+  "course": {
+    "enabled": false,
+    "stages": []
+  },
+  "league": {
+    "enabled": false,
+    "keep_top_n": 4,
+    "cleanup_interval": 0,
+    "openings_per_pair": 1,
+    "max_device_seconds": 60.0
+  },
+  "resources": {
+    "max_actors": 1,
+    "actor_mode": "inprocess",
+    "device": "auto",
+    "bounded_queue": 8,
+    "inference_batch": 8,
+    "actor_init_timeout_s": 30.0
+  }
+}

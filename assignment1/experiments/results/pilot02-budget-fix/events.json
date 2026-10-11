@@ -1,0 +1,290 @@
+[
+  {
+    "seq": 1,
+    "at": "2026-09-30T04:46:51.154304+00:00",
+    "kind": "initial_checkpoint",
+    "checkpoint_id": "ckpt-0000000-4475e8f5-782b9661"
+  },
+  {
+    "seq": 2,
+    "at": "2026-09-30T04:46:51.156934+00:00",
+    "kind": "setup",
+    "device": "cuda",
+    "actor_device": "cpu",
+    "resume": false,
+    "accepted": {
+      "checkpoint_id": "ckpt-0000000-4475e8f5-782b9661",
+      "model_sha256": "4475e8f50143504f6e48e48777faa1a7dc3ffafedb4c280899e837ca038dca8c",
+      "path": "assignment1\\runs\\eval-budget-fix-smoke\\checkpoints\\ckpt-0000000-4475e8f5-782b9661\\model.pt",
+      "dir": "assignment1\\runs\\eval-budget-fix-smoke\\checkpoints\\ckpt-0000000-4475e8f5-782b9661",
+      "update": 0,
+      "updated_at": "2026-09-30T04:46:51.151903+00:00"
+    },
+    "live": {
+      "checkpoint_id": "ckpt-0000000-4475e8f5-782b9661",
+      "path": "assignment1\\runs\\eval-budget-fix-smoke\\checkpoints\\ckpt-0000000-4475e8f5-782b9661\\model.pt",
+      "dir": "assignment1\\runs\\eval-budget-fix-smoke\\checkpoints\\ckpt-0000000-4475e8f5-782b9661",
+      "update": 0,
+      "model_sha256": "4475e8f50143504f6e48e48777faa1a7dc3ffafedb4c280899e837ca038dca8c"
+    }
+  },
+  {
+    "seq": 3,
+    "at": "2026-09-30T04:46:51.309473+00:00",
+    "kind": "samples",
+    "shards": 1,
+    "games": 1,
+    "completed": 1,
+    "requested": 1,
+    "faults": 0,
+    "truncated": 0,
+    "positions": 3
+  },
+  {
+    "seq": 4,
+    "at": "2026-09-30T04:46:51.380231+00:00",
+    "kind": "samples",
+    "shards": 1,
+    "games": 1,
+    "completed": 1,
+    "requested": 1,
+    "faults": 0,
+    "truncated": 0,
+    "positions": 10
+  },
+  {
+    "seq": 5,
+    "at": "2026-09-30T04:46:51.858208+00:00",
+    "kind": "update",
+    "sources": {
+      "self": 8
+    },
+    "loss": 3.773028612136841,
+    "policy_loss": 2.8753647804260254,
+    "value_loss": 0.8976638913154602,
+    "grad_norm": 34.756988525390625,
+    "policy_positions": 8,
+    "value_positions": 8,
+    "update": 1
+  },
+  {
+    "seq": 6,
+    "at": "2026-09-30T04:46:52.169305+00:00",
+    "kind": "evaluation_evidence",
+    "phase": "screen",
+    "seed": 1920316402,
+    "update": 1,
+    "candidate": {
+      "kind": "net",
+      "model_id": "candidate-u1",
+      "path": null
+    },
+    "accepted": {
+      "kind": "net",
+      "model_id": "accepted-ckpt-0000000-4475e8f5-782b9661",
+      "path": "assignment1\\runs\\eval-budget-fix-smoke\\checkpoints\\ckpt-0000000-4475e8f5-782b9661\\model.pt"
+    },
+    "search": {
+      "simulations": 4,
+      "c_puct": 1.5,
+      "dirichlet_alpha": 0.5,
+      "dirichlet_epsilon": 0.25,
+      "temperature": 1.0,
+      "temperature_moves": 2,
+      "eval_simulations": 4,
+      "max_nodes": 512,
+      "batch_eval": false,
+      "time_limit_s": 0.0
+    },
+    "candidate_result": {
+      "score": 0.5,
+      "wins": 2,
+      "losses": 2,
+      "draws": 0,
+      "faults": 0,
+      "fault_details": [],
+      "truncated": true,
+      "elapsed_s": 0.29982179997023195,
+      "pair_scores": [
+        1.0,
+        0.0
+      ],
+      "per_rule": {
+        "(5, 3)": {
+          "games": 4,
+          "score": 0.5,
+          "pair_scores": [
+            1.0,
+            0.0
+          ]
+        }
+      },
+      "rule_weights": {
+        "(5, 3)": 1.0
+      },
+      "color_detail": [
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            2
+          ],
+          "candidate_color": 1,
+          "winner": 1,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            1,
+            2
+          ],
+          "candidate_color": 2,
+          "winner": 2,
+          "score": 1.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            2,
+            2
+          ],
+          "candidate_color": 1,
+          "winner": 2,
+          "score": 0.0
+        },
+        {
+          "rule": [
+            5,
+            3
+          ],
+          "opening": [
+            2,
+            2
+          ],
+          "candidate_color": 2,
+          "winner": 1,
+          "score": 0.0
+        }
+      ],
+      "intervals": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "rules": {
+          "(5, 3)": {
+            "lower": 0.0,
+            "upper": 1.0,
+            "pairs": 2
+          }
+        },
+        "sufficient": false
+      }
+    },
+    "anchor_result": {
+      "score": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "faults": 0,
+      "fault_details": [],
+      "truncated": true,
+      "elapsed_s": 0.00016910000704228878,
+      "pair_scores": [],
+      "per_rule": {
+        "(5, 3)": {
+          "games": 0,
+          "score": 0.0,
+          "pair_scores": []
+        }
+      },
+      "rule_weights": {
+        "(5, 3)": 1.0
+      },
+      "color_detail": [],
+      "intervals": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "rules": {
+          "(5, 3)": {
+            "lower": 0.0,
+            "upper": 1.0,
+            "pairs": 0
+          }
+        },
+        "sufficient": false
+      }
+    },
+    "accepted_anchor": {
+      "score": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "faults": 0,
+      "fault_details": [],
+      "truncated": true,
+      "elapsed_s": 8.849997539073229e-05,
+      "pair_scores": [],
+      "per_rule": {
+        "(5, 3)": {
+          "games": 0,
+          "score": 0.0,
+          "pair_scores": []
+        }
+      },
+      "rule_weights": {
+        "(5, 3)": 1.0
+      },
+      "color_detail": [],
+      "intervals": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "rules": {
+          "(5, 3)": {
+            "lower": 0.0,
+            "upper": 1.0,
+            "pairs": 0
+          }
+        },
+        "sufficient": false
+      }
+    }
+  },
+  {
+    "seq": 7,
+    "at": "2026-09-30T04:46:52.169967+00:00",
+    "kind": "screening",
+    "score": 0.5,
+    "anchor": 0.0,
+    "faults": 0,
+    "truncated": true,
+    "pair_scores": [
+      1.0,
+      0.0
+    ],
+    "accepted": "ckpt-0000000-4475e8f5-782b9661"
+  },
+  {
+    "seq": 8,
+    "at": "2026-09-30T04:46:52.170424+00:00",
+    "kind": "screening_decision",
+    "decision": "continue",
+    "reason": "anchor_truncated"
+  },
+  {
+    "seq": 9,
+    "at": "2026-09-30T04:46:52.187252+00:00",
+    "kind": "finalized",
+    "checkpoint_id": "ckpt-0000001-7d548b47-486e8124",
+    "updates": 1,
+    "positions": 10
+  }
+]

@@ -1,0 +1,2770 @@
+{
+  "schema_version": 2,
+  "config": {
+    "board": 15,
+    "win": 5,
+    "time": 1.0
+  },
+  "seed": 20260930,
+  "split": "development",
+  "requested_games": 2,
+  "implementations": {
+    "A": {
+      "file": "mcts_ai.py",
+      "sha256": "8a308446d9a212c70502390acf3569560249e73cd85661bb8efbcbd0c36606aa"
+    },
+    "B": {
+      "file": "gomoku_ai.py",
+      "sha256": "112cd1e433691e30eac1c69e18501a628f27718dd24a86819024aab79c88d407"
+    }
+  },
+  "meta": {
+    "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "argv": [
+      "D:\\SHTU 第二学年 第一学期\\人工智能\\BME1322-AI-Assignments\\assignment1\\experiments\\run_r1.py"
+    ],
+    "time": "2026-09-29T07:52:06.544904+00:00",
+    "source_hashes": {
+      "__init__.py": "b65e0f9fd11bc187307675614f7a131e9752442a2c6dd6ea329dd2a9af0ce0e1",
+      "ai_runner.py": "e71bfd44e1cdd87f2de6b62d9c9962023ac0e310fe13fbfe3e702eb5b765b8fc",
+      "experiments\\audit_legacy.py": "5f6acb925d4be248f897b5d69b91dd71b106defcea4f38ebe53b107cea004a7c",
+      "experiments\\run_matches.py": "098be737580d3433c19a65337727943eb2a07693b69afc45a59311687feac4fc",
+      "experiments\\run_r1.py": "cf0afee42b3b30325d3909a0ee141ab6e4d031d12bf8d7cd84a65fea91d78226",
+      "experiments\\tactics.py": "46f1efd09611f73e15691db9b047cba6a6294c8e732cd446948edef2b3a7458f",
+      "gomoku_ai.py": "112cd1e433691e30eac1c69e18501a628f27718dd24a86819024aab79c88d407",
+      "gomoku_game.py": "0b0c856fe071eda1cf738332044e1697111a9b62d485fa2a178047ab519f999b",
+      "gui.py": "ba869fd75f2839f94d452bcf71e4e01657e84d9a6ed775b03e258a5902ac93e9",
+      "main.py": "6d726648ebffddc6fa8a9e263d4faf595148a9da1c2e42f62c3be18231a7b577",
+      "mcts_ai.py": "8a308446d9a212c70502390acf3569560249e73cd85661bb8efbcbd0c36606aa",
+      "mcts_random_ai.py": "c4901d0bc0f2f9be9748f4becb70f88a143635dea86701c0d2b98d2b40b43674",
+      "random_ai.py": "86bb8a1fecb85e8a207bc904d4bb262caf38081340890bbd7dfb46e5f83d33f0",
+      "records.py": "659ebd312e768c1dd4945f28fba2f8ef0a22f0ae035bcf00ea7ac64c72932d10",
+      "vendor\\arena.py": "b719af6343b037da60f044ec1cf100133fbbc850175eac837d01ac7600130bf3"
+    }
+  },
+  "games": [
+    {
+      "labels": {
+        "1": "A",
+        "2": "B"
+      },
+      "record": {
+        "schema_version": 1,
+        "created_at": "2026-09-29T07:52:11.359202+00:00",
+        "config": {
+          "board": 15,
+          "win": 5
+        },
+        "metadata": {
+          "time_limit_s": 1.0,
+          "seed": 20260930,
+          "opening": {
+            "id": 0,
+            "moves": [
+              [
+                7,
+                7
+              ],
+              [
+                6,
+                9
+              ]
+            ],
+            "family": "c6534dc98297e54c8aabe0f71435e2d0112c69b12fff8c78def6ee7529206dc0"
+          },
+          "players": {
+            "1": {
+              "label": "A",
+              "source": {
+                "file": "mcts_ai.py",
+                "sha256": "8a308446d9a212c70502390acf3569560249e73cd85661bb8efbcbd0c36606aa"
+              },
+              "name": "R1-UCT-Tactical"
+            },
+            "2": {
+              "label": "B",
+              "source": {
+                "file": "gomoku_ai.py",
+                "sha256": "112cd1e433691e30eac1c69e18501a628f27718dd24a86819024aab79c88d407"
+              },
+              "name": "B1-AlphaBeta"
+            }
+          }
+        },
+        "moves": [
+          {
+            "move_no": 1,
+            "player": 1,
+            "move": [
+              7,
+              7
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 2,
+            "player": 2,
+            "move": [
+              6,
+              9
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 3,
+            "player": 1,
+            "move": [
+              12,
+              13
+            ],
+            "elapsed_s": 0.9001031999941915,
+            "search_info": {
+              "algorithm": "UCT",
+              "rollout": "tactical",
+              "root_tactical_guard": true,
+              "simulations": 20,
+              "nodes": 22,
+              "node_limit": 20000,
+              "exploration": 1.4142135623730951,
+              "elapsed_s": 0.9000339999911375,
+              "decision": "deadline",
+              "root": [
+                {
+                  "move": [
+                    2,
+                    3
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    2,
+                    11
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    4,
+                    9
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    4,
+                    12
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    4,
+                    13
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    5,
+                    0
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    5,
+                    4
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    5,
+                    6
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    5,
+                    8
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    7,
+                    11
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    8,
+                    1
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    10,
+                    5
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    10,
+                    7
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    10,
+                    14
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    12,
+                    3
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    12,
+                    5
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                }
+              ],
+              "root_legal_count": 223,
+              "root_expanded": 21,
+              "root_visited": 20
+            },
+            "impl": "A"
+          },
+          {
+            "move_no": 4,
+            "player": 2,
+            "move": [
+              7,
+              9
+            ],
+            "elapsed_s": 0.9000401999801397,
+            "search_info": {
+              "version": "B1-AlphaBeta",
+              "completed_depth": 3,
+              "nodes": 893,
+              "prunes": 168,
+              "decision": "search_iterative_deepening",
+              "time_budget_s": 1.0,
+              "candidates": 16,
+              "root_value": 1.10546875,
+              "elapsed_s": 0.9000282000051811
+            },
+            "impl": "B"
+          },
+          {
+            "move_no": 5,
+            "player": 1,
+            "move": [
+              12,
+              1
+            ],
+            "elapsed_s": 0.9000667999789584,
+            "search_info": {
+              "algorithm": "UCT",
+              "rollout": "tactical",
+              "root_tactical_guard": true,
+              "simulations": 22,
+              "nodes": 24,
+              "node_limit": 20000,
+              "exploration": 1.4142135623730951,
+              "elapsed_s": 0.9000287000089884,
+              "decision": "deadline",
+              "root": [
+                {
+                  "move": [
+                    0,
+                    1
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    0,
+                    10
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    1,
+                    9
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    2,
+                    5
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    3,
+                    0
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    5,
+                    2
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    5,
+                    8
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    6,
+                    3
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    6,
+                    10
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    6,
+                    13
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    6,
+                    14
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    8,
+                    5
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    8,
+                    14
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    9,
+                    1
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    9,
+                    14
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    10,
+                    3
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                }
+              ],
+              "root_legal_count": 221,
+              "root_expanded": 23,
+              "root_visited": 22
+            },
+            "impl": "A"
+          },
+          {
+            "move_no": 6,
+            "player": 2,
+            "move": [
+              8,
+              9
+            ],
+            "elapsed_s": 0.8433729999815114,
+            "search_info": {
+              "version": "B1-AlphaBeta",
+              "completed_depth": 5,
+              "nodes": 886,
+              "prunes": 330,
+              "decision": "search_iterative_deepening",
+              "time_budget_s": 1.0,
+              "candidates": 16,
+              "root_value": 1000000,
+              "elapsed_s": 0.8433480999956373
+            },
+            "impl": "B"
+          },
+          {
+            "move_no": 7,
+            "player": 1,
+            "move": [
+              14,
+              6
+            ],
+            "elapsed_s": 0.9000654999981634,
+            "search_info": {
+              "algorithm": "UCT",
+              "rollout": "tactical",
+              "root_tactical_guard": true,
+              "simulations": 30,
+              "nodes": 32,
+              "node_limit": 20000,
+              "exploration": 1.4142135623730951,
+              "elapsed_s": 0.9000273999990895,
+              "decision": "deadline",
+              "root": [
+                {
+                  "move": [
+                    0,
+                    0
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    0,
+                    5
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    0,
+                    12
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    1,
+                    2
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    2,
+                    1
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    3,
+                    0
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    3,
+                    14
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    4,
+                    3
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    5,
+                    0
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    5,
+                    1
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    5,
+                    2
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    5,
+                    3
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    5,
+                    9
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    6,
+                    1
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    6,
+                    4
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    6,
+                    12
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                }
+              ],
+              "root_legal_count": 219,
+              "root_expanded": 31,
+              "root_visited": 30
+            },
+            "impl": "A"
+          },
+          {
+            "move_no": 8,
+            "player": 2,
+            "move": [
+              9,
+              9
+            ],
+            "elapsed_s": 0.1105567000049632,
+            "search_info": {
+              "version": "B1-AlphaBeta",
+              "completed_depth": 3,
+              "nodes": 112,
+              "prunes": 46,
+              "decision": "search_iterative_deepening",
+              "time_budget_s": 1.0,
+              "candidates": 16,
+              "root_value": 1000000,
+              "elapsed_s": 0.11054660001536831
+            },
+            "impl": "B"
+          },
+          {
+            "move_no": 9,
+            "player": 1,
+            "move": [
+              5,
+              9
+            ],
+            "elapsed_s": 0.0007009000109974295,
+            "search_info": {
+              "algorithm": "UCT",
+              "rollout": "tactical",
+              "root_tactical_guard": true,
+              "simulations": 0,
+              "nodes": 1,
+              "node_limit": 20000,
+              "exploration": 1.4142135623730951,
+              "elapsed_s": 0.0006861000147182494,
+              "decision": "root_block",
+              "root": [],
+              "root_legal_count": 217,
+              "root_expanded": 0,
+              "root_visited": 0
+            },
+            "impl": "A"
+          },
+          {
+            "move_no": 10,
+            "player": 2,
+            "move": [
+              10,
+              9
+            ],
+            "elapsed_s": 0.0003645999822765589,
+            "search_info": {
+              "version": "B1-AlphaBeta",
+              "completed_depth": 0,
+              "nodes": 0,
+              "prunes": 0,
+              "decision": "win_now",
+              "time_budget_s": 1.0,
+              "elapsed_s": 0.00035650000791065395
+            },
+            "impl": "B"
+          }
+        ],
+        "outcome": {
+          "winner": 2,
+          "reason": "win",
+          "detail": "5-in-a-row"
+        },
+        "final_board": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "attempts": [
+        {
+          "player": 1,
+          "impl": "A",
+          "move": [
+            12,
+            13
+          ],
+          "elapsed_s": 0.9001031999941915,
+          "kind": "ok",
+          "error": null,
+          "search_info": {
+            "algorithm": "UCT",
+            "rollout": "tactical",
+            "root_tactical_guard": true,
+            "simulations": 20,
+            "nodes": 22,
+            "node_limit": 20000,
+            "exploration": 1.4142135623730951,
+            "elapsed_s": 0.9000339999911375,
+            "decision": "deadline",
+            "root": [
+              {
+                "move": [
+                  2,
+                  3
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  2,
+                  11
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  4,
+                  9
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  4,
+                  12
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  4,
+                  13
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  5,
+                  0
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  5,
+                  4
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  5,
+                  6
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  5,
+                  8
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  7,
+                  11
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  8,
+                  1
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  10,
+                  5
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  10,
+                  7
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  10,
+                  14
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  12,
+                  3
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  12,
+                  5
+                ],
+                "visits": 1,
+                "q": 1.0
+              }
+            ],
+            "root_legal_count": 223,
+            "root_expanded": 21,
+            "root_visited": 20
+          }
+        },
+        {
+          "player": 2,
+          "impl": "B",
+          "move": [
+            7,
+            9
+          ],
+          "elapsed_s": 0.9000401999801397,
+          "kind": "ok",
+          "error": null,
+          "search_info": {
+            "version": "B1-AlphaBeta",
+            "completed_depth": 3,
+            "nodes": 893,
+            "prunes": 168,
+            "decision": "search_iterative_deepening",
+            "time_budget_s": 1.0,
+            "candidates": 16,
+            "root_value": 1.10546875,
+            "elapsed_s": 0.9000282000051811
+          }
+        },
+        {
+          "player": 1,
+          "impl": "A",
+          "move": [
+            12,
+            1
+          ],
+          "elapsed_s": 0.9000667999789584,
+          "kind": "ok",
+          "error": null,
+          "search_info": {
+            "algorithm": "UCT",
+            "rollout": "tactical",
+            "root_tactical_guard": true,
+            "simulations": 22,
+            "nodes": 24,
+            "node_limit": 20000,
+            "exploration": 1.4142135623730951,
+            "elapsed_s": 0.9000287000089884,
+            "decision": "deadline",
+            "root": [
+              {
+                "move": [
+                  0,
+                  1
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  0,
+                  10
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  1,
+                  9
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  2,
+                  5
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  3,
+                  0
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  5,
+                  2
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  5,
+                  8
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  6,
+                  3
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  6,
+                  10
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  6,
+                  13
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  6,
+                  14
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  8,
+                  5
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  8,
+                  14
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  9,
+                  1
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  9,
+                  14
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  10,
+                  3
+                ],
+                "visits": 1,
+                "q": 1.0
+              }
+            ],
+            "root_legal_count": 221,
+            "root_expanded": 23,
+            "root_visited": 22
+          }
+        },
+        {
+          "player": 2,
+          "impl": "B",
+          "move": [
+            8,
+            9
+          ],
+          "elapsed_s": 0.8433729999815114,
+          "kind": "ok",
+          "error": null,
+          "search_info": {
+            "version": "B1-AlphaBeta",
+            "completed_depth": 5,
+            "nodes": 886,
+            "prunes": 330,
+            "decision": "search_iterative_deepening",
+            "time_budget_s": 1.0,
+            "candidates": 16,
+            "root_value": 1000000,
+            "elapsed_s": 0.8433480999956373
+          }
+        },
+        {
+          "player": 1,
+          "impl": "A",
+          "move": [
+            14,
+            6
+          ],
+          "elapsed_s": 0.9000654999981634,
+          "kind": "ok",
+          "error": null,
+          "search_info": {
+            "algorithm": "UCT",
+            "rollout": "tactical",
+            "root_tactical_guard": true,
+            "simulations": 30,
+            "nodes": 32,
+            "node_limit": 20000,
+            "exploration": 1.4142135623730951,
+            "elapsed_s": 0.9000273999990895,
+            "decision": "deadline",
+            "root": [
+              {
+                "move": [
+                  0,
+                  0
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  0,
+                  5
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  0,
+                  12
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  1,
+                  2
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  2,
+                  1
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  3,
+                  0
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  3,
+                  14
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  4,
+                  3
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  5,
+                  0
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  5,
+                  1
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  5,
+                  2
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  5,
+                  3
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  5,
+                  9
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  6,
+                  1
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  6,
+                  4
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  6,
+                  12
+                ],
+                "visits": 1,
+                "q": -1.0
+              }
+            ],
+            "root_legal_count": 219,
+            "root_expanded": 31,
+            "root_visited": 30
+          }
+        },
+        {
+          "player": 2,
+          "impl": "B",
+          "move": [
+            9,
+            9
+          ],
+          "elapsed_s": 0.1105567000049632,
+          "kind": "ok",
+          "error": null,
+          "search_info": {
+            "version": "B1-AlphaBeta",
+            "completed_depth": 3,
+            "nodes": 112,
+            "prunes": 46,
+            "decision": "search_iterative_deepening",
+            "time_budget_s": 1.0,
+            "candidates": 16,
+            "root_value": 1000000,
+            "elapsed_s": 0.11054660001536831
+          }
+        },
+        {
+          "player": 1,
+          "impl": "A",
+          "move": [
+            5,
+            9
+          ],
+          "elapsed_s": 0.0007009000109974295,
+          "kind": "ok",
+          "error": null,
+          "search_info": {
+            "algorithm": "UCT",
+            "rollout": "tactical",
+            "root_tactical_guard": true,
+            "simulations": 0,
+            "nodes": 1,
+            "node_limit": 20000,
+            "exploration": 1.4142135623730951,
+            "elapsed_s": 0.0006861000147182494,
+            "decision": "root_block",
+            "root": [],
+            "root_legal_count": 217,
+            "root_expanded": 0,
+            "root_visited": 0
+          }
+        },
+        {
+          "player": 2,
+          "impl": "B",
+          "move": [
+            10,
+            9
+          ],
+          "elapsed_s": 0.0003645999822765589,
+          "kind": "ok",
+          "error": null,
+          "search_info": {
+            "version": "B1-AlphaBeta",
+            "completed_depth": 0,
+            "nodes": 0,
+            "prunes": 0,
+            "decision": "win_now",
+            "time_budget_s": 1.0,
+            "elapsed_s": 0.00035650000791065395
+          }
+        }
+      ],
+      "fault_impl": null
+    },
+    {
+      "labels": {
+        "1": "B",
+        "2": "A"
+      },
+      "record": {
+        "schema_version": 1,
+        "created_at": "2026-09-29T07:52:15.293753+00:00",
+        "config": {
+          "board": 15,
+          "win": 5
+        },
+        "metadata": {
+          "time_limit_s": 1.0,
+          "seed": 20260930,
+          "opening": {
+            "id": 0,
+            "moves": [
+              [
+                7,
+                7
+              ],
+              [
+                6,
+                9
+              ]
+            ],
+            "family": "c6534dc98297e54c8aabe0f71435e2d0112c69b12fff8c78def6ee7529206dc0"
+          },
+          "players": {
+            "1": {
+              "label": "B",
+              "source": {
+                "file": "gomoku_ai.py",
+                "sha256": "112cd1e433691e30eac1c69e18501a628f27718dd24a86819024aab79c88d407"
+              },
+              "name": "B1-AlphaBeta"
+            },
+            "2": {
+              "label": "A",
+              "source": {
+                "file": "mcts_ai.py",
+                "sha256": "8a308446d9a212c70502390acf3569560249e73cd85661bb8efbcbd0c36606aa"
+              },
+              "name": "R1-UCT-Tactical"
+            }
+          }
+        },
+        "moves": [
+          {
+            "move_no": 1,
+            "player": 1,
+            "move": [
+              7,
+              7
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 2,
+            "player": 2,
+            "move": [
+              6,
+              9
+            ],
+            "elapsed_s": null,
+            "search_info": null,
+            "impl": "opening"
+          },
+          {
+            "move_no": 3,
+            "player": 1,
+            "move": [
+              8,
+              8
+            ],
+            "elapsed_s": 0.9000596000114456,
+            "search_info": {
+              "version": "B1-AlphaBeta",
+              "completed_depth": 3,
+              "nodes": 842,
+              "prunes": 122,
+              "decision": "search_iterative_deepening",
+              "time_budget_s": 1.0,
+              "candidates": 16,
+              "root_value": 0.796875,
+              "elapsed_s": 0.9000431000022218
+            },
+            "impl": "B"
+          },
+          {
+            "move_no": 4,
+            "player": 2,
+            "move": [
+              14,
+              12
+            ],
+            "elapsed_s": 0.9001525000203401,
+            "search_info": {
+              "algorithm": "UCT",
+              "rollout": "tactical",
+              "root_tactical_guard": true,
+              "simulations": 22,
+              "nodes": 24,
+              "node_limit": 20000,
+              "exploration": 1.4142135623730951,
+              "elapsed_s": 0.9000786999822594,
+              "decision": "deadline",
+              "root": [
+                {
+                  "move": [
+                    0,
+                    6
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    0,
+                    10
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    0,
+                    13
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    2,
+                    5
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    2,
+                    7
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    2,
+                    9
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    2,
+                    11
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    3,
+                    8
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    3,
+                    10
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    4,
+                    3
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    4,
+                    13
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    5,
+                    7
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    6,
+                    8
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    8,
+                    1
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    8,
+                    10
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    10,
+                    10
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                }
+              ],
+              "root_legal_count": 222,
+              "root_expanded": 23,
+              "root_visited": 22
+            },
+            "impl": "A"
+          },
+          {
+            "move_no": 5,
+            "player": 1,
+            "move": [
+              6,
+              6
+            ],
+            "elapsed_s": 0.8810510000039358,
+            "search_info": {
+              "version": "B1-AlphaBeta",
+              "completed_depth": 5,
+              "nodes": 952,
+              "prunes": 359,
+              "decision": "search_iterative_deepening",
+              "time_budget_s": 1.0,
+              "candidates": 16,
+              "root_value": 1000000,
+              "elapsed_s": 0.8810385999968275
+            },
+            "impl": "B"
+          },
+          {
+            "move_no": 6,
+            "player": 2,
+            "move": [
+              13,
+              14
+            ],
+            "elapsed_s": 0.9000716999871656,
+            "search_info": {
+              "algorithm": "UCT",
+              "rollout": "tactical",
+              "root_tactical_guard": true,
+              "simulations": 24,
+              "nodes": 26,
+              "node_limit": 20000,
+              "exploration": 1.4142135623730951,
+              "elapsed_s": 0.9000348999979906,
+              "decision": "deadline",
+              "root": [
+                {
+                  "move": [
+                    1,
+                    6
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    1,
+                    7
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    1,
+                    8
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    1,
+                    14
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    2,
+                    7
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    2,
+                    8
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    4,
+                    8
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    5,
+                    3
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    5,
+                    12
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    6,
+                    14
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    8,
+                    1
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    8,
+                    4
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    8,
+                    10
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    9,
+                    9
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                },
+                {
+                  "move": [
+                    10,
+                    2
+                  ],
+                  "visits": 1,
+                  "q": 1.0
+                },
+                {
+                  "move": [
+                    10,
+                    5
+                  ],
+                  "visits": 1,
+                  "q": -1.0
+                }
+              ],
+              "root_legal_count": 220,
+              "root_expanded": 25,
+              "root_visited": 24
+            },
+            "impl": "A"
+          },
+          {
+            "move_no": 7,
+            "player": 1,
+            "move": [
+              9,
+              9
+            ],
+            "elapsed_s": 0.09638629999244586,
+            "search_info": {
+              "version": "B1-AlphaBeta",
+              "completed_depth": 3,
+              "nodes": 105,
+              "prunes": 47,
+              "decision": "search_iterative_deepening",
+              "time_budget_s": 1.0,
+              "candidates": 16,
+              "root_value": 1000000,
+              "elapsed_s": 0.0963752000243403
+            },
+            "impl": "B"
+          },
+          {
+            "move_no": 8,
+            "player": 2,
+            "move": [
+              5,
+              5
+            ],
+            "elapsed_s": 0.0007630999898537993,
+            "search_info": {
+              "algorithm": "UCT",
+              "rollout": "tactical",
+              "root_tactical_guard": true,
+              "simulations": 0,
+              "nodes": 1,
+              "node_limit": 20000,
+              "exploration": 1.4142135623730951,
+              "elapsed_s": 0.0007459000044036657,
+              "decision": "root_block",
+              "root": [],
+              "root_legal_count": 218,
+              "root_expanded": 0,
+              "root_visited": 0
+            },
+            "impl": "A"
+          },
+          {
+            "move_no": 9,
+            "player": 1,
+            "move": [
+              10,
+              10
+            ],
+            "elapsed_s": 0.0003556000010576099,
+            "search_info": {
+              "version": "B1-AlphaBeta",
+              "completed_depth": 0,
+              "nodes": 0,
+              "prunes": 0,
+              "decision": "win_now",
+              "time_budget_s": 1.0,
+              "elapsed_s": 0.00034660001983866096
+            },
+            "impl": "B"
+          }
+        ],
+        "outcome": {
+          "winner": 1,
+          "reason": "win",
+          "detail": "5-in-a-row"
+        },
+        "final_board": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ]
+        ]
+      },
+      "attempts": [
+        {
+          "player": 1,
+          "impl": "B",
+          "move": [
+            8,
+            8
+          ],
+          "elapsed_s": 0.9000596000114456,
+          "kind": "ok",
+          "error": null,
+          "search_info": {
+            "version": "B1-AlphaBeta",
+            "completed_depth": 3,
+            "nodes": 842,
+            "prunes": 122,
+            "decision": "search_iterative_deepening",
+            "time_budget_s": 1.0,
+            "candidates": 16,
+            "root_value": 0.796875,
+            "elapsed_s": 0.9000431000022218
+          }
+        },
+        {
+          "player": 2,
+          "impl": "A",
+          "move": [
+            14,
+            12
+          ],
+          "elapsed_s": 0.9001525000203401,
+          "kind": "ok",
+          "error": null,
+          "search_info": {
+            "algorithm": "UCT",
+            "rollout": "tactical",
+            "root_tactical_guard": true,
+            "simulations": 22,
+            "nodes": 24,
+            "node_limit": 20000,
+            "exploration": 1.4142135623730951,
+            "elapsed_s": 0.9000786999822594,
+            "decision": "deadline",
+            "root": [
+              {
+                "move": [
+                  0,
+                  6
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  0,
+                  10
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  0,
+                  13
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  2,
+                  5
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  2,
+                  7
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  2,
+                  9
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  2,
+                  11
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  3,
+                  8
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  3,
+                  10
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  4,
+                  3
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  4,
+                  13
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  5,
+                  7
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  6,
+                  8
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  8,
+                  1
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  8,
+                  10
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  10,
+                  10
+                ],
+                "visits": 1,
+                "q": 1.0
+              }
+            ],
+            "root_legal_count": 222,
+            "root_expanded": 23,
+            "root_visited": 22
+          }
+        },
+        {
+          "player": 1,
+          "impl": "B",
+          "move": [
+            6,
+            6
+          ],
+          "elapsed_s": 0.8810510000039358,
+          "kind": "ok",
+          "error": null,
+          "search_info": {
+            "version": "B1-AlphaBeta",
+            "completed_depth": 5,
+            "nodes": 952,
+            "prunes": 359,
+            "decision": "search_iterative_deepening",
+            "time_budget_s": 1.0,
+            "candidates": 16,
+            "root_value": 1000000,
+            "elapsed_s": 0.8810385999968275
+          }
+        },
+        {
+          "player": 2,
+          "impl": "A",
+          "move": [
+            13,
+            14
+          ],
+          "elapsed_s": 0.9000716999871656,
+          "kind": "ok",
+          "error": null,
+          "search_info": {
+            "algorithm": "UCT",
+            "rollout": "tactical",
+            "root_tactical_guard": true,
+            "simulations": 24,
+            "nodes": 26,
+            "node_limit": 20000,
+            "exploration": 1.4142135623730951,
+            "elapsed_s": 0.9000348999979906,
+            "decision": "deadline",
+            "root": [
+              {
+                "move": [
+                  1,
+                  6
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  1,
+                  7
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  1,
+                  8
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  1,
+                  14
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  2,
+                  7
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  2,
+                  8
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  4,
+                  8
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  5,
+                  3
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  5,
+                  12
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  6,
+                  14
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  8,
+                  1
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  8,
+                  4
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  8,
+                  10
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  9,
+                  9
+                ],
+                "visits": 1,
+                "q": -1.0
+              },
+              {
+                "move": [
+                  10,
+                  2
+                ],
+                "visits": 1,
+                "q": 1.0
+              },
+              {
+                "move": [
+                  10,
+                  5
+                ],
+                "visits": 1,
+                "q": -1.0
+              }
+            ],
+            "root_legal_count": 220,
+            "root_expanded": 25,
+            "root_visited": 24
+          }
+        },
+        {
+          "player": 1,
+          "impl": "B",
+          "move": [
+            9,
+            9
+          ],
+          "elapsed_s": 0.09638629999244586,
+          "kind": "ok",
+          "error": null,
+          "search_info": {
+            "version": "B1-AlphaBeta",
+            "completed_depth": 3,
+            "nodes": 105,
+            "prunes": 47,
+            "decision": "search_iterative_deepening",
+            "time_budget_s": 1.0,
+            "candidates": 16,
+            "root_value": 1000000,
+            "elapsed_s": 0.0963752000243403
+          }
+        },
+        {
+          "player": 2,
+          "impl": "A",
+          "move": [
+            5,
+            5
+          ],
+          "elapsed_s": 0.0007630999898537993,
+          "kind": "ok",
+          "error": null,
+          "search_info": {
+            "algorithm": "UCT",
+            "rollout": "tactical",
+            "root_tactical_guard": true,
+            "simulations": 0,
+            "nodes": 1,
+            "node_limit": 20000,
+            "exploration": 1.4142135623730951,
+            "elapsed_s": 0.0007459000044036657,
+            "decision": "root_block",
+            "root": [],
+            "root_legal_count": 218,
+            "root_expanded": 0,
+            "root_visited": 0
+          }
+        },
+        {
+          "player": 1,
+          "impl": "B",
+          "move": [
+            10,
+            10
+          ],
+          "elapsed_s": 0.0003556000010576099,
+          "kind": "ok",
+          "error": null,
+          "search_info": {
+            "version": "B1-AlphaBeta",
+            "completed_depth": 0,
+            "nodes": 0,
+            "prunes": 0,
+            "decision": "win_now",
+            "time_budget_s": 1.0,
+            "elapsed_s": 0.00034660001983866096
+          }
+        }
+      ],
+      "fault_impl": null
+    }
+  ],
+  "summary": {
+    "A": {
+      "wins": 0,
+      "losses": 2,
+      "draws": 0,
+      "faults": 0,
+      "per_color": {
+        "1": {
+          "win": 0,
+          "lose": 1,
+          "draw": 0
+        },
+        "2": {
+          "win": 0,
+          "lose": 1,
+          "draw": 0
+        }
+      },
+      "win_rate": 0.0,
+      "win_rate_wilson95_descriptive": [
+        0,
+        0.6576280471103807
+      ],
+      "calls": 7,
+      "mean_s": 0.6431319571399529,
+      "p95_s": 0.9001525000203401,
+      "max_s": 0.9001525000203401,
+      "mean_completed_depth": null
+    },
+    "B": {
+      "wins": 2,
+      "losses": 0,
+      "draws": 0,
+      "faults": 0,
+      "per_color": {
+        "1": {
+          "win": 1,
+          "lose": 0,
+          "draw": 0
+        },
+        "2": {
+          "win": 1,
+          "lose": 0,
+          "draw": 0
+        }
+      },
+      "win_rate": 1.0,
+      "win_rate_wilson95_descriptive": [
+        0.34237195288961925,
+        1
+      ],
+      "calls": 8,
+      "mean_s": 0.46652337499472196,
+      "p95_s": 0.9000596000114456,
+      "max_s": 0.9000596000114456,
+      "mean_completed_depth": 2.75
+    }
+  },
+  "limitations": "墙钟预算会使搜索深度受负载影响；配对/重复开局相关，区间仅作描述。",
+  "completed_games": 2,
+  "distinct_opening_families": 1
+}

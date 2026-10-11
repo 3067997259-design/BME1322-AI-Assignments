@@ -1,0 +1,5 @@
+
+======================== 比赛结果 ========================
+Game 1: R1-UCT-Tactical (X) vs assignment1 (O) -> R1-UCT-Tactical wins [4-in-a-row], 23 moves
+Game 2: assignment1 (X) vs R1-UCT-Tactical (O) -> R1-UCT-Tactical wins [4-in-a-row], 22 moves
+Match score: R1-UCT-Tactical 2.0 : 0.0 assignment1

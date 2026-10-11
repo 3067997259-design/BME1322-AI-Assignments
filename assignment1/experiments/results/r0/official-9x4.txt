@@ -1,0 +1,5 @@
+
+======================== 比赛结果 ========================
+Game 1: B1-AlphaBeta (X) vs assignment1 (O) -> B1-AlphaBeta wins [4-in-a-row], 7 moves
+Game 2: assignment1 (X) vs B1-AlphaBeta (O) -> B1-AlphaBeta wins [4-in-a-row], 8 moves
+Match score: B1-AlphaBeta 2.0 : 0.0 assignment1

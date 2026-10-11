@@ -1,0 +1,62 @@
+{
+  "run_dir": "assignment1\\runs\\b1-cloning-final-acceptance",
+  "device": "cuda",
+  "actor_device": "cuda",
+  "inference": {
+    "requests": 6685,
+    "batches": 2521,
+    "states": 6685,
+    "max_batch": 8,
+    "errors": 0,
+    "expired": 0,
+    "forward_s": 3.240760699089151,
+    "device": "cuda",
+    "graph_captures": 16,
+    "mean_batch": 2.6517255057516858,
+    "peak_allocated_mib": 161.1552734375
+  },
+  "updates": 204,
+  "positions": 286,
+  "accepted": {
+    "checkpoint_id": "ckpt-0000200-9d02fac6-28d7dff0",
+    "model_sha256": "9d02fac6ffc365deb71920bb667c994637a3621db2ad30d7e32aa37391ed2c9f",
+    "path": "assignment1\\runs\\b1-cloning-final-acceptance\\checkpoints\\ckpt-0000200-9d02fac6-28d7dff0\\model.pt",
+    "dir": "assignment1\\runs\\b1-cloning-final-acceptance\\checkpoints\\ckpt-0000200-9d02fac6-28d7dff0",
+    "update": 200,
+    "updated_at": "2026-09-30T05:24:25.125367+00:00"
+  },
+  "live": {
+    "checkpoint_id": "ckpt-0000204-8ff83141-96eda0ec",
+    "path": "assignment1\\runs\\b1-cloning-final-acceptance\\checkpoints\\ckpt-0000204-8ff83141-96eda0ec\\model.pt",
+    "dir": "assignment1\\runs\\b1-cloning-final-acceptance\\checkpoints\\ckpt-0000204-8ff83141-96eda0ec",
+    "update": 204,
+    "model_sha256": "8ff831419df6c6c5841a17ff6a4710711e646b2d796d691de98d383dd6806f71"
+  },
+  "audit": {
+    "events": 50,
+    "total_updates": 204,
+    "total_positions": 13056,
+    "total_games": 122,
+    "total_simulations": 9152,
+    "total_eval_games": 0,
+    "rollbacks": 0,
+    "promotions": 0,
+    "teacher_updates": 200,
+    "truncated_games": 0
+  },
+  "last_checkpoint": {
+    "checkpoint_id": "ckpt-0000204-8ff83141-96eda0ec",
+    "update": 204,
+    "parent": "ckpt-0000200-9d02fac6-28d7dff0",
+    "model_sha256": "8ff831419df6c6c5841a17ff6a4710711e646b2d796d691de98d383dd6806f71",
+    "state_sha256": "96eda0ec0452c789020356fc49ff9e62b470b5cf3ef2cdf2a94ccecd91610273",
+    "model_file": "model.pt",
+    "created_at": "2026-09-30T05:25:50.181921+00:00",
+    "metrics": {
+      "final": true
+    },
+    "path": "assignment1\\runs\\b1-cloning-final-acceptance\\checkpoints\\ckpt-0000204-8ff83141-96eda0ec\\model.pt",
+    "dir": "assignment1\\runs\\b1-cloning-final-acceptance\\checkpoints\\ckpt-0000204-8ff83141-96eda0ec"
+  },
+  "elapsed_s": 25.469881299999543
+}

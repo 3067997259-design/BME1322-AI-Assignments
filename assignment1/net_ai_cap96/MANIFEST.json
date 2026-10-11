@@ -1,0 +1,38 @@
+{
+  "schema": "gomoku-net-ai/v1",
+  "name": "net-pilot09-u2802",
+  "entry": "gomoku_ai.py",
+  "protocol": "GomokuAI(player_id, board_size, win_length) / get_move(board, last_opponent_move, time_limit) -> (r, c)",
+  "weights": {
+    "file": "model.pt",
+    "sha256": "4b6588a0ab309812efabeedfb63740cf7bfd69f3399130210a46f189565a45fc",
+    "bytes": 2850807
+  },
+  "source_run": {
+    "run": "rtx3060-pilot-09-cap96-5k",
+    "update": 2802,
+    "checkpoint": "ckpt-0002802-4b6588a0-3127b108",
+    "note": "与 runs/rtx3060-pilot-09-cap96-5k/live.json 的 model_sha256 一致"
+  },
+  "architecture": {
+    "schema": "gomoku-net/v1",
+    "channels": 96,
+    "blocks": 4,
+    "groups": 8,
+    "value_hidden": 192,
+    "params": 710018
+  },
+  "search": {
+    "implementation": "assignment1/training/puct.py:search（复用，未复制）",
+    "max_simulations": 512,
+    "soft_fraction": 0.9,
+    "note": "与 net_ai/ 相同；实际模拟数由 time_limit 决定"
+  },
+  "measured": {
+    "equal_steps_vs_p07_u2801_sims512": 0.6634,
+    "equal_time_vs_p07_u5000_sims512": 0.3556,
+    "vs_b1_sims512": 0.4185,
+    "unit": "114 局 / 57 开局对、交换黑白；见 PILOT_09_RESULTS.md"
+  },
+  "caveat": "等步数更强、等墙钟更弱。竞技协议按每步时限给预算，96ch 每次前向约 2.2× 慢，同一时限下模拟数更少；因此 net_ai/（64ch）仍是默认提交版，本目录仅作协议 A/B 对照。"
+}

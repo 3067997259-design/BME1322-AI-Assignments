@@ -1,0 +1,6 @@
+{
+  "id": "B1",
+  "source": "gomoku_ai.py",
+  "sha256": "112cd1e433691e30eac1c69e18501a628f27718dd24a86819024aab79c88d407",
+  "dependencies": "Python standard library only"
+}

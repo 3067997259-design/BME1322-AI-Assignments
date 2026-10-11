@@ -1,2 +1,20 @@
 # BME1322-AI-Assignments
 BME1322 Artificial Intelligence coursework
+
+## 作业
+
+- [Assignment 0：用 AI 学 AI](assignment0/report.md)
+- [Assignment 1：五子棋 AI 与 GUI](assignment1/README.md)
+- [探究阶段 R0：基线修正与实测结果](assignment1/R0_RESULTS.md)
+- [无网络 MCTS：实现与实验](assignment1/MCTS.md)
+- [批量叶评估与速度工程](assignment1/BATCH_EVAL.md)：采样吞吐优化、virtual loss 语义与实测
+- [PILOT-03 试训结果](assignment1/PILOT_03_RESULTS.md)：评估占 69% 墙钟，下一步评估提速
+- [评估并行化](assignment1/EVAL_SPEED.md)：screen/confirm 12.9s/32.5s，约 6–18×
+- [PILOT-04 试训结果](assignment1/PILOT_04_RESULTS.md)：评估占比 69%→20%，发布 churn 成新瓶颈
+- [后续训练设计讨论](assignment1/TRAINING_DISCUSSION.md)
+
+### 2026-09-30 训练启动复验
+
+原审计反例已消除；RTX 3060 Laptop 共享 CUDA Graph 推理和有界训练/恢复已验收，允许开始研究试训。当前入口、实测性能与尚未验收事项见 [TRAINING_GPU_REVIEW.md](assignment1/TRAINING_GPU_REVIEW.md)，配置为 `assignment1/configs/training/rtx3060-pilot.json`。
+
+B1 教师采样、行为克隆、开发验证与自对弈衔接见 [BEHAVIOR_CLONING.md](assignment1/BEHAVIOR_CLONING.md)。当前仍是共享网络和混合棋盘训练。

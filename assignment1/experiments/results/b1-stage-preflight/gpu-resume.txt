@@ -1,0 +1,69 @@
+{
+  "run_dir": "assignment1\\runs\\b1-opponent-stage-smoke",
+  "device": "cuda",
+  "actor_device": "cuda",
+  "inference": {
+    "requests": 2836,
+    "batches": 1632,
+    "states": 2836,
+    "max_batch": 8,
+    "errors": 0,
+    "expired": 0,
+    "forward_s": 2.4221562016173266,
+    "device": "cuda",
+    "graph_captures": 8,
+    "mean_batch": 1.7377450980392157,
+    "peak_allocated_mib": 85.3369140625
+  },
+  "updates": 12,
+  "positions": 1088,
+  "accepted": {
+    "checkpoint_id": "ckpt-0000000-bd83d61a-95663191",
+    "model_sha256": "bd83d61a5a7885c6426a49e136a72f14fdcd30014645b73370dc8d798cbbff0b",
+    "path": "assignment1\\runs\\b1-opponent-stage-smoke\\checkpoints\\ckpt-0000000-bd83d61a-95663191\\model.pt",
+    "dir": "assignment1\\runs\\b1-opponent-stage-smoke\\checkpoints\\ckpt-0000000-bd83d61a-95663191",
+    "update": 0,
+    "updated_at": "2026-09-30T06:08:03.790994+00:00"
+  },
+  "live": {
+    "checkpoint_id": "ckpt-0000012-1821f06c-eab36ba8",
+    "path": "assignment1\\runs\\b1-opponent-stage-smoke\\checkpoints\\ckpt-0000012-1821f06c-eab36ba8\\model.pt",
+    "dir": "assignment1\\runs\\b1-opponent-stage-smoke\\checkpoints\\ckpt-0000012-1821f06c-eab36ba8",
+    "update": 12,
+    "model_sha256": "1821f06c4a038007475a0efd39425bb72958f3f6e65592f3ee03ddd632ca1636"
+  },
+  "audit": {
+    "events": 42,
+    "total_updates": 12,
+    "total_positions": 768,
+    "total_games": 96,
+    "total_simulations": 16192,
+    "total_eval_games": 0,
+    "rollbacks": 0,
+    "promotions": 0,
+    "teacher_updates": 0,
+    "truncated_games": 0
+  },
+  "last_checkpoint": {
+    "checkpoint_id": "ckpt-0000012-1821f06c-eab36ba8",
+    "update": 12,
+    "parent": "ckpt-0000000-bd83d61a-95663191",
+    "model_sha256": "1821f06c4a038007475a0efd39425bb72958f3f6e65592f3ee03ddd632ca1636",
+    "state_sha256": "eab36ba8c8f6dd6cec588623f7c8fa6f627f069bf0e27847db6f42a0cd82d674",
+    "model_file": "model.pt",
+    "created_at": "2026-09-30T06:10:19.532999+00:00",
+    "metrics": {
+      "final": true
+    },
+    "path": "assignment1\\runs\\b1-opponent-stage-smoke\\checkpoints\\ckpt-0000012-1821f06c-eab36ba8\\model.pt",
+    "dir": "assignment1\\runs\\b1-opponent-stage-smoke\\checkpoints\\ckpt-0000012-1821f06c-eab36ba8"
+  },
+  "elapsed_s": 29.489499999966938,
+  "b1_stage": {
+    "teacher_seed": "D:\\SHTU 第二学年 第一学期\\人工智能\\BME1322-AI-Assignments\\assignment1\\runs\\b1-cloning-final-acceptance\\checkpoints\\ckpt-0000200-9d02fac6-28d7dff0",
+    "stop_reason": null,
+    "gate_streak": 0,
+    "last_b1": {},
+    "excluded_validation_positions": 1
+  }
+}

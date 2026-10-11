@@ -1,0 +1,126 @@
+{
+  "schema": "checkpoint-match/v1",
+  "a": {
+    "path": "assignment1\\runs\\rtx3060-pilot-05\\checkpoints\\ckpt-0002317-e2cfae1b-ccc8195f\\model.pt",
+    "update": 2317,
+    "run": "rtx3060-pilot-05",
+    "model_id": "A"
+  },
+  "b": {
+    "path": "assignment1\\runs\\rtx3060-pilot-06\\checkpoints\\ckpt-0002850-6312c50c-d3b6f0ac\\model.pt",
+    "update": 2850,
+    "run": "rtx3060-pilot-06",
+    "model_id": "B"
+  },
+  "settings": {
+    "openings_per_rule": 64,
+    "rules": "5x3,9x4,15x5",
+    "simulations": 32,
+    "seed": 20261010,
+    "device": "cuda",
+    "temperature": 0.0,
+    "add_noise": false,
+    "multi_prefix": false
+  },
+  "elapsed_s": 51.7,
+  "a_score": 0.39999999999999997,
+  "a_score_ci95": [
+    0.2544,
+    0.4386
+  ],
+  "games": 114,
+  "a_wins": 39,
+  "a_losses": 75,
+  "draws": 0,
+  "faults": 0,
+  "fault_details": [],
+  "truncated": false,
+  "per_rule": {
+    "(5, 3)": {
+      "games": 12,
+      "score": 0.4167
+    },
+    "(9, 4)": {
+      "games": 30,
+      "score": 0.5333
+    },
+    "(15, 5)": {
+      "games": 72,
+      "score": 0.25
+    }
+  },
+  "by_color": {
+    "A_black": {
+      "games": 57,
+      "wins": 25,
+      "losses": 32,
+      "draws": 0
+    },
+    "A_white": {
+      "games": 57,
+      "wins": 14,
+      "losses": 43,
+      "draws": 0
+    }
+  },
+  "pair_scores": [
+    0.0,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.0,
+    0.5,
+    0.5,
+    1.0,
+    0.0,
+    0.5,
+    0.5,
+    0.0,
+    1.0,
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    1.0,
+    1.0,
+    1.0,
+    0.5,
+    0.0,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.5,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.5,
+    0.0,
+    0.0,
+    1.0,
+    0.5,
+    0.0,
+    0.0,
+    0.5,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.5
+  ],
+  "pairs": 57
+}

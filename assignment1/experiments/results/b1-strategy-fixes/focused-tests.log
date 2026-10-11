@@ -1,0 +1,31 @@
+test_advice_only_on_complete_learning_games_and_never_value_targets (assignment1.tests.training.test_b1_strategy_fixes.StrategyFixTests.test_advice_only_on_complete_learning_games_and_never_value_targets) ... ok
+test_b1_response_cache_respects_budget_and_last_move (assignment1.tests.training.test_b1_strategy_fixes.StrategyFixTests.test_b1_response_cache_respects_budget_and_last_move) ... ok
+test_cancelled_folded_simulation_has_no_label_or_visit (assignment1.tests.training.test_b1_strategy_fixes.StrategyFixTests.test_cancelled_folded_simulation_has_no_label_or_visit) ... ok
+test_config_rejects_unversioned_fixed_opponent_and_nonfinite_ratio (assignment1.tests.training.test_b1_strategy_fixes.StrategyFixTests.test_config_rejects_unversioned_fixed_opponent_and_nonfinite_ratio) ... ok
+test_d4_replay_targets_align_and_original_shards_unchanged (assignment1.tests.training.test_b1_strategy_fixes.StrategyFixTests.test_d4_replay_targets_align_and_original_shards_unchanged) ... ok
+test_evaluation_budget_cancellation_is_not_a_fault_or_played_loss (assignment1.tests.training.test_b1_strategy_fixes.StrategyFixTests.test_evaluation_budget_cancellation_is_not_a_fault_or_played_loss) ... ok
+test_evaluation_keeps_complete_unique_paired_prefixes (assignment1.tests.training.test_b1_strategy_fixes.StrategyFixTests.test_evaluation_keeps_complete_unique_paired_prefixes) ... ok
+test_folded_actual_opponent_win_is_negative_without_network (assignment1.tests.training.test_b1_strategy_fixes.StrategyFixTests.test_folded_actual_opponent_win_is_negative_without_network) ... ok
+test_folded_own_win_does_not_call_opponent (assignment1.tests.training.test_b1_strategy_fixes.StrategyFixTests.test_folded_own_win_does_not_call_opponent) ... ok
+test_folded_value_stays_learning_perspective (assignment1.tests.training.test_b1_strategy_fixes.StrategyFixTests.test_folded_value_stays_learning_perspective) ... ok
+test_gate_accepts_small_board_stability_but_requires_large_advantage (assignment1.tests.training.test_b1_strategy_fixes.StrategyFixTests.test_gate_accepts_small_board_stability_but_requires_large_advantage) ... ok
+test_illegal_folded_reply_rejected_and_board_not_mutated (assignment1.tests.training.test_b1_strategy_fixes.StrategyFixTests.test_illegal_folded_reply_rejected_and_board_not_mutated) ... ok
+test_late_winning_move_is_cancelled_in_sampling_and_evaluation (assignment1.tests.training.test_b1_strategy_fixes.StrategyFixTests.test_late_winning_move_is_cancelled_in_sampling_and_evaluation) ... ok
+test_legacy_resume_rejected_before_any_writes (assignment1.tests.training.test_b1_strategy_fixes.StrategyFixTests.test_legacy_resume_rejected_before_any_writes) ... ok
+test_paired_keys_and_weights_must_match (assignment1.tests.training.test_b1_strategy_fixes.StrategyFixTests.test_paired_keys_and_weights_must_match) ... ok
+test_paired_selection_cannot_hide_rule_regression (assignment1.tests.training.test_b1_strategy_fixes.StrategyFixTests.test_paired_selection_cannot_hide_rule_regression) ... ok
+test_prefix_partition_and_d4_uniqueness (assignment1.tests.training.test_b1_strategy_fixes.StrategyFixTests.test_prefix_partition_and_d4_uniqueness) ... ok
+test_replay_ratio_carries_fractional_actor_batches (assignment1.tests.training.test_b1_strategy_fixes.StrategyFixTests.test_replay_ratio_carries_fractional_actor_batches) ... ok
+test_tactics_ignore_hostile_priors_with_real_visits (assignment1.tests.training.test_b1_strategy_fixes.StrategyFixTests.test_tactics_ignore_hostile_priors_with_real_visits) ... ok
+test_versioned_b1_config_cannot_bypass_guards (assignment1.tests.training.test_b1_strategy_fixes.StrategyFixTests.test_versioned_b1_config_cannot_bypass_guards) ... ok
+test_forgetting_and_b1_regression_blocks_promotion_without_fake_truncation (assignment1.tests.training.test_b1_stage.B1StageTests.test_forgetting_and_b1_regression_blocks_promotion_without_fake_truncation) ... ok
+test_forgetting_requires_both_ce_and_top1_drop (assignment1.tests.training.test_b1_stage.B1StageTests.test_forgetting_requires_both_ce_and_top1_drop) ... ok
+test_gate_requires_every_rule_and_complete_pairs (assignment1.tests.training.test_b1_stage.B1StageTests.test_gate_requires_every_rule_and_complete_pairs) ... ok
+test_nonfinite_loss_and_gradient_cannot_update_parameters (assignment1.tests.training.test_b1_stage.B1StageTests.test_nonfinite_loss_and_gradient_cannot_update_parameters) ... ok
+test_real_bc_handoff_filter_rollback_and_resume (assignment1.tests.training.test_b1_stage.B1StageTests.test_real_bc_handoff_filter_rollback_and_resume) ... ok
+test_two_complete_confirmations_stop_for_review (assignment1.tests.training.test_b1_stage.B1StageTests.test_two_complete_confirmations_stop_for_review) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 3.424s
+
+OK

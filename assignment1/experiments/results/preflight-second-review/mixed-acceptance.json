@@ -1,0 +1,201 @@
+{
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-09-30T03:22:44.440340+00:00",
+      "kind": "initial_checkpoint",
+      "checkpoint_id": "ckpt-0000000-645e2c60-0e825845"
+    },
+    {
+      "seq": 2,
+      "at": "2026-09-30T03:22:44.443161+00:00",
+      "kind": "setup",
+      "device": "cuda",
+      "actor_device": "cuda",
+      "resume": false,
+      "accepted": {
+        "checkpoint_id": "ckpt-0000000-645e2c60-0e825845",
+        "model_sha256": "645e2c60d0e20a0c54cdc9b81d1d7624702f8e4e2a2cc2e8fe356e2428c20d07",
+        "path": "assignment1\\runs\\rtx3060-mixed-acceptance\\checkpoints\\ckpt-0000000-645e2c60-0e825845\\model.pt",
+        "dir": "assignment1\\runs\\rtx3060-mixed-acceptance\\checkpoints\\ckpt-0000000-645e2c60-0e825845",
+        "update": 0,
+        "updated_at": "2026-09-30T03:22:44.438459+00:00"
+      },
+      "live": {
+        "checkpoint_id": "ckpt-0000000-645e2c60-0e825845",
+        "path": "assignment1\\runs\\rtx3060-mixed-acceptance\\checkpoints\\ckpt-0000000-645e2c60-0e825845\\model.pt",
+        "dir": "assignment1\\runs\\rtx3060-mixed-acceptance\\checkpoints\\ckpt-0000000-645e2c60-0e825845",
+        "update": 0,
+        "model_sha256": "645e2c60d0e20a0c54cdc9b81d1d7624702f8e4e2a2cc2e8fe356e2428c20d07"
+      }
+    },
+    {
+      "seq": 3,
+      "at": "2026-09-30T03:22:58.602998+00:00",
+      "kind": "actors_started",
+      "count": 8,
+      "device": "cuda"
+    },
+    {
+      "seq": 4,
+      "at": "2026-09-30T03:23:04.163709+00:00",
+      "kind": "inference",
+      "requests": 10165,
+      "batches": 4479,
+      "states": 10165,
+      "max_batch": 8,
+      "errors": 0,
+      "expired": 0,
+      "forward_s": 4.017148599377833,
+      "device": "cuda",
+      "graph_captures": 4,
+      "mean_batch": 2.269479794597008,
+      "peak_allocated_mib": 48.19189453125
+    },
+    {
+      "seq": 5,
+      "at": "2026-09-30T03:23:04.197664+00:00",
+      "kind": "samples",
+      "shards": 8,
+      "games": 8,
+      "completed": 8,
+      "requested": 8,
+      "faults": 0,
+      "truncated": 0,
+      "positions": 322
+    },
+    {
+      "seq": 6,
+      "at": "2026-09-30T03:23:04.837915+00:00",
+      "kind": "finalized",
+      "checkpoint_id": "ckpt-0000004-a58c09f9-f3ab8d37",
+      "updates": 4,
+      "positions": 322
+    },
+    {
+      "seq": 1,
+      "at": "2026-09-30T03:23:09.767285+00:00",
+      "kind": "resume_run_dir",
+      "checkpoint": "assignment1\\runs\\rtx3060-mixed-acceptance\\checkpoints\\ckpt-0000004-a58c09f9-f3ab8d37"
+    },
+    {
+      "seq": 6,
+      "at": "2026-09-30T03:23:10.697893+00:00",
+      "kind": "resumed",
+      "checkpoint_id": "ckpt-0000004-a58c09f9-f3ab8d37",
+      "updates": 4
+    },
+    {
+      "seq": 7,
+      "at": "2026-09-30T03:23:10.698955+00:00",
+      "kind": "setup",
+      "device": "cuda",
+      "actor_device": "cuda",
+      "resume": true,
+      "accepted": {
+        "checkpoint_id": "ckpt-0000000-645e2c60-0e825845",
+        "model_sha256": "645e2c60d0e20a0c54cdc9b81d1d7624702f8e4e2a2cc2e8fe356e2428c20d07",
+        "path": "assignment1\\runs\\rtx3060-mixed-acceptance\\checkpoints\\ckpt-0000000-645e2c60-0e825845\\model.pt",
+        "dir": "assignment1\\runs\\rtx3060-mixed-acceptance\\checkpoints\\ckpt-0000000-645e2c60-0e825845",
+        "update": 0,
+        "updated_at": "2026-09-30T03:22:44.438459+00:00"
+      },
+      "live": {
+        "checkpoint_id": "ckpt-0000004-a58c09f9-f3ab8d37",
+        "path": "assignment1\\runs\\rtx3060-mixed-acceptance\\checkpoints\\ckpt-0000004-a58c09f9-f3ab8d37\\model.pt",
+        "dir": "assignment1\\runs\\rtx3060-mixed-acceptance\\checkpoints\\ckpt-0000004-a58c09f9-f3ab8d37",
+        "update": 4,
+        "model_sha256": "a58c09f983edb4ab07b30bebb638704945b1454d5641f2ad74f2ccb7c7522c1f"
+      }
+    },
+    {
+      "seq": 8,
+      "at": "2026-09-30T03:23:25.033609+00:00",
+      "kind": "actors_started",
+      "count": 8,
+      "device": "cuda"
+    },
+    {
+      "seq": 9,
+      "at": "2026-09-30T03:23:29.512365+00:00",
+      "kind": "inference",
+      "requests": 6894,
+      "batches": 3988,
+      "states": 6894,
+      "max_batch": 8,
+      "errors": 0,
+      "expired": 0,
+      "forward_s": 3.2794732983456925,
+      "device": "cuda",
+      "graph_captures": 4,
+      "mean_batch": 1.7286860581745236,
+      "peak_allocated_mib": 47.53662109375
+    },
+    {
+      "seq": 10,
+      "at": "2026-09-30T03:23:29.538453+00:00",
+      "kind": "samples",
+      "shards": 8,
+      "games": 8,
+      "completed": 8,
+      "requested": 8,
+      "faults": 0,
+      "truncated": 0,
+      "positions": 542
+    },
+    {
+      "seq": 11,
+      "at": "2026-09-30T03:23:30.118624+00:00",
+      "kind": "live_published",
+      "checkpoint_id": "ckpt-0000007-801d568d-91461eca",
+      "update": 7
+    },
+    {
+      "seq": 12,
+      "at": "2026-09-30T03:23:35.124697+00:00",
+      "kind": "inference",
+      "requests": 14281,
+      "batches": 8759,
+      "states": 14281,
+      "max_batch": 8,
+      "errors": 0,
+      "expired": 0,
+      "forward_s": 6.880840502970386,
+      "device": "cuda",
+      "graph_captures": 8,
+      "mean_batch": 1.6304372645279142,
+      "peak_allocated_mib": 85.9921875
+    },
+    {
+      "seq": 13,
+      "at": "2026-09-30T03:23:35.150598+00:00",
+      "kind": "samples",
+      "shards": 8,
+      "games": 8,
+      "completed": 8,
+      "requested": 8,
+      "faults": 0,
+      "truncated": 0,
+      "positions": 778
+    },
+    {
+      "seq": 14,
+      "at": "2026-09-30T03:23:35.228712+00:00",
+      "kind": "finalized",
+      "checkpoint_id": "ckpt-0000008-78e323a9-dd94be3b",
+      "updates": 8,
+      "positions": 778
+    }
+  ],
+  "games": 24,
+  "rules": {
+    "9x4": 5,
+    "15x5": 11,
+    "5x3": 8
+  },
+  "opponents": {
+    "b1": 4,
+    "self": 20
+  },
+  "faults": 0
+}

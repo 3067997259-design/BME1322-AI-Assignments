@@ -1,0 +1,196 @@
+{
+  "B0": {
+    "name": "基础搜索AI(P2-AlphaBeta)",
+    "correct": 10,
+    "total": 10,
+    "cases": [
+      {
+        "case": "teaching-forced-win",
+        "move": [
+          3,
+          3
+        ],
+        "correct": true,
+        "proof": "exhaustive-small-endgame"
+      },
+      {
+        "case": "edge-block-5-3-p1",
+        "move": [
+          4,
+          4
+        ],
+        "correct": true,
+        "proof": "unique-immediate-defense"
+      },
+      {
+        "case": "edge-block-5-3-p2",
+        "move": [
+          4,
+          4
+        ],
+        "correct": true,
+        "proof": "unique-immediate-defense"
+      },
+      {
+        "case": "edge-block-9-4-p1",
+        "move": [
+          8,
+          8
+        ],
+        "correct": true,
+        "proof": "unique-immediate-defense"
+      },
+      {
+        "case": "edge-block-9-4-p2",
+        "move": [
+          8,
+          8
+        ],
+        "correct": true,
+        "proof": "unique-immediate-defense"
+      },
+      {
+        "case": "edge-block-15-5-p1",
+        "move": [
+          14,
+          14
+        ],
+        "correct": true,
+        "proof": "unique-immediate-defense"
+      },
+      {
+        "case": "edge-block-15-5-p2",
+        "move": [
+          14,
+          14
+        ],
+        "correct": true,
+        "proof": "unique-immediate-defense"
+      },
+      {
+        "case": "edge-block-15-6-p1",
+        "move": [
+          14,
+          14
+        ],
+        "correct": true,
+        "proof": "unique-immediate-defense"
+      },
+      {
+        "case": "edge-block-15-6-p2",
+        "move": [
+          14,
+          14
+        ],
+        "correct": true,
+        "proof": "unique-immediate-defense"
+      },
+      {
+        "case": "broken-four-win",
+        "move": [
+          8,
+          5
+        ],
+        "correct": true,
+        "proof": "immediate-win"
+      }
+    ]
+  },
+  "B1": {
+    "name": "B1-AlphaBeta",
+    "correct": 10,
+    "total": 10,
+    "cases": [
+      {
+        "case": "teaching-forced-win",
+        "move": [
+          3,
+          3
+        ],
+        "correct": true,
+        "proof": "exhaustive-small-endgame"
+      },
+      {
+        "case": "edge-block-5-3-p1",
+        "move": [
+          4,
+          4
+        ],
+        "correct": true,
+        "proof": "unique-immediate-defense"
+      },
+      {
+        "case": "edge-block-5-3-p2",
+        "move": [
+          4,
+          4
+        ],
+        "correct": true,
+        "proof": "unique-immediate-defense"
+      },
+      {
+        "case": "edge-block-9-4-p1",
+        "move": [
+          8,
+          8
+        ],
+        "correct": true,
+        "proof": "unique-immediate-defense"
+      },
+      {
+        "case": "edge-block-9-4-p2",
+        "move": [
+          8,
+          8
+        ],
+        "correct": true,
+        "proof": "unique-immediate-defense"
+      },
+      {
+        "case": "edge-block-15-5-p1",
+        "move": [
+          14,
+          14
+        ],
+        "correct": true,
+        "proof": "unique-immediate-defense"
+      },
+      {
+        "case": "edge-block-15-5-p2",
+        "move": [
+          14,
+          14
+        ],
+        "correct": true,
+        "proof": "unique-immediate-defense"
+      },
+      {
+        "case": "edge-block-15-6-p1",
+        "move": [
+          14,
+          14
+        ],
+        "correct": true,
+        "proof": "unique-immediate-defense"
+      },
+      {
+        "case": "edge-block-15-6-p2",
+        "move": [
+          14,
+          14
+        ],
+        "correct": true,
+        "proof": "unique-immediate-defense"
+      },
+      {
+        "case": "broken-four-win",
+        "move": [
+          8,
+          5
+        ],
+        "correct": true,
+        "proof": "immediate-win"
+      }
+    ]
+  }
+}

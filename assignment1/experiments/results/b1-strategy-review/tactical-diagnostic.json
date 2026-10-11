@@ -1,0 +1,974 @@
+{
+  "checkpoint": "702",
+  "scope": "recent training trajectories; diagnostic, not heldout strength evaluation",
+  "historical_counts": {
+    "('block', 'total')": 93,
+    "('block', 'historical_correct')": 66,
+    "('win', 'total')": 44,
+    "('win', 'historical_correct')": 44
+  },
+  "games": 206,
+  "tactics": [
+    {
+      "player": 1,
+      "n": 15,
+      "k": 5,
+      "good": [
+        155
+      ],
+      "kind": "block",
+      "game_id": "b1-opponent-stage-u652-g2033-4",
+      "historical_action": 155,
+      "good_prior": 0.20539027452468872,
+      "prior_argmax_good": true,
+      "search": {
+        "32": {
+          "correct": true,
+          "action": 155,
+          "good_visits": 7,
+          "root_value": -0.2501520136637347
+        },
+        "128": {
+          "correct": true,
+          "action": 155,
+          "good_visits": 14,
+          "root_value": -0.23115534029368842
+        }
+      }
+    },
+    {
+      "player": 2,
+      "n": 15,
+      "k": 5,
+      "good": [
+        67
+      ],
+      "kind": "block",
+      "game_id": "b1-opponent-stage-u652-g2033-5",
+      "historical_action": 67,
+      "good_prior": 0.9491762518882751,
+      "prior_argmax_good": true,
+      "search": {
+        "32": {
+          "correct": true,
+          "action": 67,
+          "good_visits": 31,
+          "root_value": 0.9687091131364146
+        },
+        "128": {
+          "correct": true,
+          "action": 67,
+          "good_visits": 127,
+          "root_value": 0.9759797712010662
+        }
+      }
+    },
+    {
+      "player": 2,
+      "n": 15,
+      "k": 5,
+      "good": [
+        144
+      ],
+      "kind": "win",
+      "game_id": "b1-opponent-stage-u652-g2033-5",
+      "historical_action": 144,
+      "good_prior": 0.8643714189529419,
+      "prior_argmax_good": true,
+      "search": {
+        "32": {
+          "correct": true,
+          "action": 144,
+          "good_visits": 31,
+          "root_value": 1.0
+        },
+        "128": {
+          "correct": true,
+          "action": 144,
+          "good_visits": 127,
+          "root_value": 1.0
+        }
+      }
+    },
+    {
+      "player": 1,
+      "n": 15,
+      "k": 5,
+      "good": [
+        173
+      ],
+      "kind": "block",
+      "game_id": "b1-opponent-stage-u653-g2036-4",
+      "historical_action": 70,
+      "good_prior": 0.23116649687290192,
+      "prior_argmax_good": false,
+      "search": {
+        "32": {
+          "correct": true,
+          "action": 173,
+          "good_visits": 17,
+          "root_value": 0.08465547421399285
+        },
+        "128": {
+          "correct": true,
+          "action": 173,
+          "good_visits": 104,
+          "root_value": 0.16300868013730416
+        }
+      }
+    },
+    {
+      "player": 2,
+      "n": 15,
+      "k": 5,
+      "good": [
+        67
+      ],
+      "kind": "block",
+      "game_id": "b1-opponent-stage-u654-g2039-1",
+      "historical_action": 67,
+      "good_prior": 0.9491762518882751,
+      "prior_argmax_good": true,
+      "search": {
+        "32": {
+          "correct": true,
+          "action": 67,
+          "good_visits": 31,
+          "root_value": 0.9687091131364146
+        },
+        "128": {
+          "correct": true,
+          "action": 67,
+          "good_visits": 127,
+          "root_value": 0.9759797712010662
+        }
+      }
+    },
+    {
+      "player": 2,
+      "n": 15,
+      "k": 5,
+      "good": [
+        159
+      ],
+      "kind": "win",
+      "game_id": "b1-opponent-stage-u654-g2039-1",
+      "historical_action": 159,
+      "good_prior": 0.9306440353393555,
+      "prior_argmax_good": true,
+      "search": {
+        "32": {
+          "correct": true,
+          "action": 159,
+          "good_visits": 31,
+          "root_value": 1.0
+        },
+        "128": {
+          "correct": true,
+          "action": 159,
+          "good_visits": 127,
+          "root_value": 1.0
+        }
+      }
+    },
+    {
+      "player": 2,
+      "n": 15,
+      "k": 5,
+      "good": [
+        83
+      ],
+      "kind": "block",
+      "game_id": "b1-opponent-stage-u654-g2039-5",
+      "historical_action": 66,
+      "good_prior": 0.0359208881855011,
+      "prior_argmax_good": false,
+      "search": {
+        "32": {
+          "correct": false,
+          "action": 66,
+          "good_visits": 1,
+          "root_value": -0.3151132818311453
+        },
+        "128": {
+          "correct": false,
+          "action": 66,
+          "good_visits": 2,
+          "root_value": -0.3562221717217873
+        }
+      },
+      "board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "ply": 12
+    },
+    {
+      "player": 1,
+      "n": 15,
+      "k": 5,
+      "good": [
+        176
+      ],
+      "kind": "block",
+      "game_id": "b1-opponent-stage-u655-g2042-0",
+      "historical_action": 66,
+      "good_prior": 0.02794736437499523,
+      "prior_argmax_good": false,
+      "search": {
+        "32": {
+          "correct": false,
+          "action": 95,
+          "good_visits": 2,
+          "root_value": -0.23702087572642735
+        },
+        "128": {
+          "correct": false,
+          "action": 95,
+          "good_visits": 4,
+          "root_value": -0.4659146130084991
+        }
+      },
+      "board": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "ply": 11
+    },
+    {
+      "player": 2,
+      "n": 15,
+      "k": 5,
+      "good": [
+        67
+      ],
+      "kind": "block",
+      "game_id": "b1-opponent-stage-u656-g2045-1",
+      "historical_action": 67,
+      "good_prior": 0.9491762518882751,
+      "prior_argmax_good": true,
+      "search": {
+        "32": {
+          "correct": true,
+          "action": 67,
+          "good_visits": 31,
+          "root_value": 0.9687091131364146
+        },
+        "128": {
+          "correct": true,
+          "action": 67,
+          "good_visits": 127,
+          "root_value": 0.9759797712010662
+        }
+      }
+    },
+    {
+      "player": 2,
+      "n": 15,
+      "k": 5,
+      "good": [
+        159
+      ],
+      "kind": "win",
+      "game_id": "b1-opponent-stage-u656-g2045-1",
+      "historical_action": 159,
+      "good_prior": 0.9306440353393555,
+      "prior_argmax_good": true,
+      "search": {
+        "32": {
+          "correct": true,
+          "action": 159,
+          "good_visits": 31,
+          "root_value": 1.0
+        },
+        "128": {
+          "correct": true,
+          "action": 159,
+          "good_visits": 127,
+          "root_value": 1.0
+        }
+      }
+    },
+    {
+      "player": 2,
+      "n": 15,
+      "k": 5,
+      "good": [
+        67
+      ],
+      "kind": "block",
+      "game_id": "b1-opponent-stage-u656-g2045-3",
+      "historical_action": 67,
+      "good_prior": 0.9491762518882751,
+      "prior_argmax_good": true,
+      "search": {
+        "32": {
+          "correct": true,
+          "action": 67,
+          "good_visits": 31,
+          "root_value": 0.9687091131364146
+        },
+        "128": {
+          "correct": true,
+          "action": 67,
+          "good_visits": 127,
+          "root_value": 0.9759797712010662
+        }
+      }
+    },
+    {
+      "player": 2,
+      "n": 15,
+      "k": 5,
+      "good": [
+        159
+      ],
+      "kind": "win",
+      "game_id": "b1-opponent-stage-u656-g2045-3",
+      "historical_action": 159,
+      "good_prior": 0.9306440353393555,
+      "prior_argmax_good": true,
+      "search": {
+        "32": {
+          "correct": true,
+          "action": 159,
+          "good_visits": 31,
+          "root_value": 1.0
+        },
+        "128": {
+          "correct": true,
+          "action": 159,
+          "good_visits": 127,
+          "root_value": 1.0
+        }
+      }
+    },
+    {
+      "player": 1,
+      "n": 15,
+      "k": 5,
+      "good": [
+        109
+      ],
+      "kind": "block",
+      "game_id": "b1-opponent-stage-u657-g2048-6",
+      "historical_action": 109,
+      "good_prior": 0.6801289916038513,
+      "prior_argmax_good": true,
+      "search": {
+        "32": {
+          "correct": true,
+          "action": 109,
+          "good_visits": 22,
+          "root_value": 0.038368620655753395
+        },
+        "128": {
+          "correct": true,
+          "action": 109,
+          "good_visits": 108,
+          "root_value": 0.09015494502253002
+        }
+      }
+    },
+    {
+      "player": 1,
+      "n": 15,
+      "k": 5,
+      "good": [
+        82
+      ],
+      "kind": "block",
+      "game_id": "b1-opponent-stage-u661-g2061-4",
+      "historical_action": 82,
+      "good_prior": 0.8041524291038513,
+      "prior_argmax_good": true,
+      "search": {
+        "32": {
+          "correct": true,
+          "action": 82,
+          "good_visits": 30,
+          "root_value": 0.03236306210358938
+        },
+        "128": {
+          "correct": true,
+          "action": 82,
+          "good_visits": 122,
+          "root_value": 0.003649251810351356
+        }
+      }
+    },
+    {
+      "player": 2,
+      "n": 15,
+      "k": 5,
+      "good": [
+        67
+      ],
+      "kind": "block",
+      "game_id": "b1-opponent-stage-u661-g2061-5",
+      "historical_action": 67,
+      "good_prior": 0.8062402606010437,
+      "prior_argmax_good": true,
+      "search": {
+        "32": {
+          "correct": true,
+          "action": 67,
+          "good_visits": 31,
+          "root_value": 0.9537405986939708
+        },
+        "128": {
+          "correct": true,
+          "action": 67,
+          "good_visits": 123,
+          "root_value": 0.969095786412557
+        }
+      }
+    },
+    {
+      "player": 2,
+      "n": 15,
+      "k": 5,
+      "good": [
+        140
+      ],
+      "kind": "win",
+      "game_id": "b1-opponent-stage-u661-g2061-5",
+      "historical_action": 140,
+      "good_prior": 0.8071611523628235,
+      "prior_argmax_good": true,
+      "search": {
+        "32": {
+          "correct": true,
+          "action": 140,
+          "good_visits": 31,
+          "root_value": 1.0
+        },
+        "128": {
+          "correct": true,
+          "action": 140,
+          "good_visits": 127,
+          "root_value": 1.0
+        }
+      }
+    }
+  ],
+  "values": {
+    "PUCT": {
+      "positions": 1463,
+      "mean_prediction": -0.6963367517240237,
+      "mean_real_z": -0.47778537252221465
+    },
+    "B1": {
+      "positions": 1523,
+      "mean_prediction": -0.8708518276740788,
+      "mean_real_z": 0.520682862770847
+    }
+  },
+  "checkpoint_path": "D:\\SHTU \u7b2c\u4e8c\u5b66\u5e74 \u7b2c\u4e00\u5b66\u671f\\\u4eba\u5de5\u667a\u80fd\\BME1322-AI-Assignments\\assignment1\\runs\\b1-opponent-pilot-01\\checkpoints\\ckpt-0000702-b6cff638-a537411f\\model.pt"
+}

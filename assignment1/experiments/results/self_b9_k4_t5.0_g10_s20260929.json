@@ -1,0 +1,1783 @@
+{
+  "config": {
+    "board": 9,
+    "win": 4,
+    "time": 5.0
+  },
+  "opponent": "self",
+  "games_requested": 10,
+  "seed": 20260929,
+  "results": [
+    {
+      "game_idx": 1,
+      "winner_color": "white",
+      "reason": "4-in-a-row",
+      "moves": 16,
+      "fault": null,
+      "side_impl": {
+        "1": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfA",
+          "side": 1
+        },
+        "2": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfB",
+          "side": 2
+        }
+      },
+      "moves_log": [
+        {
+          "move_no": 1,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            4,
+            4
+          ],
+          "elapsed_s": 0.0005328000115696341
+        },
+        {
+          "move_no": 2,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            5,
+            3
+          ],
+          "elapsed_s": 4.500339599995641
+        },
+        {
+          "move_no": 3,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            2,
+            4
+          ],
+          "elapsed_s": 4.500510000012582
+        },
+        {
+          "move_no": 4,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            2,
+            2
+          ],
+          "elapsed_s": 4.501048899983289
+        },
+        {
+          "move_no": 5,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            4
+          ],
+          "elapsed_s": 4.500873400014825
+        },
+        {
+          "move_no": 6,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            3,
+            4
+          ],
+          "elapsed_s": 0.0007685000018682331
+        },
+        {
+          "move_no": 7,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            3
+          ],
+          "elapsed_s": 4.5007907999970485
+        },
+        {
+          "move_no": 8,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            2
+          ],
+          "elapsed_s": 4.500422100012656
+        },
+        {
+          "move_no": 9,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            2,
+            3
+          ],
+          "elapsed_s": 4.500706999999238
+        },
+        {
+          "move_no": 10,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            2,
+            5
+          ],
+          "elapsed_s": 4.501229299989063
+        },
+        {
+          "move_no": 11,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            6
+          ],
+          "elapsed_s": 4.500851600023452
+        },
+        {
+          "move_no": 12,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            5
+          ],
+          "elapsed_s": 0.0007442999922204763
+        },
+        {
+          "move_no": 13,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            0,
+            5
+          ],
+          "elapsed_s": 4.500275900005363
+        },
+        {
+          "move_no": 14,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            3,
+            2
+          ],
+          "elapsed_s": 0.000676800002111122
+        },
+        {
+          "move_no": 15,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            0,
+            2
+          ],
+          "elapsed_s": 0.0006577000021934509
+        },
+        {
+          "move_no": 16,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            4,
+            2
+          ],
+          "elapsed_s": 0.00037659998633898795
+        }
+      ]
+    },
+    {
+      "game_idx": 2,
+      "winner_color": "white",
+      "reason": "4-in-a-row",
+      "moves": 16,
+      "fault": null,
+      "side_impl": {
+        "1": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfB",
+          "side": 1
+        },
+        "2": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfA",
+          "side": 2
+        }
+      },
+      "moves_log": [
+        {
+          "move_no": 1,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            4,
+            4
+          ],
+          "elapsed_s": 0.0008285999938379973
+        },
+        {
+          "move_no": 2,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            5,
+            3
+          ],
+          "elapsed_s": 4.500100800010841
+        },
+        {
+          "move_no": 3,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            2,
+            4
+          ],
+          "elapsed_s": 4.500700300006429
+        },
+        {
+          "move_no": 4,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            2,
+            2
+          ],
+          "elapsed_s": 4.500435999972979
+        },
+        {
+          "move_no": 5,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            4
+          ],
+          "elapsed_s": 4.500794700026745
+        },
+        {
+          "move_no": 6,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            3,
+            4
+          ],
+          "elapsed_s": 0.0007770000083837658
+        },
+        {
+          "move_no": 7,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            3
+          ],
+          "elapsed_s": 4.500442800024757
+        },
+        {
+          "move_no": 8,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            2
+          ],
+          "elapsed_s": 4.500766899989685
+        },
+        {
+          "move_no": 9,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            0,
+            2
+          ],
+          "elapsed_s": 4.500687699997798
+        },
+        {
+          "move_no": 10,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            3,
+            5
+          ],
+          "elapsed_s": 0.0007256999961100519
+        },
+        {
+          "move_no": 11,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            6
+          ],
+          "elapsed_s": 0.22637690001283772
+        },
+        {
+          "move_no": 12,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            5
+          ],
+          "elapsed_s": 0.0008917000086512417
+        },
+        {
+          "move_no": 13,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            2,
+            5
+          ],
+          "elapsed_s": 4.500147699989611
+        },
+        {
+          "move_no": 14,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            2,
+            3
+          ],
+          "elapsed_s": 4.5006780000112485
+        },
+        {
+          "move_no": 15,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            0,
+            1
+          ],
+          "elapsed_s": 0.0006979000172577798
+        },
+        {
+          "move_no": 16,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            4,
+            5
+          ],
+          "elapsed_s": 0.0003527000080794096
+        }
+      ]
+    },
+    {
+      "game_idx": 3,
+      "winner_color": "white",
+      "reason": "4-in-a-row",
+      "moves": 16,
+      "fault": null,
+      "side_impl": {
+        "1": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfA",
+          "side": 1
+        },
+        "2": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfB",
+          "side": 2
+        }
+      },
+      "moves_log": [
+        {
+          "move_no": 1,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            4,
+            4
+          ],
+          "elapsed_s": 0.0008397000201512128
+        },
+        {
+          "move_no": 2,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            5,
+            3
+          ],
+          "elapsed_s": 4.5004315999976825
+        },
+        {
+          "move_no": 3,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            2,
+            4
+          ],
+          "elapsed_s": 4.500289900024654
+        },
+        {
+          "move_no": 4,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            2,
+            2
+          ],
+          "elapsed_s": 4.50072199999704
+        },
+        {
+          "move_no": 5,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            4
+          ],
+          "elapsed_s": 4.500091399997473
+        },
+        {
+          "move_no": 6,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            3,
+            4
+          ],
+          "elapsed_s": 0.0007962000090628862
+        },
+        {
+          "move_no": 7,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            3
+          ],
+          "elapsed_s": 4.500977599993348
+        },
+        {
+          "move_no": 8,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            2
+          ],
+          "elapsed_s": 4.501177900005132
+        },
+        {
+          "move_no": 9,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            2,
+            3
+          ],
+          "elapsed_s": 4.5009734999912325
+        },
+        {
+          "move_no": 10,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            2,
+            5
+          ],
+          "elapsed_s": 4.500415000016801
+        },
+        {
+          "move_no": 11,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            6
+          ],
+          "elapsed_s": 4.500406300008763
+        },
+        {
+          "move_no": 12,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            5
+          ],
+          "elapsed_s": 0.0006925000052433461
+        },
+        {
+          "move_no": 13,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            0,
+            5
+          ],
+          "elapsed_s": 4.500698899995768
+        },
+        {
+          "move_no": 14,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            3,
+            2
+          ],
+          "elapsed_s": 0.000678399985190481
+        },
+        {
+          "move_no": 15,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            0,
+            2
+          ],
+          "elapsed_s": 0.0006485000194516033
+        },
+        {
+          "move_no": 16,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            4,
+            2
+          ],
+          "elapsed_s": 0.00033829998574219644
+        }
+      ]
+    },
+    {
+      "game_idx": 4,
+      "winner_color": "white",
+      "reason": "4-in-a-row",
+      "moves": 16,
+      "fault": null,
+      "side_impl": {
+        "1": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfB",
+          "side": 1
+        },
+        "2": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfA",
+          "side": 2
+        }
+      },
+      "moves_log": [
+        {
+          "move_no": 1,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            4,
+            4
+          ],
+          "elapsed_s": 0.0007676999957766384
+        },
+        {
+          "move_no": 2,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            5,
+            3
+          ],
+          "elapsed_s": 4.500454199995147
+        },
+        {
+          "move_no": 3,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            2,
+            4
+          ],
+          "elapsed_s": 4.500453899992863
+        },
+        {
+          "move_no": 4,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            2,
+            2
+          ],
+          "elapsed_s": 4.5007026999956
+        },
+        {
+          "move_no": 5,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            4
+          ],
+          "elapsed_s": 4.500786899996456
+        },
+        {
+          "move_no": 6,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            3,
+            4
+          ],
+          "elapsed_s": 0.0007427000091411173
+        },
+        {
+          "move_no": 7,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            3
+          ],
+          "elapsed_s": 4.501030999992508
+        },
+        {
+          "move_no": 8,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            2
+          ],
+          "elapsed_s": 4.500250099983532
+        },
+        {
+          "move_no": 9,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            0,
+            2
+          ],
+          "elapsed_s": 4.500628899986623
+        },
+        {
+          "move_no": 10,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            3,
+            5
+          ],
+          "elapsed_s": 0.0007302000012714416
+        },
+        {
+          "move_no": 11,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            6
+          ],
+          "elapsed_s": 0.2320402000041213
+        },
+        {
+          "move_no": 12,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            5
+          ],
+          "elapsed_s": 0.0006252000166568905
+        },
+        {
+          "move_no": 13,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            2,
+            5
+          ],
+          "elapsed_s": 4.500428900006227
+        },
+        {
+          "move_no": 14,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            2,
+            3
+          ],
+          "elapsed_s": 4.5005029999883845
+        },
+        {
+          "move_no": 15,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            0,
+            1
+          ],
+          "elapsed_s": 0.0007519999926444143
+        },
+        {
+          "move_no": 16,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            4,
+            5
+          ],
+          "elapsed_s": 0.00038469998980872333
+        }
+      ]
+    },
+    {
+      "game_idx": 5,
+      "winner_color": "white",
+      "reason": "4-in-a-row",
+      "moves": 8,
+      "fault": null,
+      "side_impl": {
+        "1": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfA",
+          "side": 1
+        },
+        "2": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfB",
+          "side": 2
+        }
+      },
+      "moves_log": [
+        {
+          "move_no": 1,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            4,
+            4
+          ],
+          "elapsed_s": 0.0008787999977357686
+        },
+        {
+          "move_no": 2,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            5,
+            3
+          ],
+          "elapsed_s": 4.500376100011636
+        },
+        {
+          "move_no": 3,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            4,
+            3
+          ],
+          "elapsed_s": 4.5005040999967605
+        },
+        {
+          "move_no": 4,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            4,
+            2
+          ],
+          "elapsed_s": 4.5007299999997485
+        },
+        {
+          "move_no": 5,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            3,
+            2
+          ],
+          "elapsed_s": 4.502962300000945
+        },
+        {
+          "move_no": 6,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            3,
+            1
+          ],
+          "elapsed_s": 4.5005160000000615
+        },
+        {
+          "move_no": 7,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            2,
+            0
+          ],
+          "elapsed_s": 0.0009591999987605959
+        },
+        {
+          "move_no": 8,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            6,
+            4
+          ],
+          "elapsed_s": 0.000522699992870912
+        }
+      ]
+    },
+    {
+      "game_idx": 6,
+      "winner_color": "white",
+      "reason": "4-in-a-row",
+      "moves": 16,
+      "fault": null,
+      "side_impl": {
+        "1": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfB",
+          "side": 1
+        },
+        "2": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfA",
+          "side": 2
+        }
+      },
+      "moves_log": [
+        {
+          "move_no": 1,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            4,
+            4
+          ],
+          "elapsed_s": 0.000807800010079518
+        },
+        {
+          "move_no": 2,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            5,
+            3
+          ],
+          "elapsed_s": 4.50065609999001
+        },
+        {
+          "move_no": 3,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            2,
+            4
+          ],
+          "elapsed_s": 4.501048500009347
+        },
+        {
+          "move_no": 4,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            2,
+            2
+          ],
+          "elapsed_s": 4.500773199979449
+        },
+        {
+          "move_no": 5,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            4
+          ],
+          "elapsed_s": 4.501012799999444
+        },
+        {
+          "move_no": 6,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            3,
+            4
+          ],
+          "elapsed_s": 0.0008510000188834965
+        },
+        {
+          "move_no": 7,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            3
+          ],
+          "elapsed_s": 4.501088599994546
+        },
+        {
+          "move_no": 8,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            2
+          ],
+          "elapsed_s": 4.500732100015739
+        },
+        {
+          "move_no": 9,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            2,
+            3
+          ],
+          "elapsed_s": 4.5000941999896895
+        },
+        {
+          "move_no": 10,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            2,
+            5
+          ],
+          "elapsed_s": 4.500543200003449
+        },
+        {
+          "move_no": 11,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            6
+          ],
+          "elapsed_s": 4.500464999990072
+        },
+        {
+          "move_no": 12,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            5
+          ],
+          "elapsed_s": 0.0006902999884914607
+        },
+        {
+          "move_no": 13,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            0,
+            5
+          ],
+          "elapsed_s": 4.500438200018834
+        },
+        {
+          "move_no": 14,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            3,
+            2
+          ],
+          "elapsed_s": 0.0007356999849434942
+        },
+        {
+          "move_no": 15,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            0,
+            2
+          ],
+          "elapsed_s": 0.0006920000014360994
+        },
+        {
+          "move_no": 16,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            4,
+            2
+          ],
+          "elapsed_s": 0.00035009998828172684
+        }
+      ]
+    },
+    {
+      "game_idx": 7,
+      "winner_color": "white",
+      "reason": "4-in-a-row",
+      "moves": 16,
+      "fault": null,
+      "side_impl": {
+        "1": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfA",
+          "side": 1
+        },
+        "2": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfB",
+          "side": 2
+        }
+      },
+      "moves_log": [
+        {
+          "move_no": 1,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            4,
+            4
+          ],
+          "elapsed_s": 0.000845499977003783
+        },
+        {
+          "move_no": 2,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            5,
+            3
+          ],
+          "elapsed_s": 4.500145500001963
+        },
+        {
+          "move_no": 3,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            2,
+            4
+          ],
+          "elapsed_s": 4.500987599982182
+        },
+        {
+          "move_no": 4,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            2,
+            2
+          ],
+          "elapsed_s": 4.500400099990657
+        },
+        {
+          "move_no": 5,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            4
+          ],
+          "elapsed_s": 4.5000929000088945
+        },
+        {
+          "move_no": 6,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            3,
+            4
+          ],
+          "elapsed_s": 0.0007906999962870032
+        },
+        {
+          "move_no": 7,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            3
+          ],
+          "elapsed_s": 4.500503699993715
+        },
+        {
+          "move_no": 8,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            2
+          ],
+          "elapsed_s": 4.500265399983618
+        },
+        {
+          "move_no": 9,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            2,
+            3
+          ],
+          "elapsed_s": 4.500926900014747
+        },
+        {
+          "move_no": 10,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            2,
+            5
+          ],
+          "elapsed_s": 4.500791899976321
+        },
+        {
+          "move_no": 11,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            6
+          ],
+          "elapsed_s": 4.5007886000094
+        },
+        {
+          "move_no": 12,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            5
+          ],
+          "elapsed_s": 0.0007909999985713512
+        },
+        {
+          "move_no": 13,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            0,
+            5
+          ],
+          "elapsed_s": 4.500130000000354
+        },
+        {
+          "move_no": 14,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            3,
+            2
+          ],
+          "elapsed_s": 0.00073490000795573
+        },
+        {
+          "move_no": 15,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            0,
+            2
+          ],
+          "elapsed_s": 0.0006881000008434057
+        },
+        {
+          "move_no": 16,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            4,
+            2
+          ],
+          "elapsed_s": 0.00035669998032972217
+        }
+      ]
+    },
+    {
+      "game_idx": 8,
+      "winner_color": "white",
+      "reason": "4-in-a-row",
+      "moves": 16,
+      "fault": null,
+      "side_impl": {
+        "1": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfB",
+          "side": 1
+        },
+        "2": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfA",
+          "side": 2
+        }
+      },
+      "moves_log": [
+        {
+          "move_no": 1,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            4,
+            4
+          ],
+          "elapsed_s": 0.0008051999902818352
+        },
+        {
+          "move_no": 2,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            5,
+            3
+          ],
+          "elapsed_s": 4.500182100018719
+        },
+        {
+          "move_no": 3,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            2,
+            4
+          ],
+          "elapsed_s": 4.500372399983462
+        },
+        {
+          "move_no": 4,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            2,
+            2
+          ],
+          "elapsed_s": 4.501073899999028
+        },
+        {
+          "move_no": 5,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            4
+          ],
+          "elapsed_s": 4.500977499992587
+        },
+        {
+          "move_no": 6,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            3,
+            4
+          ],
+          "elapsed_s": 0.0007427999807987362
+        },
+        {
+          "move_no": 7,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            3
+          ],
+          "elapsed_s": 4.50061590000405
+        },
+        {
+          "move_no": 8,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            2
+          ],
+          "elapsed_s": 4.500977499992587
+        },
+        {
+          "move_no": 9,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            0,
+            2
+          ],
+          "elapsed_s": 4.500688900006935
+        },
+        {
+          "move_no": 10,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            3,
+            5
+          ],
+          "elapsed_s": 0.0008341000066138804
+        },
+        {
+          "move_no": 11,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            6
+          ],
+          "elapsed_s": 0.22256549997837283
+        },
+        {
+          "move_no": 12,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            5
+          ],
+          "elapsed_s": 0.0006825999880675226
+        },
+        {
+          "move_no": 13,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            2,
+            5
+          ],
+          "elapsed_s": 4.500864700006787
+        },
+        {
+          "move_no": 14,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            2,
+            3
+          ],
+          "elapsed_s": 4.500254700018559
+        },
+        {
+          "move_no": 15,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            0,
+            1
+          ],
+          "elapsed_s": 0.0006722999969497323
+        },
+        {
+          "move_no": 16,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            4,
+            5
+          ],
+          "elapsed_s": 0.000375300005543977
+        }
+      ]
+    },
+    {
+      "game_idx": 9,
+      "winner_color": "white",
+      "reason": "4-in-a-row",
+      "moves": 16,
+      "fault": null,
+      "side_impl": {
+        "1": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfA",
+          "side": 1
+        },
+        "2": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfB",
+          "side": 2
+        }
+      },
+      "moves_log": [
+        {
+          "move_no": 1,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            4,
+            4
+          ],
+          "elapsed_s": 0.0010938000050373375
+        },
+        {
+          "move_no": 2,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            5,
+            3
+          ],
+          "elapsed_s": 4.50065539998468
+        },
+        {
+          "move_no": 3,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            2,
+            4
+          ],
+          "elapsed_s": 4.500876000005519
+        },
+        {
+          "move_no": 4,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            2,
+            2
+          ],
+          "elapsed_s": 4.5012601999915205
+        },
+        {
+          "move_no": 5,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            4
+          ],
+          "elapsed_s": 4.500938799988944
+        },
+        {
+          "move_no": 6,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            3,
+            4
+          ],
+          "elapsed_s": 0.0007169000164140016
+        },
+        {
+          "move_no": 7,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            3
+          ],
+          "elapsed_s": 4.50033509999048
+        },
+        {
+          "move_no": 8,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            2
+          ],
+          "elapsed_s": 4.5011280000035185
+        },
+        {
+          "move_no": 9,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            2,
+            3
+          ],
+          "elapsed_s": 4.500301499996567
+        },
+        {
+          "move_no": 10,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            2,
+            5
+          ],
+          "elapsed_s": 4.500554199999897
+        },
+        {
+          "move_no": 11,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            6
+          ],
+          "elapsed_s": 4.500538200023584
+        },
+        {
+          "move_no": 12,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            5
+          ],
+          "elapsed_s": 0.0007119000074453652
+        },
+        {
+          "move_no": 13,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            0,
+            5
+          ],
+          "elapsed_s": 4.5003158999898005
+        },
+        {
+          "move_no": 14,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            3,
+            2
+          ],
+          "elapsed_s": 0.0006833000225014985
+        },
+        {
+          "move_no": 15,
+          "player": 1,
+          "impl": "impl_selfA",
+          "move": [
+            0,
+            2
+          ],
+          "elapsed_s": 0.0007249999907799065
+        },
+        {
+          "move_no": 16,
+          "player": 2,
+          "impl": "impl_selfB",
+          "move": [
+            4,
+            2
+          ],
+          "elapsed_s": 0.00040190000436268747
+        }
+      ]
+    },
+    {
+      "game_idx": 10,
+      "winner_color": "white",
+      "reason": "4-in-a-row",
+      "moves": 16,
+      "fault": null,
+      "side_impl": {
+        "1": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfB",
+          "side": 1
+        },
+        "2": {
+          "NAME": "基础搜索AI(P2-AlphaBeta)",
+          "instance": "impl_selfA",
+          "side": 2
+        }
+      },
+      "moves_log": [
+        {
+          "move_no": 1,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            4,
+            4
+          ],
+          "elapsed_s": 0.000832199992146343
+        },
+        {
+          "move_no": 2,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            5,
+            3
+          ],
+          "elapsed_s": 4.500667000014801
+        },
+        {
+          "move_no": 3,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            2,
+            4
+          ],
+          "elapsed_s": 4.500232699996559
+        },
+        {
+          "move_no": 4,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            2,
+            2
+          ],
+          "elapsed_s": 4.501009699975839
+        },
+        {
+          "move_no": 5,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            4
+          ],
+          "elapsed_s": 4.500749200000428
+        },
+        {
+          "move_no": 6,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            3,
+            4
+          ],
+          "elapsed_s": 0.0007381000032182783
+        },
+        {
+          "move_no": 7,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            3
+          ],
+          "elapsed_s": 4.50010210002074
+        },
+        {
+          "move_no": 8,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            2
+          ],
+          "elapsed_s": 4.500414700014517
+        },
+        {
+          "move_no": 9,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            2,
+            3
+          ],
+          "elapsed_s": 4.500260800006799
+        },
+        {
+          "move_no": 10,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            2,
+            5
+          ],
+          "elapsed_s": 4.501002399978461
+        },
+        {
+          "move_no": 11,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            1,
+            6
+          ],
+          "elapsed_s": 4.500602399988566
+        },
+        {
+          "move_no": 12,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            1,
+            5
+          ],
+          "elapsed_s": 0.000742900010664016
+        },
+        {
+          "move_no": 13,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            0,
+            5
+          ],
+          "elapsed_s": 4.50060639998992
+        },
+        {
+          "move_no": 14,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            3,
+            2
+          ],
+          "elapsed_s": 0.00048019998939707875
+        },
+        {
+          "move_no": 15,
+          "player": 1,
+          "impl": "impl_selfB",
+          "move": [
+            0,
+            2
+          ],
+          "elapsed_s": 0.0004177000082563609
+        },
+        {
+          "move_no": 16,
+          "player": 2,
+          "impl": "impl_selfA",
+          "move": [
+            4,
+            2
+          ],
+          "elapsed_s": 0.0002136999974027276
+        }
+      ]
+    }
+  ],
+  "per_color": {
+    "BLACK": {
+      "win": 0,
+      "lose": 10,
+      "draw": 0
+    },
+    "WHITE": {
+      "win": 10,
+      "lose": 0,
+      "draw": 0
+    }
+  },
+  "fault_count": 0,
+  "moves_time_sum": 414.77833189998637,
+  "moves_time_max": 4.502962300000945,
+  "moves_count": 152,
+  "self_play_avg_moves": 15.2,
+  "meta": {
+    "py": "3.13.14",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "time": "2026-09-29T11:13:52",
+    "cwd": "D:\\SHTU 第二学年 第一学期\\人工智能\\BME1322-AI-Assignments",
+    "argv": [
+      "--opponent",
+      "self",
+      "--board",
+      "9",
+      "--win",
+      "4",
+      "--time",
+      "5.0",
+      "--games",
+      "10",
+      "--seed",
+      "20260929"
+    ],
+    "git": {
+      "head": "e52cb58",
+      "dirty": true
+    }
+  }
+}

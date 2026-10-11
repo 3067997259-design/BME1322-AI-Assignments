@@ -1,0 +1,1152 @@
+{
+  "scope": "frozen-weight engineering diagnostics, no learner updates",
+  "torch": "2.9.1+cu126",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "tactics": [
+    {
+      "game_id": "b1-opponent-stage-u654-g2039-5",
+      "ply": 12,
+      "simulations": 32,
+      "expected": [
+        83
+      ],
+      "action": 83,
+      "complete": true,
+      "visits": 32,
+      "pi_present": true,
+      "passed": true
+    },
+    {
+      "game_id": "b1-opponent-stage-u654-g2039-5",
+      "ply": 12,
+      "simulations": 128,
+      "expected": [
+        83
+      ],
+      "action": 83,
+      "complete": true,
+      "visits": 128,
+      "pi_present": true,
+      "passed": true
+    },
+    {
+      "game_id": "b1-opponent-stage-u655-g2042-0",
+      "ply": 11,
+      "simulations": 32,
+      "expected": [
+        176
+      ],
+      "action": 176,
+      "complete": true,
+      "visits": 32,
+      "pi_present": true,
+      "passed": true
+    },
+    {
+      "game_id": "b1-opponent-stage-u655-g2042-0",
+      "ply": 11,
+      "simulations": 128,
+      "expected": [
+        176
+      ],
+      "action": 176,
+      "complete": true,
+      "visits": 128,
+      "pi_present": true,
+      "passed": true
+    }
+  ],
+  "sampling": {
+    "requested": 6,
+    "completed_jobs": 6,
+    "games": [
+      {
+        "game_id": "b1-opponent-stage-v2-u0-g3-0",
+        "fault": null,
+        "winner": 1,
+        "reason": "win",
+        "moves": 5,
+        "n": 5,
+        "k": 3,
+        "opponent_kind": "b1",
+        "teacher_mode": false,
+        "samples": 3,
+        "teacher_advice_positions": 0,
+        "simulations": 24,
+        "history": [
+          {
+            "move_no": 1,
+            "player": 1,
+            "move": [
+              2,
+              2
+            ],
+            "elapsed_s": 0.5850872999872081,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.5850872999872081,
+              "expanded_nodes": 3,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 2,
+            "player": 2,
+            "move": [
+              3,
+              3
+            ],
+            "elapsed_s": 1.2899981811642647e-05,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 1.2899981811642647e-05
+            }
+          },
+          {
+            "move_no": 3,
+            "player": 1,
+            "move": [
+              2,
+              3
+            ],
+            "elapsed_s": 0.0013049999834038317,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.0013049999834038317,
+              "expanded_nodes": 2,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 4,
+            "player": 2,
+            "move": [
+              2,
+              1
+            ],
+            "elapsed_s": 9.199953638017178e-06,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 9.199953638017178e-06
+            }
+          },
+          {
+            "move_no": 5,
+            "player": 1,
+            "move": [
+              2,
+              4
+            ],
+            "elapsed_s": 0.0006084999768063426,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.0006084999768063426,
+              "expanded_nodes": 1,
+              "visits": 8,
+              "root_tactic": "immediate_win",
+              "value_semantics": "fixed_b1"
+            }
+          }
+        ]
+      },
+      {
+        "game_id": "b1-opponent-stage-v2-u0-g3-1",
+        "fault": null,
+        "winner": 1,
+        "reason": "win",
+        "moves": 5,
+        "n": 5,
+        "k": 3,
+        "opponent_kind": "b1",
+        "teacher_mode": false,
+        "samples": 2,
+        "teacher_advice_positions": 0,
+        "simulations": 16,
+        "history": [
+          {
+            "move_no": 1,
+            "player": 1,
+            "move": [
+              2,
+              2
+            ],
+            "elapsed_s": 5.43000060133636e-05,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 5.43000060133636e-05
+            }
+          },
+          {
+            "move_no": 2,
+            "player": 2,
+            "move": [
+              1,
+              1
+            ],
+            "elapsed_s": 0.6971676999819465,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.6971676999819465,
+              "expanded_nodes": 9,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 3,
+            "player": 1,
+            "move": [
+              2,
+              1
+            ],
+            "elapsed_s": 9.400013368576765e-06,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 9.400013368576765e-06
+            }
+          },
+          {
+            "move_no": 4,
+            "player": 2,
+            "move": [
+              0,
+              3
+            ],
+            "elapsed_s": 0.0014183999737724662,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.0014183999737724662,
+              "expanded_nodes": 1,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 5,
+            "player": 1,
+            "move": [
+              2,
+              0
+            ],
+            "elapsed_s": 7.299997378140688e-06,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 7.299997378140688e-06
+            }
+          }
+        ]
+      },
+      {
+        "game_id": "b1-opponent-stage-v2-u0-g3-2",
+        "fault": null,
+        "winner": 1,
+        "reason": "win",
+        "moves": 9,
+        "n": 9,
+        "k": 4,
+        "opponent_kind": "b1",
+        "teacher_mode": false,
+        "samples": 5,
+        "teacher_advice_positions": 0,
+        "simulations": 40,
+        "history": [
+          {
+            "move_no": 1,
+            "player": 1,
+            "move": [
+              3,
+              4
+            ],
+            "elapsed_s": 0.8939210000098683,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.8939210000098683,
+              "expanded_nodes": 6,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 2,
+            "player": 2,
+            "move": [
+              4,
+              4
+            ],
+            "elapsed_s": 1.0600022505968809e-05,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 1.0600022505968809e-05
+            }
+          },
+          {
+            "move_no": 3,
+            "player": 1,
+            "move": [
+              4,
+              3
+            ],
+            "elapsed_s": 0.003194899996742606,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.003194899996742606,
+              "expanded_nodes": 4,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 4,
+            "player": 2,
+            "move": [
+              5,
+              2
+            ],
+            "elapsed_s": 6.199989002197981e-06,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 6.199989002197981e-06
+            }
+          },
+          {
+            "move_no": 5,
+            "player": 1,
+            "move": [
+              3,
+              3
+            ],
+            "elapsed_s": 0.0026913000037893653,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.0026913000037893653,
+              "expanded_nodes": 3,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 6,
+            "player": 2,
+            "move": [
+              5,
+              3
+            ],
+            "elapsed_s": 7.299997378140688e-06,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 7.299997378140688e-06
+            }
+          },
+          {
+            "move_no": 7,
+            "player": 1,
+            "move": [
+              3,
+              5
+            ],
+            "elapsed_s": 0.0019032999989576638,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.0019032999989576638,
+              "expanded_nodes": 2,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 8,
+            "player": 2,
+            "move": [
+              3,
+              2
+            ],
+            "elapsed_s": 4.199973773211241e-06,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 4.199973773211241e-06
+            }
+          },
+          {
+            "move_no": 9,
+            "player": 1,
+            "move": [
+              3,
+              6
+            ],
+            "elapsed_s": 0.0005154999671503901,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.0005154999671503901,
+              "expanded_nodes": 1,
+              "visits": 8,
+              "root_tactic": "immediate_win",
+              "value_semantics": "fixed_b1"
+            }
+          }
+        ]
+      },
+      {
+        "game_id": "b1-opponent-stage-v2-u0-g3-3",
+        "fault": null,
+        "winner": 1,
+        "reason": "win",
+        "moves": 7,
+        "n": 9,
+        "k": 4,
+        "opponent_kind": "b1",
+        "teacher_mode": false,
+        "samples": 3,
+        "teacher_advice_positions": 0,
+        "simulations": 24,
+        "history": [
+          {
+            "move_no": 1,
+            "player": 1,
+            "move": [
+              4,
+              4
+            ],
+            "elapsed_s": 9.400001727044582e-05,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 9.400001727044582e-05
+            }
+          },
+          {
+            "move_no": 2,
+            "player": 2,
+            "move": [
+              4,
+              3
+            ],
+            "elapsed_s": 1.2654449999681674,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 1.2654449999681674,
+              "expanded_nodes": 9,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 3,
+            "player": 1,
+            "move": [
+              5,
+              3
+            ],
+            "elapsed_s": 1.3599987141788006e-05,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 1.3599987141788006e-05
+            }
+          },
+          {
+            "move_no": 4,
+            "player": 2,
+            "move": [
+              2,
+              6
+            ],
+            "elapsed_s": 0.47397689998615533,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.47397689998615533,
+              "expanded_nodes": 9,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 5,
+            "player": 1,
+            "move": [
+              6,
+              2
+            ],
+            "elapsed_s": 9.100011084228754e-06,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 9.100011084228754e-06
+            }
+          },
+          {
+            "move_no": 6,
+            "player": 2,
+            "move": [
+              2,
+              7
+            ],
+            "elapsed_s": 0.0024287999840453267,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.0024287999840453267,
+              "expanded_nodes": 1,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 7,
+            "player": 1,
+            "move": [
+              3,
+              5
+            ],
+            "elapsed_s": 3.5999692045152187e-06,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 3.5999692045152187e-06
+            }
+          }
+        ]
+      },
+      {
+        "game_id": "b1-opponent-stage-v2-u0-g3-4",
+        "fault": null,
+        "winner": 1,
+        "reason": "win",
+        "moves": 15,
+        "n": 15,
+        "k": 5,
+        "opponent_kind": "b1",
+        "teacher_mode": false,
+        "samples": 10,
+        "teacher_advice_positions": 2,
+        "simulations": 64,
+        "history": [
+          {
+            "move_no": 1,
+            "player": 1,
+            "move": [
+              7,
+              6
+            ],
+            "elapsed_s": 1.271853899990674,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 1.271853899990674,
+              "expanded_nodes": 9,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 2,
+            "player": 2,
+            "move": [
+              7,
+              7
+            ],
+            "elapsed_s": 1.5400000847876072e-05,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 1.5400000847876072e-05
+            }
+          },
+          {
+            "move_no": 3,
+            "player": 1,
+            "move": [
+              8,
+              7
+            ],
+            "elapsed_s": 0.7547210000338964,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.7547210000338964,
+              "expanded_nodes": 9,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 4,
+            "player": 2,
+            "move": [
+              9,
+              8
+            ],
+            "elapsed_s": 9.400013368576765e-06,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 9.400013368576765e-06
+            }
+          },
+          {
+            "move_no": 5,
+            "player": 1,
+            "move": [
+              6,
+              8
+            ],
+            "elapsed_s": 0.7546700999955647,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.7546700999955647,
+              "expanded_nodes": 9,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 6,
+            "player": 2,
+            "move": [
+              9,
+              9
+            ],
+            "elapsed_s": 1.1199968867003918e-05,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 1.1199968867003918e-05
+            }
+          },
+          {
+            "move_no": 7,
+            "player": 1,
+            "move": [
+              6,
+              9
+            ],
+            "elapsed_s": 0.7677554000401869,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.7677554000401869,
+              "expanded_nodes": 9,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 8,
+            "player": 2,
+            "move": [
+              8,
+              8
+            ],
+            "elapsed_s": 1.0299962013959885e-05,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 1.0299962013959885e-05
+            }
+          },
+          {
+            "move_no": 9,
+            "player": 1,
+            "move": [
+              6,
+              6
+            ],
+            "elapsed_s": 0.7710965999867767,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.7710965999867767,
+              "expanded_nodes": 9,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 10,
+            "player": 2,
+            "move": [
+              10,
+              10
+            ],
+            "elapsed_s": 6.89999433234334e-06,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 6.89999433234334e-06
+            }
+          },
+          {
+            "move_no": 11,
+            "player": 1,
+            "move": [
+              11,
+              11
+            ],
+            "elapsed_s": 0.4972363999695517,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.4972363999695517,
+              "expanded_nodes": 9,
+              "visits": 8,
+              "root_tactic": "forced_block",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 12,
+            "player": 2,
+            "move": [
+              9,
+              10
+            ],
+            "elapsed_s": 7.599999662488699e-06,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 7.599999662488699e-06
+            }
+          },
+          {
+            "move_no": 13,
+            "player": 1,
+            "move": [
+              6,
+              7
+            ],
+            "elapsed_s": 0.20923079998465255,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.20923079998465255,
+              "expanded_nodes": 9,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 14,
+            "player": 2,
+            "move": [
+              6,
+              5
+            ],
+            "elapsed_s": 7.90000194683671e-06,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 7.90000194683671e-06
+            }
+          },
+          {
+            "move_no": 15,
+            "player": 1,
+            "move": [
+              6,
+              10
+            ],
+            "elapsed_s": 0.0009542999905534089,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.0009542999905534089,
+              "expanded_nodes": 1,
+              "visits": 8,
+              "root_tactic": "immediate_win",
+              "value_semantics": "fixed_b1"
+            }
+          }
+        ]
+      },
+      {
+        "game_id": "b1-opponent-stage-v2-u0-g3-5",
+        "fault": null,
+        "winner": 1,
+        "reason": "win",
+        "moves": 17,
+        "n": 15,
+        "k": 5,
+        "opponent_kind": "b1",
+        "teacher_mode": false,
+        "samples": 9,
+        "teacher_advice_positions": 1,
+        "simulations": 64,
+        "history": [
+          {
+            "move_no": 1,
+            "player": 1,
+            "move": [
+              7,
+              7
+            ],
+            "elapsed_s": 8.510000770911574e-05,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 8.510000770911574e-05
+            }
+          },
+          {
+            "move_no": 2,
+            "player": 2,
+            "move": [
+              9,
+              5
+            ],
+            "elapsed_s": 1.2268038999754936,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 1.2268038999754936,
+              "expanded_nodes": 9,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 3,
+            "player": 1,
+            "move": [
+              8,
+              8
+            ],
+            "elapsed_s": 9.000010322779417e-06,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 9.000010322779417e-06
+            }
+          },
+          {
+            "move_no": 4,
+            "player": 2,
+            "move": [
+              10,
+              6
+            ],
+            "elapsed_s": 0.7566238999716006,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.7566238999716006,
+              "expanded_nodes": 9,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 5,
+            "player": 1,
+            "move": [
+              6,
+              6
+            ],
+            "elapsed_s": 1.1700030881911516e-05,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 1.1700030881911516e-05
+            }
+          },
+          {
+            "move_no": 6,
+            "player": 2,
+            "move": [
+              9,
+              9
+            ],
+            "elapsed_s": 0.7633444999810308,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.7633444999810308,
+              "expanded_nodes": 9,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 7,
+            "player": 1,
+            "move": [
+              8,
+              4
+            ],
+            "elapsed_s": 1.2499978765845299e-05,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 1.2499978765845299e-05
+            }
+          },
+          {
+            "move_no": 8,
+            "player": 2,
+            "move": [
+              9,
+              6
+            ],
+            "elapsed_s": 0.7676533999620005,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.7676533999620005,
+              "expanded_nodes": 9,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 9,
+            "player": 1,
+            "move": [
+              9,
+              8
+            ],
+            "elapsed_s": 6.599992047995329e-06,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 6.599992047995329e-06
+            }
+          },
+          {
+            "move_no": 10,
+            "player": 2,
+            "move": [
+              0,
+              10
+            ],
+            "elapsed_s": 0.7717267000116408,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.7717267000116408,
+              "expanded_nodes": 9,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 11,
+            "player": 1,
+            "move": [
+              5,
+              5
+            ],
+            "elapsed_s": 7.099995855242014e-06,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 7.099995855242014e-06
+            }
+          },
+          {
+            "move_no": 12,
+            "player": 2,
+            "move": [
+              4,
+              4
+            ],
+            "elapsed_s": 0.7689546999754384,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.7689546999754384,
+              "expanded_nodes": 9,
+              "visits": 8,
+              "root_tactic": "forced_block",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 13,
+            "player": 1,
+            "move": [
+              7,
+              5
+            ],
+            "elapsed_s": 8.000002708286047e-06,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 8.000002708286047e-06
+            }
+          },
+          {
+            "move_no": 14,
+            "player": 2,
+            "move": [
+              11,
+              6
+            ],
+            "elapsed_s": 0.21152809995692223,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.21152809995692223,
+              "expanded_nodes": 9,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 15,
+            "player": 1,
+            "move": [
+              9,
+              3
+            ],
+            "elapsed_s": 8.500006515532732e-06,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 8.500006515532732e-06
+            }
+          },
+          {
+            "move_no": 16,
+            "player": 2,
+            "move": [
+              12,
+              6
+            ],
+            "elapsed_s": 0.006119800033047795,
+            "search_info": {
+              "algorithm": "PUCT",
+              "simulations": 8,
+              "decision": "fixed_simulations",
+              "complete": true,
+              "elapsed_s": 0.006119800033047795,
+              "expanded_nodes": 1,
+              "visits": 8,
+              "root_tactic": "none",
+              "value_semantics": "fixed_b1"
+            }
+          },
+          {
+            "move_no": 17,
+            "player": 1,
+            "move": [
+              5,
+              7
+            ],
+            "elapsed_s": 4.799978341907263e-06,
+            "search_info": {
+              "algorithm": "B1",
+              "elapsed_s": 4.799978341907263e-06
+            }
+          }
+        ]
+      }
+    ],
+    "elapsed_s": 5.445243699999992,
+    "positions": 32,
+    "teacher_advice": 3,
+    "value_semantics": [
+      "fixed_b1/v2",
+      "none"
+    ],
+    "inference": {
+      "requests": 137,
+      "batches": 131,
+      "states": 137,
+      "max_batch": 5,
+      "errors": 0,
+      "expired": 0,
+      "forward_s": 0.8940921000903472,
+      "device": "cuda",
+      "graph_captures": 3,
+      "mean_batch": 1.0458015267175573,
+      "peak_allocated_mib": 38.607421875
+    },
+    "learner_updates": 0,
+    "optimizer_empty": true,
+    "weights_unchanged": true,
+    "validation_exclusions": 0
+  },
+  "new_child_processes_alive": [],
+  "frozen": {
+    "files_checked": 24446,
+    "hashes_checked": 32,
+    "changed_files": [],
+    "changed_hashes": [],
+    "new_run_files": [],
+    "passed": true
+  },
+  "passed": true
+}

@@ -1,0 +1,7 @@
+{
+  "requested_seconds": 2,
+  "actual_coordinator_seconds": 6.148786900012055,
+  "in_memory_positions": 104,
+  "checkpoint_replay_index": [],
+  "zero_update_final_reused_initial": true
+}

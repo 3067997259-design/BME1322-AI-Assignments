@@ -1,0 +1,107 @@
+{
+  "schema": "gomoku-training-config/v1",
+  "rules": {
+    "mix": {
+      "15x5": 1.0
+    },
+    "eval_names": [
+      "15x5"
+    ]
+  },
+  "run": {
+    "name": "mixed",
+    "seed": 20260930,
+    "runs_dir": "assignment1/runs",
+    "max_updates": 1,
+    "max_seconds": 120.0,
+    "max_wall_seconds": 0.0,
+    "prints_every": 10,
+    "games_per_iteration": 8
+  },
+  "network": {
+    "channels": 64,
+    "blocks": 4,
+    "groups": 8,
+    "value_hidden": 128
+  },
+  "search": {
+    "simulations": 32,
+    "c_puct": 1.5,
+    "dirichlet_alpha": 0.3,
+    "dirichlet_epsilon": 0.25,
+    "temperature": 1.0,
+    "temperature_moves": 10,
+    "eval_simulations": 32,
+    "max_nodes": 20000,
+    "batch_eval": false
+  },
+  "opponents": {
+    "self": 1.0,
+    "history": 0.0,
+    "b1": 0.0,
+    "b1_path": "assignment1/gomoku_ai.py",
+    "history_pool_max": 8,
+    "history_add_interval": 1
+  },
+  "replay": {
+    "capacity_positions": 50000,
+    "shard_size": 512,
+    "min_positions": 512,
+    "value_targets": true,
+    "source_weights": {
+      "self": 0.7,
+      "matchup": 0.2,
+      "teacher": 0.1,
+      "endgame": 0.0
+    }
+  },
+  "learner": {
+    "batch_size": 64,
+    "lr": 0.002,
+    "weight_decay": 0.0001,
+    "value_weight": 1.0,
+    "policy_weight": 1.0,
+    "amp": false,
+    "warmstart_steps": 0,
+    "device": "cpu",
+    "torch_threads": 1
+  },
+  "evaluation": {
+    "interval_updates": 500,
+    "screen_openings": 8,
+    "confirm_openings": 32,
+    "screen_low": 0.4,
+    "anchor_drop": 0.1,
+    "promote_lower": 0.5,
+    "rollback_upper": 0.45,
+    "bootstrap_resamples": 2000,
+    "confidence": 0.95,
+    "max_consecutive_rollbacks": 3,
+    "eval_time_limit_s": 0.0
+  },
+  "course": {
+    "enabled": false,
+    "stages": []
+  },
+  "league": {
+    "enabled": false,
+    "keep_top_n": 4,
+    "cleanup_interval": 0,
+    "openings_per_pair": 1,
+    "max_device_seconds": 60.0
+  },
+  "resources": {
+    "max_actors": 8,
+    "actor_mode": "process",
+    "device": "auto",
+    "bounded_queue": 64,
+    "inference_batch": 8,
+    "actor_init_timeout_s": 30.0,
+    "actor_device": "cuda",
+    "actor_torch_threads": 1,
+    "inference_mode": "shared",
+    "inference_cuda_graphs": true,
+    "inference_wait_ms": 0.0,
+    "inference_timeout_s": 20.0
+  }
+}

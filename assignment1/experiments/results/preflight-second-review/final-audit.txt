@@ -1,0 +1,8 @@
+strong_screen_never_confirms {'observed': {'decision': 'confirm', 'reason': 'candidate_above_screen_high'}, 'expected': 'confirm for promotion evidence', 'blocker_reproduced': False}
+bootstrap_unit {'observed': {'games': 8, 'scores': [0.5, 0.5, 0.5, 0.5]}, 'expected': '4 pair means [0.5]*4', 'blocker_reproduced': False}
+same_file_new_model_alias {'observed': {'first': True, 'second': True}, 'expected': 'both model IDs resolve', 'blocker_reproduced': False}
+matchup_ignored_by_default {'observed': {'self': 208, 'matchup': 48}, 'expected': 'both sources participate', 'blocker_reproduced': False}
+actors_still_use_initial_accepted {'observed': {'weights_changed': True, 'sample_version': 'ckpt-0000001-1e00c0ba-26c0759f', 'initial_version': 'ckpt-0000000-ff0e3109-a98963f3', 'learner_updates': 1}, 'expected': 'bounded candidate publications, not permanent initial model', 'blocker_reproduced': False}
+explicit_resume_ignored {'observed': {'requested_update': 0, 'restored_update': 0}, 'expected': 'restore explicitly requested checkpoint', 'blocker_reproduced': False}
+rollback_to_empty_replay {'observed': {'before': 2, 'after': 0, 'quarantine_files': 2}, 'expected': 'zero replay samples, failed branch files isolated', 'blocker_reproduced': False}
+rollback_file_isolation {'observed': {'positions': 1, 'bad_file_still_active': False, 'bad_file_quarantined': True}, 'expected': 'failed file moved to quarantine', 'blocker_reproduced': False}

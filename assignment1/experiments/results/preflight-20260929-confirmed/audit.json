@@ -1,0 +1,108 @@
+{
+  "environment": {
+    "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+    "executable": "C:\\Users\\86130\\Anaconda3.0\\python.exe",
+    "torch": "2.9.1+cu126",
+    "cuda_build": "12.6",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "source_hashes": {
+    "actors.py": "78021f424f3864496e0d30aac05262eead718ca6ba256b75f25540df3184a491",
+    "checkpoints.py": "128f7b2970b5cb98133a2a1c1eebb3dd23dc22dd865b7e86392737242c52c3f2",
+    "cli.py": "911b09d828e4a166c8a1059cafe56dea840bdbd5548cd442a7f1c0ce50c15eea",
+    "config.py": "2a3629d93512e82345d4a34a8f130c3317cd276aa52ab6f0fc74920daf5dc9cc",
+    "coordinator.py": "90ed40ea1af3d994b2b273adbf956e1a3a0b598fb723c2ce8417469eb96f5078",
+    "encoding.py": "7a92e0bcec2cf22577ccd3a2fa7f9e8b0cfbaf86807ca54b3938feffd23a0e22",
+    "evaluation.py": "838b34ec95af5da127e98c347ae25718348685fffcd0ca0b687c94c3a86df8ae",
+    "evaluator.py": "fcf58f9443bab9758ac612f6faea08341cab5fefdd02319f26dab8acf6540c33",
+    "learner.py": "37f5c598009ab7e1a142db609c9bc0274accb831c92d341b6d345648b3b87968",
+    "network.py": "ca93380d30930706fc47eb1cf4cda43d037a53ac23e38d4cda480de21b3e1088",
+    "opponents.py": "742e4db4f7c2e4d9aedd82bcbc41b0a5ce66991e75b48b844070216ed71d5b86",
+    "puct.py": "b6ef866a7888b324308ef3c47a999c8a0ba975a6684fcee00e60d25b6e297f93",
+    "replay.py": "8ec1aa98a9c6f8807bebb580d470fa1988d526256d3dfc55f2209fa287047cb7",
+    "samples.py": "b8b58b080be368b0037c54c37abac0e21752e3b9835673bf84ee74baa91b1871",
+    "__init__.py": "b779ac9afb78537837efbcf8b77df36d4d4152620868618b11cdca77e7047f07"
+  },
+  "checks": {
+    "strong_screen_never_confirms": {
+      "observed": {
+        "decision": "continue",
+        "reason": "no_signal"
+      },
+      "expected": "confirm for promotion evidence",
+      "blocker_reproduced": true
+    },
+    "bootstrap_unit": {
+      "observed": {
+        "games": 8,
+        "scores": [
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "expected": "4 pair means [0.5]*4",
+      "blocker_reproduced": true
+    },
+    "same_file_new_model_alias": {
+      "observed": {
+        "first": true,
+        "second": false
+      },
+      "expected": "both model IDs resolve",
+      "blocker_reproduced": true
+    },
+    "matchup_ignored_by_default": {
+      "observed": {
+        "self": 256,
+        "matchup": 0
+      },
+      "expected": "both sources participate",
+      "blocker_reproduced": true
+    },
+    "actors_still_use_initial_accepted": {
+      "observed": {
+        "weights_changed": true,
+        "sample_version": "ckpt-0000000-ae1615b8a0",
+        "initial_version": "ckpt-0000000-ae1615b8a0",
+        "learner_updates": 1
+      },
+      "expected": "bounded candidate publications, not permanent initial model",
+      "blocker_reproduced": true
+    },
+    "explicit_resume_ignored": {
+      "observed": {
+        "requested_update": 0,
+        "restored_update": 1
+      },
+      "expected": "restore explicitly requested checkpoint",
+      "blocker_reproduced": true
+    },
+    "rollback_to_empty_replay": {
+      "observed": {
+        "before": 2,
+        "after": 2,
+        "quarantine_files": 0
+      },
+      "expected": "zero replay samples, failed branch files isolated",
+      "blocker_reproduced": true
+    },
+    "rollback_file_isolation": {
+      "observed": {
+        "positions": 1,
+        "bad_file_still_active": true,
+        "bad_file_quarantined": false
+      },
+      "expected": "failed file moved to quarantine",
+      "blocker_reproduced": true
+    }
+  },
+  "blockers": 8
+}

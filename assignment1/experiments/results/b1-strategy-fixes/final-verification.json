@@ -1,0 +1,14 @@
+{
+  "frozen": {
+    "files_checked": 24446,
+    "hashes_checked": 32,
+    "changed_files": [],
+    "changed_hashes": [],
+    "new_run_files": [],
+    "passed": true
+  },
+  "active_training_processes": [],
+  "automation_paused": true,
+  "training_started_or_resumed": false,
+  "next_action": "wait for explicit user training instruction"
+}

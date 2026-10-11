@@ -1,0 +1,189 @@
+{
+  "pure_bc_seed": "D:\\SHTU 第二学年 第一学期\\人工智能\\BME1322-AI-Assignments\\assignment1\\runs\\b1-cloning-final-acceptance\\checkpoints\\ckpt-0000200-9d02fac6-28d7dff0",
+  "initial_parameters_equal": true,
+  "initial_optimizer_empty": true,
+  "resumed_from": [
+    10
+  ],
+  "final_updates": 12,
+  "all_parameters_finite": true,
+  "replay_sources": {
+    "teacher": 583,
+    "matchup": 505
+  },
+  "validation_overlap": 0,
+  "teacher_value_labels": 0,
+  "matchup_zs": {
+    "-1.0": 431,
+    "1.0": 74
+  },
+  "actual_update_source_mix": [
+    {
+      "matchup": 50,
+      "teacher": 14
+    }
+  ],
+  "game_opponents": {
+    "b1": 96
+  },
+  "game_faults": 0,
+  "network_changed_after_rl": true,
+  "smoke": {
+    "run_dir": "assignment1\\runs\\b1-opponent-stage-smoke",
+    "device": "cuda",
+    "actor_device": "cuda",
+    "inference": {
+      "requests": 12306,
+      "batches": 6505,
+      "states": 12306,
+      "max_batch": 8,
+      "errors": 0,
+      "expired": 0,
+      "forward_s": 8.536143496108707,
+      "device": "cuda",
+      "graph_captures": 40,
+      "mean_batch": 1.8917755572636434,
+      "peak_allocated_mib": 300.62646484375
+    },
+    "updates": 10,
+    "positions": 994,
+    "accepted": {
+      "checkpoint_id": "ckpt-0000000-bd83d61a-95663191",
+      "model_sha256": "bd83d61a5a7885c6426a49e136a72f14fdcd30014645b73370dc8d798cbbff0b",
+      "path": "assignment1\\runs\\b1-opponent-stage-smoke\\checkpoints\\ckpt-0000000-bd83d61a-95663191\\model.pt",
+      "dir": "assignment1\\runs\\b1-opponent-stage-smoke\\checkpoints\\ckpt-0000000-bd83d61a-95663191",
+      "update": 0,
+      "updated_at": "2026-09-30T06:08:03.790994+00:00"
+    },
+    "live": {
+      "checkpoint_id": "ckpt-0000010-84b1d288-11d596fc",
+      "path": "assignment1\\runs\\b1-opponent-stage-smoke\\checkpoints\\ckpt-0000010-84b1d288-11d596fc\\model.pt",
+      "dir": "assignment1\\runs\\b1-opponent-stage-smoke\\checkpoints\\ckpt-0000010-84b1d288-11d596fc",
+      "update": 10,
+      "model_sha256": "84b1d28803ce453054f5f66998482dd5da62e8c4dc22550e1434c453bdacc9ca"
+    },
+    "audit": {
+      "events": 34,
+      "total_updates": 10,
+      "total_positions": 640,
+      "total_games": 80,
+      "total_simulations": 13152,
+      "total_eval_games": 0,
+      "rollbacks": 0,
+      "promotions": 0,
+      "teacher_updates": 0,
+      "truncated_games": 0
+    },
+    "last_checkpoint": {
+      "checkpoint_id": "ckpt-0000010-84b1d288-11d596fc",
+      "update": 10,
+      "parent": "ckpt-0000000-bd83d61a-95663191",
+      "model_sha256": "84b1d28803ce453054f5f66998482dd5da62e8c4dc22550e1434c453bdacc9ca",
+      "state_sha256": "11d596fc90985bf0c793e645cb986c9dfc02efe88556bfa174e83f4a48664bd3",
+      "model_file": "model.pt",
+      "created_at": "2026-09-30T06:08:43.622776+00:00",
+      "metrics": {
+        "final": true
+      },
+      "path": "assignment1\\runs\\b1-opponent-stage-smoke\\checkpoints\\ckpt-0000010-84b1d288-11d596fc\\model.pt",
+      "dir": "assignment1\\runs\\b1-opponent-stage-smoke\\checkpoints\\ckpt-0000010-84b1d288-11d596fc"
+    },
+    "elapsed_s": 45.886057700030506,
+    "b1_stage": {
+      "teacher_seed": "D:\\SHTU 第二学年 第一学期\\人工智能\\BME1322-AI-Assignments\\assignment1\\runs\\b1-cloning-final-acceptance\\checkpoints\\ckpt-0000200-9d02fac6-28d7dff0",
+      "stop_reason": null,
+      "gate_streak": 0,
+      "last_b1": {},
+      "excluded_validation_positions": 0
+    }
+  },
+  "resume": {
+    "run_dir": "assignment1\\runs\\b1-opponent-stage-smoke",
+    "device": "cuda",
+    "actor_device": "cuda",
+    "inference": {
+      "requests": 2836,
+      "batches": 1632,
+      "states": 2836,
+      "max_batch": 8,
+      "errors": 0,
+      "expired": 0,
+      "forward_s": 2.4221562016173266,
+      "device": "cuda",
+      "graph_captures": 8,
+      "mean_batch": 1.7377450980392157,
+      "peak_allocated_mib": 85.3369140625
+    },
+    "updates": 12,
+    "positions": 1088,
+    "accepted": {
+      "checkpoint_id": "ckpt-0000000-bd83d61a-95663191",
+      "model_sha256": "bd83d61a5a7885c6426a49e136a72f14fdcd30014645b73370dc8d798cbbff0b",
+      "path": "assignment1\\runs\\b1-opponent-stage-smoke\\checkpoints\\ckpt-0000000-bd83d61a-95663191\\model.pt",
+      "dir": "assignment1\\runs\\b1-opponent-stage-smoke\\checkpoints\\ckpt-0000000-bd83d61a-95663191",
+      "update": 0,
+      "updated_at": "2026-09-30T06:08:03.790994+00:00"
+    },
+    "live": {
+      "checkpoint_id": "ckpt-0000012-1821f06c-eab36ba8",
+      "path": "assignment1\\runs\\b1-opponent-stage-smoke\\checkpoints\\ckpt-0000012-1821f06c-eab36ba8\\model.pt",
+      "dir": "assignment1\\runs\\b1-opponent-stage-smoke\\checkpoints\\ckpt-0000012-1821f06c-eab36ba8",
+      "update": 12,
+      "model_sha256": "1821f06c4a038007475a0efd39425bb72958f3f6e65592f3ee03ddd632ca1636"
+    },
+    "audit": {
+      "events": 42,
+      "total_updates": 12,
+      "total_positions": 768,
+      "total_games": 96,
+      "total_simulations": 16192,
+      "total_eval_games": 0,
+      "rollbacks": 0,
+      "promotions": 0,
+      "teacher_updates": 0,
+      "truncated_games": 0
+    },
+    "last_checkpoint": {
+      "checkpoint_id": "ckpt-0000012-1821f06c-eab36ba8",
+      "update": 12,
+      "parent": "ckpt-0000000-bd83d61a-95663191",
+      "model_sha256": "1821f06c4a038007475a0efd39425bb72958f3f6e65592f3ee03ddd632ca1636",
+      "state_sha256": "eab36ba8c8f6dd6cec588623f7c8fa6f627f069bf0e27847db6f42a0cd82d674",
+      "model_file": "model.pt",
+      "created_at": "2026-09-30T06:10:19.532999+00:00",
+      "metrics": {
+        "final": true
+      },
+      "path": "assignment1\\runs\\b1-opponent-stage-smoke\\checkpoints\\ckpt-0000012-1821f06c-eab36ba8\\model.pt",
+      "dir": "assignment1\\runs\\b1-opponent-stage-smoke\\checkpoints\\ckpt-0000012-1821f06c-eab36ba8"
+    },
+    "elapsed_s": 29.489499999966938,
+    "b1_stage": {
+      "teacher_seed": "D:\\SHTU 第二学年 第一学期\\人工智能\\BME1322-AI-Assignments\\assignment1\\runs\\b1-cloning-final-acceptance\\checkpoints\\ckpt-0000200-9d02fac6-28d7dff0",
+      "stop_reason": null,
+      "gate_streak": 0,
+      "last_b1": {},
+      "excluded_validation_positions": 1
+    }
+  },
+  "source_sha256": {
+    "assignment1\\training\\actors.py": "8632b538e3c47c668b44fc89ba608f0d8404384561f0607f4cef0f7f736b2084",
+    "assignment1\\training\\b1_stage.py": "84000e0734c24f0271aac6567b940ce5b2db8f444a2f9e5d1428bb180967ec0f",
+    "assignment1\\training\\behavior_cloning.py": "e5fc77a4ddcd0eb0febf9c1389b5f998324df6601def673535790a4850121dbc",
+    "assignment1\\training\\checkpoints.py": "6249d2554dd830cd68f934e70000b5020bebb67d5f842a624dbd291b8bb3aa86",
+    "assignment1\\training\\cli.py": "b9d7ab08d67566c56b0c173d1b9db850cea320856fe19295afd75818b4b2b118",
+    "assignment1\\training\\config.py": "e76ed3ce4de6d1b3b013692abb9c9f08db123dc255fa4018768918cf055b884a",
+    "assignment1\\training\\coordinator.py": "df44b8cf756f89df1fd559d1c40a920d60ec704803a638d572db7dad3f103ae9",
+    "assignment1\\training\\encoding.py": "7a92e0bcec2cf22577ccd3a2fa7f9e8b0cfbaf86807ca54b3938feffd23a0e22",
+    "assignment1\\training\\evaluation.py": "81c6fbb4b141ea2d2da822e3b4b88b0cc0fc9be0ff40e86b1aa1f22d4a1779b6",
+    "assignment1\\training\\evaluator.py": "4ab6ac852d7c741426d06418b0d7c97a77b80733455d9143ccc4f5923ab52276",
+    "assignment1\\training\\inference_server.py": "405af4a8eb5ca8f7db28eb906f07205095cb2358a4f78fb02a3d3282d07004a4",
+    "assignment1\\training\\learner.py": "494d5f6eeadc221fc8adf668f020535d7eb06c9002a983af60ad02a926a45b83",
+    "assignment1\\training\\network.py": "ca93380d30930706fc47eb1cf4cda43d037a53ac23e38d4cda480de21b3e1088",
+    "assignment1\\training\\opponents.py": "742e4db4f7c2e4d9aedd82bcbc41b0a5ce66991e75b48b844070216ed71d5b86",
+    "assignment1\\training\\puct.py": "0a3d429469409547317ede0ffbaff49f0ea1e5698567b961bae456fc0916b44a",
+    "assignment1\\training\\replay.py": "f8ba677c7500e552715c729d1c533b5b379490984caf4e5c694363f789b628c8",
+    "assignment1\\training\\samples.py": "b8b58b080be368b0037c54c37abac0e21752e3b9835673bf84ee74baa91b1871",
+    "assignment1\\training\\__init__.py": "b779ac9afb78537837efbcf8b77df36d4d4152620868618b11cdca77e7047f07"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "label": "clean-8a",
+  "config": "assignment1\\experiments\\results\\training-speed\\20261004-clean-8a\\config.json",
+  "env": {
+    "torch": "2.9.1+cu126",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "cpu_count": 20
+  },
+  "startup_s": 4.028612800058909,
+  "setup_s": 1.0699006000068039,
+  "workers_s": 2.9587086000246927,
+  "rounds": [
+    {
+      "round": 0,
+      "elapsed_s": 12.39562319999095,
+      "games": 8,
+      "simulations": 14528,
+      "positions": 454,
+      "truncated_games": 0,
+      "collect_s": 11.124626100063324,
+      "checkpoint_s": 0.04452560003846884,
+      "updates_total": 7,
+      "inference": {
+        "requests": 13720,
+        "batches": 7746,
+        "states": 13720,
+        "max_batch": 8,
+        "errors": 0,
+        "expired": 0,
+        "forward_s": 5.3507303991355,
+        "graph_captures": 4,
+        "mean_batch": 1.7712367673638008
+      },
+      "positions_per_collect_s": 40.8103603587554,
+      "positions_per_wall_s": 36.62583096268459,
+      "simulations_per_s": 1305.931531480173
+    },
+    {
+      "round": 1,
+      "elapsed_s": 19.671851599938236,
+      "games": 8,
+      "simulations": 25152,
+      "positions": 786,
+      "truncated_games": 0,
+      "collect_s": 18.974809699924663,
+      "checkpoint_s": 0.14422930008731782,
+      "updates_total": 19,
+      "inference": {
+        "requests": 24232,
+        "batches": 10461,
+        "states": 24232,
+        "max_batch": 0,
+        "errors": 0,
+        "expired": 0,
+        "forward_s": 9.806934196851216,
+        "graph_captures": 4,
+        "mean_batch": 2.316413344804512
+      },
+      "positions_per_collect_s": 41.42334033543012,
+      "positions_per_wall_s": 39.955567782062154,
+      "simulations_per_s": 1325.5468907337638
+    }
+  ],
+  "audit": {
+    "events": 14,
+    "total_updates": 19,
+    "total_positions": 1216,
+    "total_games": 16,
+    "total_simulations": 39680,
+    "total_eval_games": 0,
+    "rollbacks": 0,
+    "promotions": 0,
+    "teacher_updates": 0,
+    "truncated_games": 0
+  },
+  "source_hashes": {
+    "__init__.py": "b779ac9afb78537837efbcf8b77df36d4d4152620868618b11cdca77e7047f07",
+    "actors.py": "de3f0d351332b1cf2eb190d634aa3233783da386e4c0ab7485d635b1a92b85f6",
+    "adapter.py": "8bbba30d4c0320f608c3463b4f0cb17f1e3992fa7344af675e5ba906b1dc66ef",
+    "b1_evaluation.py": "914fe5b197ebd9953d296041a59ec246baf142a45e296d740fa70fabf65da9e4",
+    "b1_policy.py": "1c8e918aea4a24eb2cd22b9853142d524d1484d3b3b3a91d0b69d228520eb1bd",
+    "b1_stage.py": "225788d47e9f2647b0e68ad77ce38fddcfca66f38728b6b6a673f8bfdd96af70",
+    "behavior_cloning.py": "e5fc77a4ddcd0eb0febf9c1389b5f998324df6601def673535790a4850121dbc",
+    "checkpoints.py": "7e3a5d9e6e7d40ed97ee7eec2ceddabde574219902a313f9e3ab0ff1b86f2cc3",
+    "cli.py": "23355c343d5878db3f4542994b5fb17b9f554047ac02ad2466816883af40b0d3",
+    "config.py": "c3a2aef9456fe2b042e654de8079df33a86a6e0f33c82843181ab85cb977edd0",
+    "coordinator.py": "2aa83dce832329a992716d8cc041af404b9e06244e63b661542e9b5908089fa5",
+    "encoding.py": "b2bcdfb30b3a2ef2efa6bb519b42d4723edffcca4070a3fc0a7b32bb0cb2a0df",
+    "evaluation.py": "2971eb4eccce24a24239aa6350df579bfeb24913d0d02b42cdcb5a6871bdedb7",
+    "evaluator.py": "f47ea07f274e5f7cd7bf847a7f320a2b22137f3d76b11aabf3a6b9f12f9cfe2d",
+    "inference_server.py": "feb350dd224b4529877a1ca1781f12d955644bf49f77997b58bd03e940e8ca24",
+    "learner.py": "494d5f6eeadc221fc8adf668f020535d7eb06c9002a983af60ad02a926a45b83",
+    "network.py": "ca93380d30930706fc47eb1cf4cda43d037a53ac23e38d4cda480de21b3e1088",
+    "openings.py": "4b57c18ce6591657422da6231112a4efcaaec6b4dab23fa3e6379b59302534af",
+    "opponents.py": "742e4db4f7c2e4d9aedd82bcbc41b0a5ce66991e75b48b844070216ed71d5b86",
+    "puct.py": "fc922e3b02bbe6dd3bd769bd5dfcbe5f60cf508a6c6cdbd19aae603d9ef983fa",
+    "replay.py": "4e9ca3c9f4499f4d6ef6f0104483ae6d2831f2674e0c043003227f2209622819",
+    "samples.py": "b8b58b080be368b0037c54c37abac0e21752e3b9835673bf84ee74baa91b1871",
+    "tactics.py": "a46e8926daa29f5090afc6aafc9398b85b0640668463db05f7a51ca2801f23e3"
+  }
+}
