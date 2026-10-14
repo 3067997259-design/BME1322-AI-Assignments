@@ -1,0 +1,54 @@
+{
+  "checks": [
+    {
+      "check": "NaiveBayesClassifier.__init__(self, alpha: float = 1.0)",
+      "ok": true,
+      "detail": "(self, alpha: 'float' = 1.0)"
+    },
+    {
+      "check": "BayesNetClassifier.__init__(self, alpha: float = 1.0)",
+      "ok": true,
+      "detail": "(self, alpha: 'float' = 1.0)"
+    },
+    {
+      "check": "NaiveBayesClassifier.fit 存在",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "NaiveBayesClassifier.predict 存在",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "BayesNetClassifier.fit 存在",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "BayesNetClassifier.predict 存在",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "bayes_net.extract_features 存在",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "结构满足讲义 4.2 节全部约束",
+      "ok": true,
+      "detail": "特征数=12，特征间边数=9"
+    },
+    {
+      "check": "naive_bayes.py 未引入禁用库",
+      "ok": true,
+      "detail": "只导入 numpy（其它 import：无）"
+    },
+    {
+      "check": "bayes_net.py 未引入禁用库",
+      "ok": true,
+      "detail": "只导入 numpy（其它 import：无）"
+    }
+  ]
+}

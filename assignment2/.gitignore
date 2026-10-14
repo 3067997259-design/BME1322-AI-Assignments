@@ -1,0 +1,9 @@
+# 注意：本文件的模式是相对 assignment2/ 解析的。
+# 课程数据包位于仓库根的 assignment2-data/，由仓库根的 .gitignore 负责排除。
+
+__pycache__/
+*.pyc
+
+# 实验中间产物（可用 experiments/ 下的脚本重新生成）
+results/cache/
+results/*.npz

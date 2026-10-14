@@ -1,0 +1,162 @@
+{
+  "n_bins": 10,
+  "naive_bayes": {
+    "n_samples": 10000,
+    "accuracy": 0.85,
+    "mean_max_posterior": 0.9903,
+    "ece": 0.1403,
+    "bins": [
+      {
+        "lo": 0.0,
+        "hi": 0.1,
+        "count": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lo": 0.1,
+        "hi": 0.2,
+        "count": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lo": 0.2,
+        "hi": 0.3,
+        "count": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lo": 0.3,
+        "hi": 0.4,
+        "count": 1,
+        "mean_confidence": 0.37116,
+        "accuracy": 0.0
+      },
+      {
+        "lo": 0.4,
+        "hi": 0.5,
+        "count": 7,
+        "mean_confidence": 0.46946,
+        "accuracy": 0.14286
+      },
+      {
+        "lo": 0.5,
+        "hi": 0.6,
+        "count": 43,
+        "mean_confidence": 0.54718,
+        "accuracy": 0.48837
+      },
+      {
+        "lo": 0.6,
+        "hi": 0.7,
+        "count": 65,
+        "mean_confidence": 0.65098,
+        "accuracy": 0.47692
+      },
+      {
+        "lo": 0.7,
+        "hi": 0.8,
+        "count": 70,
+        "mean_confidence": 0.7565,
+        "accuracy": 0.4
+      },
+      {
+        "lo": 0.8,
+        "hi": 0.9,
+        "count": 127,
+        "mean_confidence": 0.85335,
+        "accuracy": 0.4252
+      },
+      {
+        "lo": 0.9,
+        "hi": 1.0,
+        "count": 9687,
+        "mean_confidence": 0.99847,
+        "accuracy": 0.86353
+      }
+    ],
+    "overconfidence_gap": 0.1403
+  },
+  "bayes_net": {
+    "n_samples": 10000,
+    "accuracy": 0.6986,
+    "mean_max_posterior": 0.78383,
+    "ece": 0.0866,
+    "bins": [
+      {
+        "lo": 0.0,
+        "hi": 0.1,
+        "count": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lo": 0.1,
+        "hi": 0.2,
+        "count": 0,
+        "mean_confidence": null,
+        "accuracy": null
+      },
+      {
+        "lo": 0.2,
+        "hi": 0.3,
+        "count": 51,
+        "mean_confidence": 0.27686,
+        "accuracy": 0.41176
+      },
+      {
+        "lo": 0.3,
+        "hi": 0.4,
+        "count": 323,
+        "mean_confidence": 0.36112,
+        "accuracy": 0.35294
+      },
+      {
+        "lo": 0.4,
+        "hi": 0.5,
+        "count": 805,
+        "mean_confidence": 0.45607,
+        "accuracy": 0.36646
+      },
+      {
+        "lo": 0.5,
+        "hi": 0.6,
+        "count": 1116,
+        "mean_confidence": 0.54883,
+        "accuracy": 0.47043
+      },
+      {
+        "lo": 0.6,
+        "hi": 0.7,
+        "count": 1037,
+        "mean_confidence": 0.65114,
+        "accuracy": 0.57473
+      },
+      {
+        "lo": 0.7,
+        "hi": 0.8,
+        "count": 1103,
+        "mean_confidence": 0.75244,
+        "accuracy": 0.63735
+      },
+      {
+        "lo": 0.8,
+        "hi": 0.9,
+        "count": 1446,
+        "mean_confidence": 0.85329,
+        "accuracy": 0.74066
+      },
+      {
+        "lo": 0.9,
+        "hi": 1.0,
+        "count": 4119,
+        "mean_confidence": 0.9684,
+        "accuracy": 0.88881
+      }
+    ],
+    "overconfidence_gap": 0.08523
+  },
+  "note": "ECE = Σ (桶样本占比) × |桶内准确率 − 桶内平均置信度|。数值越小说明概率越可信。"
+}

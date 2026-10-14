@@ -1,0 +1,631 @@
+{
+  "seed": 20251014,
+  "n_fit": 50000,
+  "n_val": 10000,
+  "configs": [
+    {
+      "name": "base3_naive",
+      "n_features": 12,
+      "n_bins": 3,
+      "values_per_feature": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "feature_to_feature_edges": 0,
+      "lookup_baseline": 0.5705,
+      "alphas": [
+        {
+          "alpha": 0.01,
+          "val_acc": 0.4714
+        },
+        {
+          "alpha": 0.1,
+          "val_acc": 0.4714
+        },
+        {
+          "alpha": 0.5,
+          "val_acc": 0.4713
+        },
+        {
+          "alpha": 1.0,
+          "val_acc": 0.4713
+        }
+      ],
+      "best_alpha": 0.01,
+      "best_val_acc": 0.4714
+    },
+    {
+      "name": "base3_edges",
+      "n_features": 12,
+      "n_bins": 3,
+      "values_per_feature": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "feature_to_feature_edges": 9,
+      "lookup_baseline": 0.5705,
+      "alphas": [
+        {
+          "alpha": 0.01,
+          "val_acc": 0.5505
+        },
+        {
+          "alpha": 0.1,
+          "val_acc": 0.5505
+        },
+        {
+          "alpha": 0.5,
+          "val_acc": 0.5507
+        },
+        {
+          "alpha": 1.0,
+          "val_acc": 0.5505
+        }
+      ],
+      "best_alpha": 0.5,
+      "best_val_acc": 0.5507
+    },
+    {
+      "name": "base5_edges",
+      "n_features": 12,
+      "n_bins": 5,
+      "values_per_feature": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        3,
+        5,
+        5,
+        5,
+        5,
+        3
+      ],
+      "feature_to_feature_edges": 9,
+      "lookup_baseline": 0.3373,
+      "alphas": [
+        {
+          "alpha": 0.01,
+          "val_acc": 0.6021
+        },
+        {
+          "alpha": 0.1,
+          "val_acc": 0.6022
+        },
+        {
+          "alpha": 0.5,
+          "val_acc": 0.6027
+        },
+        {
+          "alpha": 1.0,
+          "val_acc": 0.6027
+        }
+      ],
+      "best_alpha": 0.5,
+      "best_val_acc": 0.6027
+    },
+    {
+      "name": "grid_chainv_b3",
+      "n_features": 12,
+      "n_bins": 3,
+      "values_per_feature": [
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        2,
+        3,
+        3,
+        3
+      ],
+      "feature_to_feature_edges": 9,
+      "lookup_baseline": 0.6409,
+      "alphas": [
+        {
+          "alpha": 0.01,
+          "val_acc": 0.6562
+        },
+        {
+          "alpha": 0.1,
+          "val_acc": 0.6562
+        },
+        {
+          "alpha": 0.5,
+          "val_acc": 0.6561
+        },
+        {
+          "alpha": 1.0,
+          "val_acc": 0.6557
+        }
+      ],
+      "best_alpha": 0.01,
+      "best_val_acc": 0.6562
+    },
+    {
+      "name": "grid_chainv_b4",
+      "n_features": 12,
+      "n_bins": 4,
+      "values_per_feature": [
+        2,
+        4,
+        3,
+        3,
+        4,
+        4,
+        3,
+        4,
+        2,
+        4,
+        4,
+        3
+      ],
+      "feature_to_feature_edges": 9,
+      "lookup_baseline": 0.5364,
+      "alphas": [
+        {
+          "alpha": 0.01,
+          "val_acc": 0.6711
+        },
+        {
+          "alpha": 0.1,
+          "val_acc": 0.6712
+        },
+        {
+          "alpha": 0.5,
+          "val_acc": 0.6713
+        },
+        {
+          "alpha": 1.0,
+          "val_acc": 0.671
+        }
+      ],
+      "best_alpha": 0.5,
+      "best_val_acc": 0.6713
+    },
+    {
+      "name": "grid_chainv_b5",
+      "n_features": 12,
+      "n_bins": 5,
+      "values_per_feature": [
+        2,
+        5,
+        4,
+        4,
+        5,
+        5,
+        3,
+        5,
+        3,
+        5,
+        5,
+        3
+      ],
+      "feature_to_feature_edges": 9,
+      "lookup_baseline": 0.371,
+      "alphas": [
+        {
+          "alpha": 0.01,
+          "val_acc": 0.6908
+        },
+        {
+          "alpha": 0.1,
+          "val_acc": 0.6907
+        },
+        {
+          "alpha": 0.5,
+          "val_acc": 0.6906
+        },
+        {
+          "alpha": 1.0,
+          "val_acc": 0.6906
+        }
+      ],
+      "best_alpha": 0.01,
+      "best_val_acc": 0.6908
+    },
+    {
+      "name": "grid_chainh_b5",
+      "n_features": 12,
+      "n_bins": 5,
+      "values_per_feature": [
+        2,
+        5,
+        4,
+        4,
+        5,
+        5,
+        3,
+        5,
+        3,
+        5,
+        5,
+        3
+      ],
+      "feature_to_feature_edges": 9,
+      "lookup_baseline": 0.371,
+      "alphas": [
+        {
+          "alpha": 0.01,
+          "val_acc": 0.6442
+        },
+        {
+          "alpha": 0.1,
+          "val_acc": 0.6442
+        },
+        {
+          "alpha": 0.5,
+          "val_acc": 0.6442
+        },
+        {
+          "alpha": 1.0,
+          "val_acc": 0.6446
+        }
+      ],
+      "best_alpha": 1.0,
+      "best_val_acc": 0.6446
+    },
+    {
+      "name": "grid_hub_b5",
+      "n_features": 12,
+      "n_bins": 5,
+      "values_per_feature": [
+        5,
+        5,
+        4,
+        5,
+        5,
+        2,
+        4,
+        3,
+        3,
+        5,
+        5,
+        3
+      ],
+      "feature_to_feature_edges": 11,
+      "lookup_baseline": 0.371,
+      "alphas": [
+        {
+          "alpha": 0.01,
+          "val_acc": 0.6749
+        },
+        {
+          "alpha": 0.1,
+          "val_acc": 0.6746
+        },
+        {
+          "alpha": 0.5,
+          "val_acc": 0.6742
+        },
+        {
+          "alpha": 1.0,
+          "val_acc": 0.6743
+        }
+      ],
+      "best_alpha": 0.01,
+      "best_val_acc": 0.6749
+    },
+    {
+      "name": "grid_naive_b5",
+      "n_features": 12,
+      "n_bins": 5,
+      "values_per_feature": [
+        2,
+        5,
+        4,
+        4,
+        5,
+        5,
+        3,
+        5,
+        3,
+        5,
+        5,
+        3
+      ],
+      "feature_to_feature_edges": 0,
+      "lookup_baseline": 0.371,
+      "alphas": [
+        {
+          "alpha": 0.01,
+          "val_acc": 0.6172
+        },
+        {
+          "alpha": 0.1,
+          "val_acc": 0.6172
+        },
+        {
+          "alpha": 0.5,
+          "val_acc": 0.6172
+        },
+        {
+          "alpha": 1.0,
+          "val_acc": 0.6171
+        }
+      ],
+      "best_alpha": 0.01,
+      "best_val_acc": 0.6172
+    },
+    {
+      "name": "grid_tailonly_b5",
+      "n_features": 12,
+      "n_bins": 5,
+      "values_per_feature": [
+        2,
+        5,
+        4,
+        4,
+        5,
+        5,
+        3,
+        5,
+        3,
+        5,
+        5,
+        3
+      ],
+      "feature_to_feature_edges": 3,
+      "lookup_baseline": 0.371,
+      "alphas": [
+        {
+          "alpha": 0.01,
+          "val_acc": 0.6325
+        },
+        {
+          "alpha": 0.1,
+          "val_acc": 0.6325
+        },
+        {
+          "alpha": 0.5,
+          "val_acc": 0.6321
+        },
+        {
+          "alpha": 1.0,
+          "val_acc": 0.6313
+        }
+      ],
+      "best_alpha": 0.01,
+      "best_val_acc": 0.6325
+    },
+    {
+      "name": "tail_comps",
+      "n_features": 12,
+      "n_bins": 5,
+      "values_per_feature": [
+        2,
+        5,
+        4,
+        4,
+        5,
+        5,
+        3,
+        5,
+        3,
+        5,
+        3,
+        3
+      ],
+      "feature_to_feature_edges": 9,
+      "lookup_baseline": 0.4355,
+      "alphas": [
+        {
+          "alpha": 0.01,
+          "val_acc": 0.6947
+        },
+        {
+          "alpha": 0.1,
+          "val_acc": 0.6946
+        },
+        {
+          "alpha": 0.5,
+          "val_acc": 0.6945
+        },
+        {
+          "alpha": 1.0,
+          "val_acc": 0.6946
+        }
+      ],
+      "best_alpha": 0.01,
+      "best_val_acc": 0.6947
+    },
+    {
+      "name": "tail_vsym",
+      "n_features": 12,
+      "n_bins": 5,
+      "values_per_feature": [
+        2,
+        5,
+        4,
+        4,
+        5,
+        5,
+        3,
+        5,
+        3,
+        5,
+        5,
+        3
+      ],
+      "feature_to_feature_edges": 9,
+      "lookup_baseline": 0.3364,
+      "alphas": [
+        {
+          "alpha": 0.01,
+          "val_acc": 0.6907
+        },
+        {
+          "alpha": 0.1,
+          "val_acc": 0.6907
+        },
+        {
+          "alpha": 0.5,
+          "val_acc": 0.6906
+        },
+        {
+          "alpha": 1.0,
+          "val_acc": 0.6902
+        }
+      ],
+      "best_alpha": 0.01,
+      "best_val_acc": 0.6907
+    },
+    {
+      "name": "tail_hsym",
+      "n_features": 12,
+      "n_bins": 5,
+      "values_per_feature": [
+        2,
+        5,
+        4,
+        4,
+        5,
+        5,
+        3,
+        5,
+        3,
+        5,
+        5,
+        3
+      ],
+      "feature_to_feature_edges": 9,
+      "lookup_baseline": 0.3346,
+      "alphas": [
+        {
+          "alpha": 0.01,
+          "val_acc": 0.6948
+        },
+        {
+          "alpha": 0.1,
+          "val_acc": 0.6946
+        },
+        {
+          "alpha": 0.5,
+          "val_acc": 0.6944
+        },
+        {
+          "alpha": 1.0,
+          "val_acc": 0.6943
+        }
+      ],
+      "best_alpha": 0.01,
+      "best_val_acc": 0.6948
+    }
+  ],
+  "selected": {
+    "name": "tail_hsym",
+    "n_features": 12,
+    "n_bins": 5,
+    "alpha": 0.01,
+    "cv_mean_acc": 0.69393,
+    "cv_std_acc": 0.00301,
+    "single_split_val_acc": 0.6948,
+    "lookup_baseline": 0.3346,
+    "rule": "第二阶段 5 折交叉验证平均准确率最高者（只比较合规配置）。"
+  },
+  "cv": [
+    {
+      "name": "tail_hsym",
+      "alpha": 0.01,
+      "cv_mean_acc": 0.69393,
+      "cv_std_acc": 0.00301,
+      "per_fold": [
+        0.6946666666666667,
+        0.6883333333333334,
+        0.69625,
+        0.6936666666666667,
+        0.69675
+      ]
+    },
+    {
+      "name": "tail_comps",
+      "alpha": 0.01,
+      "cv_mean_acc": 0.69373,
+      "cv_std_acc": 0.00256,
+      "per_fold": [
+        0.6950833333333334,
+        0.6895833333333333,
+        0.6966666666666667,
+        0.6920833333333334,
+        0.69525
+      ]
+    },
+    {
+      "name": "grid_chainv_b5",
+      "alpha": 0.01,
+      "cv_mean_acc": 0.6879,
+      "cv_std_acc": 0.00285,
+      "per_fold": [
+        0.6905833333333333,
+        0.6828333333333333,
+        0.6868333333333333,
+        0.689,
+        0.69025
+      ]
+    },
+    {
+      "name": "tail_vsym",
+      "alpha": 0.01,
+      "cv_mean_acc": 0.69273,
+      "cv_std_acc": 0.00322,
+      "per_fold": [
+        0.69225,
+        0.6885,
+        0.6945,
+        0.6905833333333333,
+        0.6978333333333333
+      ]
+    },
+    {
+      "name": "grid_hub_b5",
+      "alpha": 0.01,
+      "cv_mean_acc": 0.67008,
+      "cv_std_acc": 0.00468,
+      "per_fold": [
+        0.67525,
+        0.6643333333333333,
+        0.6661666666666667,
+        0.6758333333333333,
+        0.6688333333333333
+      ]
+    },
+    {
+      "name": "grid_chainv_b4",
+      "alpha": 0.5,
+      "cv_mean_acc": 0.66913,
+      "cv_std_acc": 0.00386,
+      "per_fold": [
+        0.6729166666666667,
+        0.66625,
+        0.667,
+        0.6745833333333333,
+        0.6649166666666667
+      ]
+    }
+  ]
+}

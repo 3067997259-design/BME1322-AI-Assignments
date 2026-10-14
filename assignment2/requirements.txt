@@ -1,0 +1,10 @@
+# BME1322 Assignment 2 —— 运行依赖
+#
+# 两个协议模型文件（naive_bayes.py / bayes_net.py）只依赖 NumPy：
+# 朴素贝叶斯的先验/似然估计、平滑、对数概率预测，
+# 以及贝叶斯网络的离散特征提取、CPT 估计与对数联合概率预测，
+# 全部由本仓库自行实现，未使用 sklearn / pgmpy / bnlearn 等现成实现。
+numpy>=1.24
+
+# main.py 生成报告插图（混淆矩阵、DAG 结构图、误分类样例）时使用。
+Pillow>=9.0
