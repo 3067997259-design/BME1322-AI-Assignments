@@ -5,6 +5,7 @@ BME1322 Artificial Intelligence coursework
 
 - [Assignment 0：用 AI 学 AI](assignment0/report.md)
 - [Assignment 1：五子棋 AI 与 GUI](assignment1/README.md)
+- [Assignment 3：血糖调控智能体（模型学习 + 价值迭代 / Q-Learning）](assignment3/report.md)：2000 回合统一数据、500 回合评估、数据量消融与 5 种子探索实验
 - [Assignment 2：手写数字识别（朴素贝叶斯与小型贝叶斯网络）](assignment2/report.md)：Naive Bayes 测试集 0.8500，贝叶斯网络 0.6986；含 DAG 结构消融与置信度校准分析
 - [探究阶段 R0：基线修正与实测结果](assignment1/R0_RESULTS.md)
 - [无网络 MCTS：实现与实验](assignment1/MCTS.md)

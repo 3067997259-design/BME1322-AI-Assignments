@@ -4,3 +4,7 @@ __pycache__/
 
 # Assignment 2 课程数据包（讲义第七节明确要求不得提交 MNIST 原始数据）
 assignment2-data/
+
+# Assignment 3: official read-only helpers are supplied by the evaluator.
+/glucose_env.py
+/sanity_check.py

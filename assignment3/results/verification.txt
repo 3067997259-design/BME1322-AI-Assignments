@@ -1,0 +1,41 @@
+Official ZIP byte equality PASS: glucose_env.py
+Official ZIP byte equality PASS: sanity_check.py
+$ C:\Users\86130\Anaconda3.0\python.exe -m unittest discover -s assignment3/tests -v
+test_counts_reward_means_and_unseen_default (test_agents.ModelTests.test_counts_reward_means_and_unseen_default) ... ok
+test_course_tie_order (test_agents.ModelTests.test_course_tie_order) ... ok
+test_fit_replaces_previous_dataset (test_agents.ModelTests.test_fit_replaces_previous_dataset) ... ok
+test_fixed_point_and_literal_terminal_convention (test_agents.ModelTests.test_fixed_point_and_literal_terminal_convention) ... ok
+test_synchronous_scan_not_in_place (test_agents.ModelTests.test_synchronous_scan_not_in_place) ... ok
+test_done_does_not_read_next_state (test_agents.QTests.test_done_does_not_read_next_state) ... ok
+test_nonterminal_then_terminal_update (test_agents.QTests.test_nonterminal_then_terminal_update) ... ok
+test_offline_order_one_pass_no_action_selection (test_agents.QTests.test_offline_order_one_pass_no_action_selection) ... ok
+test_ties_and_episode_decay_floor (test_agents.QTests.test_ties_and_episode_decay_floor) ... ok
+test_metrics_use_steps_and_episodes_with_correct_denominators (test_experiments.EvaluationTests.test_metrics_use_steps_and_episodes_with_correct_denominators) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.003s
+
+OK
+
+$ C:\Users\86130\Anaconda3.0\python.exe sanity_check.py
+== sanity_check: assignment3/model_based.py ==
+  [OK  ] ModelBasedAgent interface works
+== sanity_check: assignment3/q_learning.py ==
+  [OK  ] QLearningAgent interface works
+
+sanity_check: PASS (interfaces OK)
+
+Reproduction PASS: same data hash, all offline tables/evaluations, all 10 online runs and terminal sensitivity exactly matched.
+Current recorded source SHA-256 checks PASS (agents, experiment entry/plan, official helpers).
+Standard-library-only algorithm imports PASS: model_based.py
+Standard-library-only algorithm imports PASS: q_learning.py
+Experiment runner uses public observation/action API; forbidden internal-value access string checks PASS.
+Independent linear-system solution / greedy policy / shared transition budget PASS (500 episodes; max value error 0.0008586185).
+Independent linear-system solution / greedy policy / shared transition budget PASS (1000 episodes; max value error 0.0008146513).
+Independent linear-system solution / greedy policy / shared transition budget PASS (2000 episodes; max value error 0.0008527731).
+All offline evaluation sample counts and metric denominators PASS.
+All 5 seeds x 2 online conditions / 2,000 episodes / epsilon schedules PASS.
+Required deliverables, Markdown image links and resolved table placeholders PASS; each short answer contains 4 sentences.
+All five generated figures visually inspected; zero-event B1 plot constrained to nonnegative rates.
+Public sanity check is interface evidence only; internal teacher grading not available. No commit/push performed.
+Dataset SHA-256: 98f115967cf16cd27d23502204021ba445c78cae7cce231fa4d74564ac93780b
