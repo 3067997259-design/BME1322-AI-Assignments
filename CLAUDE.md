@@ -6,6 +6,7 @@
 
 - Assignment 0 已提交；不要改动其报告或 assignment-zero 标签。
 - Assignment 1 已有标准库 Minimax + Alpha-Beta、Tkinter 三模式 GUI、独立 spawn worker、棋谱导出和实验工具。
+- Assignment 2 与 Assignment 3 已推送 `origin/main`（提交 `35f18d3` / `2801171`，2026-11-09）。
 - R0 状态与证据见 assignment1/R0_RESULTS.md；基础约束见 assignment1/PLAN.md，后续路线见 assignment1/RESEARCH_PLAN.md。
 - R1 已实现无网络 UCT（随机/战术 rollout），见 assignment1/MCTS.md；training/ 已有网络、PUCT 和训练实现；原审计阻塞已复验修复，GPU Graph 共享推理与短程训练/恢复已验收，可开始有预算试训，见 assignment1/TRAINING_GPU_REVIEW.md。
 
@@ -21,6 +22,8 @@
 训练工程以 assignment1/TRAINING_IMPLEMENTATION_PLAN.md 为目标，历史审计见 assignment1/TRAINING_PREFLIGHT.md；当前启动依据与实测性能见 assignment1/TRAINING_GPU_REVIEW.md。不能将短程工程验收当作长期棋力验收；一般混合训练优先，课程优势待验证，复杂联赛及后台双循环淘汰不作为当前前置。
 
 先读对应计划和当前源码，再改代码。独立复核结论；只把真实验证的范围标为通过。Tk 回归使用真实事件循环，但不代替用户全面人工验收。
+
+作业/项目完成并经用户确认后，直接 commit + push 并核对远端状态（题面要求 tag 时一并创建并推送）；不要只留在本地工作区，也不要等用户额外提醒。
 
 - 官方 PDF 和 ZIP 在仓库上一级 作业/。vendor/arena.py 与 random_ai.py 必须按原件保留。
 - gomoku_ai.py 必须单文件独立可加载，只依赖标准库；N/K 不写死；返回两个非 bool Python int 的 tuple；输入棋盘只读；按传入墙钟预算工作。
