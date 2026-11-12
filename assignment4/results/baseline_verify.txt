@@ -1,0 +1,52 @@
+==============================================================================
+A. UCI Heart Disease (Cleveland)  n=303  特征=13  缺失单元格=6
+   严重程度分布: {0: 164, 1: 55, 2: 36, 3: 35, 4: 13}
+==============================================================================
+
+[TASK 1] 分类 · num>0（有无显著狭窄）
+         n=303  正例比例=0.459  5 折（splits.json）
+  模型                        accuracy  precision   recall      F1     AUC
+  KNN (k=5)                    0.822      0.825    0.777   0.800   0.882
+  Naive Bayes                  0.855      0.863    0.820   0.838   0.902
+  Logistic Regression          0.832      0.830    0.798   0.813   0.912
+  SVM (linear)                 0.835      0.837    0.798   0.815   0.910
+  SVM (RBF)                    0.838      0.853    0.784   0.815   0.898
+  Decision Tree (d=3)          0.779      0.766    0.747   0.755   0.809
+  [参考] 全预测多数类                  0.541
+
+[TASK 2] 回归 · num 0–4（狭窄严重程度分级）
+         n=303  目标范围=0.0–4.0  5 折（splits.json）
+  模型                            R2      MAE     RMSE
+  Linear Regression          0.523    0.635    0.842
+  Ridge (alpha=1)            0.523    0.635    0.842
+  Lasso (alpha=0.01)         0.525    0.633    0.840
+  SVR (RBF, C=1)             0.431    0.660    0.913
+  Regression Tree (d=3)      0.292    0.712    1.014
+  [参考] 全预测训练集均值              0.000    1.015    1.227
+
+==============================================================================
+复现核对（容差 0.01）
+==============================================================================
+  项目                                                指标       基线       你的       差值
+  CLE/cls/SVM (linear)                        accuracy    0.835    0.835   +0.000
+  CLE/cls/SVM (linear)                        precision    0.837    0.837   +0.000
+  CLE/cls/SVM (linear)                          recall    0.798    0.798   +0.000
+  CLE/cls/SVM (linear)                              f1    0.815    0.815   +0.000
+  CLE/cls/SVM (linear)                             auc    0.910    0.910   +0.000
+  CLE/cls/SVM (RBF)                           accuracy    0.838    0.838   +0.000
+  CLE/cls/SVM (RBF)                           precision    0.853    0.853   +0.000
+  CLE/cls/SVM (RBF)                             recall    0.784    0.784   +0.000
+  CLE/cls/SVM (RBF)                                 f1    0.815    0.815   +0.000
+  CLE/cls/SVM (RBF)                                auc    0.898    0.898   +0.000
+  CLE/reg/Ridge (alpha=1)                           r2    0.523    0.523   +0.000
+  CLE/reg/Ridge (alpha=1)                          mae    0.635    0.635   +0.000
+  CLE/reg/Ridge (alpha=1)                         rmse    0.842    0.842   +0.000
+  CLE/reg/Lasso (alpha=0.01)                        r2    0.525    0.525   +0.000
+  CLE/reg/Lasso (alpha=0.01)                       mae    0.633    0.633   +0.000
+  CLE/reg/Lasso (alpha=0.01)                      rmse    0.840    0.840   +0.000
+  CLE/reg/Regression Tree (d=3)                     r2    0.292    0.292   +0.000
+  CLE/reg/Regression Tree (d=3)                    mae    0.712    0.712   +0.000
+  CLE/reg/Regression Tree (d=3)                   rmse    1.014    1.014   +0.000
+------------------------------------------------------------------------------
+  全部在容差内。说明你的预处理、折划分与指标口径与基线一致。
+  另有 6 个基线项你没提供，已跳过。

@@ -3,6 +3,7 @@ BME1322 Artificial Intelligence coursework
 
 ## 作业
 
+- [Assignment 4：医学数据的分类与回归](assignment4/report.md)：固定五折基线对齐、SVM 双核、树剪枝与岭回归、四项消融；[三题讨论](assignment4/analysis.md)
 - [Assignment 0：用 AI 学 AI](assignment0/report.md)
 - [Assignment 1：五子棋 AI 与 GUI](assignment1/README.md)
 - [Assignment 3：血糖调控智能体（模型学习 + 价值迭代 / Q-Learning）](assignment3/report.md)：2000 回合统一数据、500 回合评估、数据量消融与 5 种子探索实验

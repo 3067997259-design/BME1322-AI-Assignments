@@ -1,0 +1,31 @@
+{
+  "cleveland/cls/SVM (linear)": {
+    "accuracy": 0.834863,
+    "precision": 0.836711,
+    "recall": 0.798413,
+    "f1": 0.815262,
+    "auc": 0.910463
+  },
+  "cleveland/cls/SVM (RBF)": {
+    "accuracy": 0.838087,
+    "precision": 0.852606,
+    "recall": 0.783862,
+    "f1": 0.815278,
+    "auc": 0.897508
+  },
+  "cleveland/reg/Ridge (alpha=1)": {
+    "r2": 0.52276,
+    "mae": 0.634785,
+    "rmse": 0.842275
+  },
+  "cleveland/reg/Regression Tree (d=3)": {
+    "r2": 0.29215,
+    "mae": 0.712077,
+    "rmse": 1.013903
+  },
+  "cleveland/reg/Lasso (alpha=0.01)": {
+    "r2": 0.525461,
+    "mae": 0.632995,
+    "rmse": 0.840238
+  }
+}

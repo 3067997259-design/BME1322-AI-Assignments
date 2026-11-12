@@ -1,0 +1,135 @@
+[
+  {
+    "model": "cls/SVM (linear)",
+    "metric": "accuracy",
+    "official": 0.834863,
+    "mine": 0.834863,
+    "delta": 0.0
+  },
+  {
+    "model": "cls/SVM (linear)",
+    "metric": "precision",
+    "official": 0.836711,
+    "mine": 0.836711,
+    "delta": 0.0
+  },
+  {
+    "model": "cls/SVM (linear)",
+    "metric": "recall",
+    "official": 0.798413,
+    "mine": 0.798413,
+    "delta": 0.0
+  },
+  {
+    "model": "cls/SVM (linear)",
+    "metric": "f1",
+    "official": 0.815262,
+    "mine": 0.815262,
+    "delta": 0.0
+  },
+  {
+    "model": "cls/SVM (linear)",
+    "metric": "auc",
+    "official": 0.910463,
+    "mine": 0.910463,
+    "delta": 0.0
+  },
+  {
+    "model": "cls/SVM (RBF)",
+    "metric": "accuracy",
+    "official": 0.838087,
+    "mine": 0.838087,
+    "delta": 0.0
+  },
+  {
+    "model": "cls/SVM (RBF)",
+    "metric": "precision",
+    "official": 0.852606,
+    "mine": 0.852606,
+    "delta": 0.0
+  },
+  {
+    "model": "cls/SVM (RBF)",
+    "metric": "recall",
+    "official": 0.783862,
+    "mine": 0.783862,
+    "delta": 0.0
+  },
+  {
+    "model": "cls/SVM (RBF)",
+    "metric": "f1",
+    "official": 0.815278,
+    "mine": 0.815278,
+    "delta": 0.0
+  },
+  {
+    "model": "cls/SVM (RBF)",
+    "metric": "auc",
+    "official": 0.897508,
+    "mine": 0.897508,
+    "delta": 0.0
+  },
+  {
+    "model": "reg/Ridge (alpha=1)",
+    "metric": "r2",
+    "official": 0.52276,
+    "mine": 0.52276,
+    "delta": 0.0
+  },
+  {
+    "model": "reg/Ridge (alpha=1)",
+    "metric": "mae",
+    "official": 0.634785,
+    "mine": 0.634785,
+    "delta": 0.0
+  },
+  {
+    "model": "reg/Ridge (alpha=1)",
+    "metric": "rmse",
+    "official": 0.842275,
+    "mine": 0.842275,
+    "delta": 0.0
+  },
+  {
+    "model": "reg/Regression Tree (d=3)",
+    "metric": "r2",
+    "official": 0.29215,
+    "mine": 0.29215,
+    "delta": 0.0
+  },
+  {
+    "model": "reg/Regression Tree (d=3)",
+    "metric": "mae",
+    "official": 0.712077,
+    "mine": 0.712077,
+    "delta": 0.0
+  },
+  {
+    "model": "reg/Regression Tree (d=3)",
+    "metric": "rmse",
+    "official": 1.013903,
+    "mine": 1.013903,
+    "delta": 0.0
+  },
+  {
+    "model": "reg/Lasso (alpha=0.01)",
+    "metric": "r2",
+    "official": 0.525461,
+    "mine": 0.525461,
+    "delta": 0.0
+  },
+  {
+    "model": "reg/Lasso (alpha=0.01)",
+    "metric": "mae",
+    "official": 0.632992,
+    "mine": 0.632995,
+    "delta": 2.9999999999752447e-06
+  },
+  {
+    "model": "reg/Lasso (alpha=0.01)",
+    "metric": "rmse",
+    "official": 0.840237,
+    "mine": 0.840238,
+    "delta": 1.0000000000287557e-06
+  }
+]

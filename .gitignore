@@ -8,3 +8,6 @@ assignment2-data/
 # Assignment 3: official read-only helpers are supplied by the evaluator.
 /glucose_env.py
 /sanity_check.py
+
+# Assignment 4: instructor-provided data and fixed folds stay local.
+assignment4-data/

@@ -1,0 +1,44 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.4.2",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.6.1",
+  "matplotlib": "3.10.0",
+  "seed": 42,
+  "single_split_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "data_sha256": {
+    "heart_cleveland.csv": "953d45066c221ee00cf8de72cfa4ab2086eb4e231fef6dda8fc3051b17840e61",
+    "splits.json": "de439daddfaa833a8badff06f5587d00901fd3dc459527a0c680cee09e7f1537",
+    "baselines.py": "c1110920860e1a0d6f9d6c83244172a266784667d085c6d43c8435e3537fbc39"
+  },
+  "source_sha256": {
+    "ablations.py": "57f06ac1e465d10aada9684c45c0a4e7c2a80c1584974216b9e7b7b19030e614",
+    "classify.py": "58856874f9d4fd65ca83522540e35956d148d47b9b9554e2d08eb7e8506a9afd",
+    "common.py": "1d8d5e9eaa2b4121038dbcff2d9e8ae55e9aa7c151cdd4e19818f3febf0171b3",
+    "main.py": "4d06870c05c3dfdd2ee72920f6236351f5cd500ed6f544af32dc4ab6799eb756",
+    "regress.py": "c59eb5495e9d4f863d460189caca96305367ca3211eb19e8a9a9fe585dde58aa",
+    "reporting.py": "601439706f7076924958022d2beee9ac9785697519c19cb6d8ae40ad4c8de9d6",
+    "test_protocol.py": "db1ae37a9776725840b1ac553c95130f3aee9df3b45adf54c3bf35ba67ed2ece"
+  },
+  "fold_sizes": [
+    61,
+    61,
+    61,
+    60,
+    60
+  ],
+  "elapsed_seconds": 28.16012789999877,
+  "selection_rule": "maximum unweighted fold-mean AUC / R2; ties use first grid entry",
+  "evaluation_boundary": "fixed-fold exploratory model selection, not an independent test estimate"
+}
