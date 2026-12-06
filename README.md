@@ -3,6 +3,7 @@ BME1322 Artificial Intelligence coursework
 
 ## 作业
 
+- [Assignment 5：皮肤镜图像七分类、训练复现与热图归因](assignment5/report.md)：MLP/CNN/ViT 三结构 × 3 种子复现核对、独立推理与验证集温度缩放校准、选择性预测、自实现 Grad-CAM 与 Attention Rollout 及三项消融；[四题讨论](assignment5/analysis.md)
 - [Assignment 4：医学数据的分类与回归](assignment4/report.md)：固定五折基线对齐、SVM 双核、树剪枝与岭回归、四项消融；[三题讨论](assignment4/analysis.md)
 - [Assignment 0：用 AI 学 AI](assignment0/report.md)
 - [Assignment 1：五子棋 AI 与 GUI](assignment1/README.md)

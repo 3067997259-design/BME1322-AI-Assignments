@@ -11,3 +11,12 @@ assignment2-data/
 
 # Assignment 4: instructor-provided data and fixed folds stay local.
 assignment4-data/
+
+# Assignment 5: instructor-provided data, checkpoints, and raw training logs stay local.
+assignment5-data/
+**/dermamnist_28.npz
+runs/
+assignment5/runs/
+**/best.pt
+**/log.csv
+

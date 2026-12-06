@@ -1,0 +1,53 @@
+{
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "device": "cuda:0 (NVIDIA GeForce RTX 3060 Laptop GPU)",
+  "versions": {
+    "torch": "2.9.1+cu126",
+    "torchvision": "0.24.1+cu126",
+    "scikit_learn": "1.6.1",
+    "numpy": "2.4.2",
+    "matplotlib": "3.10.0",
+    "pillow": "11.1.0"
+  },
+  "train_stats_verification": {
+    "mandated_mean": [
+      0.7631,
+      0.5381,
+      0.5614
+    ],
+    "computed_mean": [
+      0.763113,
+      0.538088,
+      0.561388
+    ],
+    "mandated_std": [
+      0.1366,
+      0.1543,
+      0.1692
+    ],
+    "computed_std": [
+      0.136605,
+      0.154254,
+      0.169216
+    ]
+  },
+  "data_sha256": {
+    "dermamnist_28.npz": "1a309fec2e33bb6aba88e7d078e5ccbb9736c84a0b415ac197eb3c8fa331e050",
+    "baselines.py": "cb22aa14495f8f75b6b6478eba4cbce996822828d5d9a06f35a4e6662c102d53",
+    "baseline_scores.json": "2872328a10f235ee5a068139fb0759666619bfe43459bf86e3448498dc1fb803",
+    "README.md": "43458947cbf609b49a71e3256b00d7ce70fdc446323dc69506213e9eed0c6a67"
+  },
+  "source_sha256": {
+    "ablations.py": "de21e4457d9bbbb1084dbea2d9865422163d155f56a8265d1920d5b3e04d5d0a",
+    "data.py": "adb19e806bd609561eb7face43cde249e8f997d86c7f18cd6b75081f715e5a8c",
+    "explain.py": "7beb3dd5822c2c4afe0332e50a4746b993b0001589cc62ed633ef13e8a1acf55",
+    "infer.py": "b975112d9fa872db9ac63843a52379a912aaa6f1fa1648ab0fbefaa6b5649388",
+    "main.py": "5e834be5079a980e0fe15595f981512b688bfda11fc8da831e32c8b6060b66f2",
+    "models.py": "f3c0f356862fe0583bdb1052193465812f1de8dd1b8be259e507d3bd0256fb16",
+    "plotting.py": "1927b54e4ac7b1a8e2611a70967ad945594cb420a8429a289ac0c26c92387964",
+    "test_protocol.py": "bbcf3af53f3cb36712fee13f93747f235aefb9f2e9be9d4c2cb3fdee27afe79e",
+    "train.py": "1aaedf25d735295a15009ac59cda735f4a1249981fbbf7359f7514b6ae7247ad"
+  },
+  "elapsed_seconds": 66.30874659999972
+}

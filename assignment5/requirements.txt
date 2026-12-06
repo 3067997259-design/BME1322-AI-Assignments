@@ -1,0 +1,9 @@
+# BME1322 Assignment 5 tested runtime dependencies (Python 3.13.5, Windows 11, RTX 3060 Laptop GPU)
+# Install PyTorch CUDA 12.6 build (or CPU build via https://download.pytorch.org/whl/cpu):
+#   pip install torch==2.9.1 torchvision==0.24.1 --index-url https://download.pytorch.org/whl/cu126
+torch==2.9.1
+torchvision==0.24.1
+scikit-learn==1.6.1
+numpy==2.4.2
+matplotlib==3.10.0
+Pillow==11.1.0
