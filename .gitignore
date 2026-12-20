@@ -20,3 +20,12 @@ assignment5/runs/
 **/best.pt
 **/log.csv
 
+# Final Project: keep API secrets, local caches, and raw external corpus clones untracked.
+.env
+**/.env
+Projects/.env
+Projects/data/raw_handbook/
+Projects/cache/
+Projects/runs/
+
+

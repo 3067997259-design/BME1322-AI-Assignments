@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 670" width="1120" height="670" role="img" aria-labelledby="title desc">
+  <title id="title">CourseBook-VerifyAgent 系统架构图</title>
+  <desc id="desc">面向 BME1322 课程共建手册的可溯源防幻觉问答智能体五步闭环架构，包含多步规划、工具调用、证据账本状态保持与核验重检/拒答反馈回路。</desc>
+
+  <defs>
+    <style>
+      .bg { fill: #FFFFFF; }
+      .title { font: 700 21px "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; fill: #102A43; }
+      .subtitle { font: 400 13px "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; fill: #486581; }
+      .lane-title { font: 700 13px "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; letter-spacing: 0.4px; }
+      .box-title { font: 700 14px "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+      .box-text { font: 400 12px "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; fill: #243B53; }
+      .mono { font: 600 11.5px "Consolas", "SFMono-Regular", monospace; fill: #102A43; }
+      .badge { font: 700 11px "Microsoft YaHei", "PingFang SC", sans-serif; }
+      .edge-label { font: 600 11.5px "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+      .legend-text { font: 400 11.5px "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; fill: #334E68; }
+    </style>
+
+    <!-- Arrow markers with distinct colors matching strokes (Okabe-Ito colorblind-safe) -->
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1B4965"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#C85A00"/>
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#6A1B9A"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#486581"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect class="bg" x="0" y="0" width="1120" height="670" rx="10"/>
+
+  <!-- Header -->
+  <text class="title" x="32" y="38">CourseBook-VerifyAgent：课程共建手册可溯源防幻觉问答智能体架构</text>
+  <text class="subtitle" x="32" y="60">满足智能体四要素：多步依赖（5步）｜外部工具调用（4工具）｜状态保持（证据账本）｜反馈修正（改写重检 / 规范拒答）</text>
+  <line x1="32" y1="74" x2="1088" y2="74" stroke="#D9E2EC" stroke-width="1.5"/>
+
+  <!-- Lane 1: Core Agent Loop (Top) -->
+  <rect x="28" y="88" width="1064" height="204" rx="10" fill="#F4F8FB" stroke="#BCCCDC" stroke-width="1.5"/>
+  <text class="lane-title" x="44" y="110" fill="#1B4965">① 多步推理与反馈闭环层（OpenAI 兼容 LLM 协议，支持温度 0.0 可复现）</text>
+
+  <!-- Step 0: User Query -->
+  <rect x="44" y="138" width="136" height="96" rx="8" fill="#FFFFFF" stroke="#486581" stroke-width="2"/>
+  <rect x="44" y="138" width="136" height="24" rx="8" fill="#486581"/>
+  <text class="badge" x="112" y="154" text-anchor="middle" fill="#FFFFFF">输入 / 追问</text>
+  <text class="box-title" x="112" y="182" text-anchor="middle" fill="#102A43">用户问题 Q</text>
+  <text class="box-text" x="112" y="201" text-anchor="middle">概念 / 公式 / 跨章</text>
+  <text class="box-text" x="112" y="218" text-anchor="middle">或超纲对抗提问</text>
+
+  <!-- Step 1: Planner -->
+  <rect x="214" y="132" width="174" height="108" rx="8" fill="#EBF3FA" stroke="#1B4965" stroke-width="2"/>
+  <rect x="214" y="132" width="174" height="24" rx="8" fill="#1B4965"/>
+  <text class="badge" x="301" y="148" text-anchor="middle" fill="#FFFFFF">Step 1 · 规划与改写</text>
+  <text class="box-title" x="301" y="177" text-anchor="middle" fill="#102A43">Planner 规划器</text>
+  <text class="box-text" x="301" y="196" text-anchor="middle">• 意图分类与子问题拆解</text>
+  <text class="box-text" x="301" y="213" text-anchor="middle">• 生成检索词与章节线索</text>
+  <text class="box-text" x="301" y="230" text-anchor="middle">• 接收缺口反馈改写查询</text>
+
+  <!-- Step 2: Retrieval & Synthesis Executor -->
+  <rect x="424" y="132" width="186" height="108" rx="8" fill="#EBF3FA" stroke="#1B4965" stroke-width="2"/>
+  <rect x="424" y="132" width="186" height="24" rx="8" fill="#1B4965"/>
+  <text class="badge" x="517" y="148" text-anchor="middle" fill="#FFFFFF">Step 2-3 · 取证与草稿</text>
+  <text class="box-title" x="517" y="177" text-anchor="middle" fill="#102A43">Evidence &amp; Synthesizer</text>
+  <text class="box-text" x="517" y="196" text-anchor="middle">• 调度本地检索/跨章/计算</text>
+  <text class="box-text" x="517" y="213" text-anchor="middle">• 严格基于账本生成草稿</text>
+  <text class="box-text" x="517" y="230" text-anchor="middle">• 逐条绑定 [chXX §X.Y.Z]</text>
+
+  <!-- Step 4: Verifier -->
+  <rect x="646" y="132" width="194" height="108" rx="8" fill="#F5EEF8" stroke="#6A1B9A" stroke-width="2.2"/>
+  <rect x="646" y="132" width="194" height="24" rx="8" fill="#6A1B9A"/>
+  <text class="badge" x="743" y="148" text-anchor="middle" fill="#FFFFFF">Step 4 · 核验与路由</text>
+  <text class="box-title" x="743" y="177" text-anchor="middle" fill="#4A148C">Verifier 两级校验器</text>
+  <text class="box-text" x="743" y="196" text-anchor="middle">• 硬检：出处存在性与算式</text>
+  <text class="box-text" x="743" y="213" text-anchor="middle">• 覆盖检：证据是否支撑结论</text>
+  <text class="box-text" x="743" y="230" text-anchor="middle">• 决策：通过 / 重检 / 拒答</text>
+
+  <!-- Step 5A: Grounded Answer -->
+  <rect x="886" y="122" width="188" height="72" rx="8" fill="#EBF3FA" stroke="#1B4965" stroke-width="2.2"/>
+  <text class="box-title" x="980" y="146" text-anchor="middle" fill="#102A43">[✓] 溯源作答输出</text>
+  <text class="box-text" x="980" y="165" text-anchor="middle">结论 + 精确 [chXX §X.Y.Z]</text>
+  <text class="box-text" x="980" y="182" text-anchor="middle">原文片段与验算步骤</text>
+
+  <!-- Step 5B: Abstention -->
+  <rect x="886" y="206" width="188" height="72" rx="8" fill="#F5EEF8" stroke="#6A1B9A" stroke-width="2.2" stroke-dasharray="7,3"/>
+  <text class="box-title" x="980" y="230" text-anchor="middle" fill="#4A148C">[⊘] 规范拒答输出</text>
+  <text class="box-text" x="980" y="249" text-anchor="middle">明确声明“手册依据不足”</text>
+  <text class="box-text" x="980" y="266" text-anchor="middle">附已查最相关小节供核对</text>
+
+  <!-- Forward arrows in Lane 1 -->
+  <line x1="180" y1="186" x2="210" y2="186" stroke="#1B4965" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <line x1="388" y1="186" x2="420" y2="186" stroke="#1B4965" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <line x1="610" y1="186" x2="642" y2="186" stroke="#1B4965" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+
+  <!-- Verifier -> Answer (Pass) -->
+  <path d="M 840 166 L 882 158" fill="none" stroke="#1B4965" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <text class="edge-label" x="861" y="150" text-anchor="middle" fill="#1B4965">通过</text>
+
+  <!-- Verifier -> Abstain (Insufficient after retries) -->
+  <path d="M 840 212 L 882 238" fill="none" stroke="#6A1B9A" stroke-width="2.2" stroke-dasharray="8,3,2,3" marker-end="url(#arrow-purple)"/>
+  <text class="edge-label" x="858" y="244" text-anchor="middle" fill="#6A1B9A">仍不足</text>
+
+  <!-- Feedback retry loop (Verifier -> Planner) -->
+  <path d="M 743 240 L 743 276 L 301 276 L 301 244" fill="none" stroke="#C85A00" stroke-width="2.2" stroke-dasharray="6,4" marker-end="url(#arrow-amber)"/>
+  <rect x="382" y="262" width="320" height="22" rx="4" fill="#FFF4E5" stroke="#C85A00" stroke-width="1"/>
+  <text class="edge-label" x="542" y="277" text-anchor="middle" fill="#9C4200">↺ 证据缺口 / 引文越界 → 改写重检（≤ 2 轮）</text>
+
+  <!-- Lane 2: State Persistence + Deterministic Tool Layer (Middle) -->
+  <!-- Left: EvidenceLedger State Box -->
+  <rect x="28" y="324" width="330" height="176" rx="10" fill="#EBF3FA" stroke="#1B4965" stroke-width="2"/>
+  <text class="lane-title" x="44" y="348" fill="#1B4965">② 状态保持：EvidenceLedger 证据账本</text>
+  <rect x="44" y="362" width="298" height="122" rx="6" fill="#FFFFFF" stroke="#829AB1" stroke-width="1.2"/>
+  <text class="mono" x="56" y="383">session_state = {</text>
+  <text class="box-text" x="68" y="403">• query_history：原问题与历轮改写词</text>
+  <text class="box-text" x="68" y="422">• verified_chunks：已采信 [chXX §X.Y.Z] 原文</text>
+  <text class="box-text" x="68" y="441">• crossref_graph：已展开跨章链接防循环</text>
+  <text class="box-text" x="68" y="460">• audit_trace：核验缺口、算式结果与轮次</text>
+  <text class="mono" x="56" y="477">}</text>
+
+  <!-- Right: Deterministic Local Tool Layer -->
+  <rect x="378" y="324" width="714" height="176" rx="10" fill="#FFF9F0" stroke="#C85A00" stroke-width="2"/>
+  <text class="lane-title" x="394" y="348" fill="#9C4200">③ 本地确定性工具层（离线零幻觉校验与可复现检索）</text>
+
+  <!-- Tool 1 -->
+  <rect x="394" y="364" width="162" height="120" rx="7" fill="#FFFFFF" stroke="#C85A00" stroke-width="1.6"/>
+  <text class="mono" x="475" y="386" text-anchor="middle">hybrid_search()</text>
+  <line x1="406" y1="395" x2="544" y2="395" stroke="#FAD7A0" stroke-width="1"/>
+  <text class="box-text" x="475" y="415" text-anchor="middle">BM25 + 字符/词级向量</text>
+  <text class="box-text" x="475" y="433" text-anchor="middle">RRF 倒数秩融合检索</text>
+  <text class="box-text" x="475" y="451" text-anchor="middle">按 §X.Y.Z 标题边界切片</text>
+  <text class="box-text" x="475" y="469" text-anchor="middle">固定随机种子 / 确定性</text>
+
+  <!-- Tool 2 -->
+  <rect x="568" y="364" width="162" height="120" rx="7" fill="#FFFFFF" stroke="#C85A00" stroke-width="1.6"/>
+  <text class="mono" x="649" y="386" text-anchor="middle">read_section()</text>
+  <line x1="580" y1="395" x2="718" y2="395" stroke="#FAD7A0" stroke-width="1"/>
+  <text class="box-text" x="649" y="415" text-anchor="middle">按章节号精确回读原文</text>
+  <text class="box-text" x="649" y="433" text-anchor="middle">提取完整公式与上下文</text>
+  <text class="box-text" x="649" y="451" text-anchor="middle">校验出处 ID 是否存在</text>
+  <text class="box-text" x="649" y="469" text-anchor="middle">杜绝伪造小节编号</text>
+
+  <!-- Tool 3 -->
+  <rect x="742" y="364" width="162" height="120" rx="7" fill="#FFFFFF" stroke="#C85A00" stroke-width="1.6"/>
+  <text class="mono" x="823" y="386" text-anchor="middle">follow_crossref()</text>
+  <line x1="754" y1="395" x2="892" y2="395" stroke="#FAD7A0" stroke-width="1"/>
+  <text class="box-text" x="823" y="415" text-anchor="middle">解析手册内 Markdown 链</text>
+  <text class="box-text" x="823" y="433" text-anchor="middle">与“见 §X.Y / 第N章”</text>
+  <text class="box-text" x="823" y="451" text-anchor="middle">沿引用图谱一跳展开</text>
+  <text class="box-text" x="823" y="469" text-anchor="middle">补齐跨章依赖证据</text>
+
+  <!-- Tool 4 -->
+  <rect x="916" y="364" width="160" height="120" rx="7" fill="#FFFFFF" stroke="#C85A00" stroke-width="1.6"/>
+  <text class="mono" x="996" y="386" text-anchor="middle">calc_verify()</text>
+  <line x1="928" y1="395" x2="1064" y2="395" stroke="#FAD7A0" stroke-width="1"/>
+  <text class="box-text" x="996" y="415" text-anchor="middle">受限 AST 安全计算器</text>
+  <text class="box-text" x="996" y="433" text-anchor="middle">复算 Bayes / MDP / CNN</text>
+  <text class="box-text" x="996" y="451" text-anchor="middle">注意力缩放等课程算例</text>
+  <text class="box-text" x="996" y="469" text-anchor="middle">防止大模型心算错误</text>
+
+  <!-- Vertical connections between Lane 1 and Lane 2 -->
+  <!-- Planner/Synthesizer <-> EvidenceLedger -->
+  <path d="M 248 240 L 248 320" fill="none" stroke="#1B4965" stroke-width="2" marker-end="url(#arrow-navy)" marker-start="url(#arrow-navy)"/>
+  <text class="edge-label" x="193" y="311" text-anchor="middle" fill="#1B4965">读写状态</text>
+
+  <!-- Synthesizer -> Tool Layer -->
+  <path d="M 517 240 L 517 320" fill="none" stroke="#C85A00" stroke-width="2" marker-end="url(#arrow-amber)" marker-start="url(#arrow-amber)"/>
+  <text class="edge-label" x="572" y="311" text-anchor="middle" fill="#9C4200">工具调度 / 返回</text>
+
+  <!-- Verifier -> Tool Layer (ID & Calc verify) -->
+  <path d="M 792 240 L 792 320" fill="none" stroke="#6A1B9A" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arrow-purple)"/>
+  <text class="edge-label" x="845" y="311" text-anchor="middle" fill="#6A1B9A">出处与数值核验</text>
+
+  <!-- Lane 3: Corpus & Evaluation Bench (Bottom) -->
+  <rect x="28" y="524" width="522" height="84" rx="8" fill="#F7FAFC" stroke="#486581" stroke-width="1.6"/>
+  <text class="box-title" x="44" y="548" fill="#102A43">④ 语料底座：BME1322 课程共建手册（不入库，由 data.md 复现拉取）</text>
+  <text class="box-text" x="44" y="570">20 章正文 Markdown（约 21.6 万字，93 二级节 + 194 三级节）→ 按 §X.Y.Z 结构化切片 + 跨章链接索引</text>
+  <text class="box-text" x="44" y="590">支持离线构建索引（固定版本 commit hash），运行成本低且结果可逐条回溯到仓库原文行号</text>
+
+  <rect x="570" y="524" width="522" height="84" rx="8" fill="#F7FAFC" stroke="#486581" stroke-width="1.6"/>
+  <text class="box-title" x="586" y="548" fill="#102A43">⑤ 可证伪评测框架（72 题分层评测集 × 4 组基线对照）</text>
+  <text class="box-text" x="586" y="570">对照：B0 纯 BM25 ｜ B1 零样本直调 LLM ｜ B2 单轮 Naive RAG ｜ Ours 完整闭环智能体（+ 消融）</text>
+  <text class="box-text" x="586" y="590">指标：出处召回 Recall@5、可答题要点覆盖率、不可回答拒答 F1、非法引文幻觉率</text>
+
+  <!-- Connection Corpus -> Tools -->
+  <path d="M 465 524 L 465 504" fill="none" stroke="#486581" stroke-width="2" marker-end="url(#arrow-slate)"/>
+
+  <!-- Footer Legend (colorblind-safe line styles + shapes) -->
+  <line x1="28" y1="628" x2="1092" y2="628" stroke="#D9E2EC" stroke-width="1"/>
+  <text class="legend-text" x="32" y="650" font-weight="700">图例（色相 + 线型 + 符号三重编码）：</text>
+  <line x1="268" y1="646" x2="306" y2="646" stroke="#1B4965" stroke-width="2.2" marker-end="url(#arrow-navy)"/>
+  <text class="legend-text" x="314" y="650">主推理 / 状态读写（深蓝实线）</text>
+  <line x1="518" y1="646" x2="556" y2="646" stroke="#C85A00" stroke-width="2.2" stroke-dasharray="6,4" marker-end="url(#arrow-amber)"/>
+  <text class="legend-text" x="564" y="650">工具调用 / 改写重检回路（琥珀虚线）</text>
+  <line x1="802" y1="646" x2="840" y2="646" stroke="#6A1B9A" stroke-width="2.2" stroke-dasharray="8,3,2,3" marker-end="url(#arrow-purple)"/>
+  <text class="legend-text" x="848" y="650">核验校验 / 规范拒答出口（深紫点划线）</text>
+</svg>
