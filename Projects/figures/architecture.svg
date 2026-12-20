@@ -176,7 +176,7 @@
   <!-- Lane 3: Corpus & Evaluation Bench (Bottom) -->
   <rect x="28" y="524" width="522" height="84" rx="8" fill="#F7FAFC" stroke="#486581" stroke-width="1.6"/>
   <text class="box-title" x="44" y="548" fill="#102A43">④ 语料底座：BME1322 课程共建手册（不入库，由 data.md 复现拉取）</text>
-  <text class="box-text" x="44" y="570">20 章正文 Markdown（约 21.6 万字，93 二级节 + 194 三级节）→ 按 §X.Y.Z 结构化切片 + 跨章链接索引</text>
+  <text class="box-text" x="44" y="570">20 章正文 Markdown（约 28.4 万字，98 二级节 + 201 三级节）→ 按 §X.Y.Z 结构化切片 + 跨章链接索引</text>
   <text class="box-text" x="44" y="590">支持离线构建索引（固定版本 commit hash），运行成本低且结果可逐条回溯到仓库原文行号</text>
 
   <rect x="570" y="524" width="522" height="84" rx="8" fill="#F7FAFC" stroke="#486581" stroke-width="1.6"/>
