@@ -75,7 +75,7 @@ class EvidenceLedger:
         cosine_score: float,
         source_tool: str,
         round_added: int,
-        max_chars: int = 2000,
+        max_chars: int = 4500,
     ) -> bool:
         """Insert or upgrade an evidence chunk; returns True if newly added."""
         excerpt = chunk.text if len(chunk.text) <= max_chars else chunk.text[: max_chars - 1] + "…"
@@ -148,7 +148,7 @@ class EvidenceLedger:
     def citation_whitelist(self) -> set[str]:
         return set(self.evidence.keys())
 
-    def format_context_for_llm(self, max_sections: int = 7, per_section_chars: int = 1600) -> str:
+    def format_context_for_llm(self, max_sections: int = 7, per_section_chars: int = 3200) -> str:
         """Render the verified evidence pool into a compact citation-tagged context block."""
         selected = self.ranked_evidence(limit=max_sections)
         blocks: list[str] = []

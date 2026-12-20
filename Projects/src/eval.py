@@ -14,11 +14,13 @@ Features:
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import csv
 import json
 import math
 import re
 import sys
+import threading
 from pathlib import Path
 from typing import Any
 
@@ -278,6 +280,7 @@ def main(argv: list[str] | None = None) -> int:
         ],
     )
     parser.add_argument("--limit", type=int, default=0, help="Optional limit on number of questions (0=all)")
+    parser.add_argument("--workers", type=int, default=1, help="Parallel worker threads for API-backed systems")
     parser.add_argument("--model", type=str, default=None)
     parser.add_argument("--base-url", type=str, default=None)
     parser.add_argument("--force", action="store_true", help="Ignore cached predictions and re-run")
@@ -308,31 +311,56 @@ def main(argv: list[str] | None = None) -> int:
                 if line.strip():
                     obj = json.loads(line)
                     cached[obj["question_id"]] = obj
+        elif cache_path.is_file() and args.force:
+            cache_path.unlink()
 
-        runner = build_runner(sys_key, corpus, toolkit, llm_cfg)
-        print(f"\n=== Running {sys_key} on {len(questions)} questions (cached={len(cached)}) ===")
-        scored_rows: list[dict[str, Any]] = []
+        print(f"\n=== Running {sys_key} on {len(questions)} questions (cached={len(cached)}, workers={args.workers}) ===")
+        pending = [q for q in questions if q["id"] not in cached]
+        write_lock = threading.Lock()
+        done_counter = len(cached)
 
-        for idx, q in enumerate(questions, start=1):
-            qid = q["id"]
-            if qid in cached:
-                pred = cached[qid]
+        def _run_one(q: dict[str, Any]) -> dict[str, Any]:
+            local_runner = build_runner(sys_key, corpus, toolkit, llm_cfg)
+            res: RunResult = local_runner.run(q["question"])
+            pred = res.to_dict()
+            pred["question_id"] = q["id"]
+            pred["category"] = q["category"]
+            return pred
+
+        if pending:
+            effective_workers = 1 if sys_key == "B0_BM25" else max(1, int(args.workers))
+            if effective_workers == 1:
+                for q in pending:
+                    pred = _run_one(q)
+                    cached[q["id"]] = pred
+                    done_counter += 1
+                    with cache_path.open("a", encoding="utf-8", newline="\n") as f:
+                        f.write(json.dumps(pred, ensure_ascii=False) + "\n")
+                    status = "ABSTAIN" if pred["abstained"] else "ANSWER"
+                    print(
+                        f"  [{done_counter:02d}/{len(questions)}] {q['id']} ({q['category']:<13}) -> {status:<7} "
+                        f"cites={pred['citations'][:3]} retries={pred['retries_used']} dt={pred['elapsed_sec']:.1f}s",
+                        flush=True,
+                    )
             else:
-                res: RunResult = runner.run(q["question"])
-                pred = res.to_dict()
-                pred["question_id"] = qid
-                pred["category"] = q["category"]
-                cached[qid] = pred
-                # Persist immediately after each question so progress is never lost
-                with cache_path.open("a", encoding="utf-8", newline="\n") as f:
-                    f.write(json.dumps(pred, ensure_ascii=False) + "\n")
-                status = "ABSTAIN" if pred["abstained"] else "ANSWER"
-                print(
-                    f"  [{idx:02d}/{len(questions)}] {qid} ({q['category']:<13}) -> {status:<7} "
-                    f"cites={pred['citations'][:3]} retries={pred['retries_used']} dt={pred['elapsed_sec']:.1f}s"
-                )
+                with concurrent.futures.ThreadPoolExecutor(max_workers=effective_workers) as pool:
+                    fut_map = {pool.submit(_run_one, q): q for q in pending}
+                    for fut in concurrent.futures.as_completed(fut_map):
+                        q = fut_map[fut]
+                        pred = fut.result()
+                        with write_lock:
+                            cached[q["id"]] = pred
+                            done_counter += 1
+                            with cache_path.open("a", encoding="utf-8", newline="\n") as f:
+                                f.write(json.dumps(pred, ensure_ascii=False) + "\n")
+                            status = "ABSTAIN" if pred["abstained"] else "ANSWER"
+                            print(
+                                f"  [{done_counter:02d}/{len(questions)}] {q['id']} ({q['category']:<13}) -> {status:<7} "
+                                f"cites={pred['citations'][:3]} retries={pred['retries_used']} dt={pred['elapsed_sec']:.1f}s",
+                                flush=True,
+                            )
 
-            scored_rows.append(score_single_prediction(q, pred, corpus))
+        scored_rows = [score_single_prediction(q, cached[q["id"]], corpus) for q in questions]
 
         agg = aggregate_system_metrics(sys_key, scored_rows)
         summary_rows.append(agg)

@@ -164,7 +164,7 @@ class NaiveRAGBaseline:
         ctx_blocks: list[str] = []
         for idx, h in enumerate(hits, start=1):
             sec = self.corpus.by_id[h.section_id]
-            body = sec.text[:1600] + ("…" if len(sec.text) > 1600 else "")
+            body = sec.text[:3000] + ("…" if len(sec.text) > 3000 else "")
             ctx_blocks.append(f"=== 片段 {idx} [{sec.section_id}] {sec.heading} ===\n{body}")
 
         user_prompt = f"【检索到的手册片段】\n" + "\n\n".join(ctx_blocks) + f"\n\n【用户问题】\n{question}"

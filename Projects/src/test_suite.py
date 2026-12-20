@@ -26,6 +26,7 @@ class TestCourseBookVerifyAgentOffline(unittest.TestCase):
         st = self.corpus.stats()
         self.assertEqual(st["chapters"], 20)
         self.assertGreaterEqual(st["sections"], 240)
+        self.assertGreaterEqual(st["section_edges"], 35)
         self.assertGreater(st["chapter_edges"], 50)
         self.assertIn("ch08 §8.1.1", self.corpus.by_id)
         self.assertIn("ch18 §18.2", self.corpus.by_id)
@@ -34,7 +35,10 @@ class TestCourseBookVerifyAgentOffline(unittest.TestCase):
         self.assertEqual(canonicalize_section_id("ch8 §8.1.1"), "ch08 §8.1.1")
         self.assertEqual(canonicalize_section_id("§18.2"), "ch18 §18.2")
         self.assertEqual(canonicalize_section_id("[ch04 §4.6.1]"), "ch04 §4.6.1")
-        found = extract_citations_from_text("见 [ch18 §18.2] 与 [ch16 §16.1, ch17 §17.1]。")
+        self.assertIsNone(canonicalize_section_id("0.669762"))
+        found = extract_citations_from_text(
+            "softmax 权重为 [0.669762, 0.330238]，矩阵 [10, 20]，详见 [ch18 §18.2] 与 [ch16 §16.1, ch17 §17.1]。"
+        )
         self.assertEqual(found, ["ch18 §18.2", "ch16 §16.1", "ch17 §17.1"])
 
     def test_03_hybrid_retrieval_and_crossref(self) -> None:

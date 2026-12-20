@@ -57,7 +57,7 @@ def canonicalize_section_id(raw: str) -> str | None:
     if not raw:
         return None
     s = raw.strip().strip("[]()（） ")
-    # Pattern 1: explicit chXX + §/space + number or special tag
+    # Pattern 1: explicit chXX + §/space + number or special tag (chapter >= 1)
     m = re.match(
         r"^(?:ch)?(\d{1,2})\s*[§#:\-\s]\s*(?:§\s*)?(\d+\.\d+(?:\.\d+)?|summary|glossary|refs|0)$",
         s,
@@ -65,12 +65,16 @@ def canonicalize_section_id(raw: str) -> str | None:
     )
     if m:
         ch = int(m.group(1))
+        if ch < 1 or ch > 99:
+            return None
         sec = m.group(2).lower()
         return f"ch{ch:02d} §{sec}"
-    # Pattern 2: bare §8.1.1 or 8.1.1 -> infer chapter from leading integer
-    m2 = re.match(r"^§?\s*(\d{1,2})\.(\d+(?:\.\d+)?)$", s)
+    # Pattern 2: explicit §8.1.1 (require leading § so plain decimals like 0.67 are never matched)
+    m2 = re.match(r"^§\s*(\d{1,2})\.(\d{1,2}(?:\.\d{1,2})?)$", s)
     if m2:
         ch = int(m2.group(1))
+        if ch < 1 or ch > 99:
+            return None
         return f"ch{ch:02d} §{ch}.{m2.group(2)}"
     return None
 
@@ -79,9 +83,10 @@ def extract_citations_from_text(text: str) -> list[str]:
     """Extract all bracketed citations like [ch08 §8.1.1] from generated text."""
     found: list[str] = []
     seen: set[str] = set()
-    # Match anything inside [...] that looks like a section reference
-    for bracket in re.findall(r"\[([^\[\]\n]{3,40})\]", text):
-        # Support comma/semicolon-separated citations inside one bracket: [ch08 §8.1.1, ch09 §9.2]
+    # Match [...] containing 'ch' or '§' so numeric vectors like [0.67, 0.33] are ignored
+    for bracket in re.findall(r"\[([^\[\]\n]{3,50})\]", text):
+        if "§" not in bracket and "ch" not in bracket.lower():
+            continue
         for part in re.split(r"[,;、，；]+", bracket):
             cand = canonicalize_section_id(part)
             if cand and cand not in seen:
@@ -231,7 +236,7 @@ class HandbookCorpus:
 
             sec_refs: list[str] = []
             for raw_sec in SECTION_REF_RE.findall(text):
-                norm = canonicalize_section_id(raw_sec)
+                norm = canonicalize_section_id(f"§{raw_sec}")
                 if norm and norm not in sec_refs:
                     sec_refs.append(norm)
 

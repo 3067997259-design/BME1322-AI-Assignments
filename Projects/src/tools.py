@@ -68,7 +68,7 @@ def extract_query_hints(query: str) -> tuple[set[int], set[str]]:
     sec_hints: set[str] = set()
     for m in SECTION_HINT_RE.finditer(query):
         sec_str = m.group(2)
-        norm = canonicalize_section_id(sec_str)
+        norm = canonicalize_section_id(f"§{sec_str}")
         if norm:
             sec_hints.add(norm)
             ch_hints.add(int(norm[2:4]))
@@ -469,19 +469,27 @@ class HandbookToolkit:
             if len(results) >= max_targets:
                 return results
 
-        # Priority 2: explicit cross-chapter links -> pick top matching section inside target chapter
+        # Priority 2: explicit cross-chapter links -> pick top substantive section inside target chapter (prefer non-intro/non-summary)
         for target_ch in self.corpus.chapter_edges.get(sec.section_id, []):
             if len(results) >= max_targets:
                 break
             q_eff = query.strip() or sec.heading
             ch_hits = self.retriever.hybrid_search(
-                query=q_eff, top_k=2, chapter_filter=target_ch, use_query_hints=False
+                query=q_eff, top_k=5, chapter_filter=target_ch, use_query_hints=False
             )
+            chosen = None
             for h in ch_hits:
-                if h.section_id not in seen:
-                    seen.add(h.section_id)
-                    results.append(h)
+                if h.section_id not in seen and not h.section_id.endswith(("§0", "§summary", "§glossary", "§refs")):
+                    chosen = h
                     break
+            if chosen is None:
+                for h in ch_hits:
+                    if h.section_id not in seen:
+                        chosen = h
+                        break
+            if chosen is not None:
+                seen.add(chosen.section_id)
+                results.append(chosen)
 
         return results
 

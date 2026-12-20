@@ -69,6 +69,7 @@ class LLMConfig:
     temperature: float = 0.0
     timeout_sec: float = 60.0
     max_retries: int = 3
+    disable_thinking: bool = True
 
     @classmethod
     def from_env(
@@ -86,9 +87,12 @@ class LLMConfig:
         model = (
             model_override or os.environ.get("OPENAI_MODEL", "gpt-4o-mini")
         ).strip()
+        disable_thinking_raw = os.environ.get("OPENAI_DISABLE_THINKING", "true").strip().lower()
+        disable_thinking = disable_thinking_raw not in {"0", "false", "no", "off"}
         return cls(
             api_key=api_key,
             base_url=base_url,
             model=model,
             temperature=temperature,
+            disable_thinking=disable_thinking,
         )

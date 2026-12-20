@@ -1,6 +1,10 @@
 # BME1322-AI-Assignments
 BME1322 Artificial Intelligence coursework
 
+## Final Project
+
+- [CourseBook-VerifyAgent：课程共建手册可溯源防幻觉问答智能体](Projects/report.md)（[项目计划书](Projects/proposal.md)｜[复现说明](Projects/README.md)｜[语料与数据说明](Projects/data.md)｜[AI 使用声明](Projects/ai-usage.md)）：五步闭环核验智能体（BM25+TF-IDF 混合检索、跨章链接图谱展开、AST 安全算例计算器、证据账本状态保持与两级核验），72 题分层评测对照 4 基线与 2 消融（拒答 F1 1.000、要点覆盖 0.974、跨章要点覆盖 0.981、非法引文率 0.000）。
+
 ## 作业
 
 - [Assignment 5：皮肤镜图像七分类、训练复现与热图归因](assignment5/report.md)：MLP/CNN/ViT 三结构 × 3 种子复现核对、独立推理与验证集温度缩放校准、选择性预测、自实现 Grad-CAM 与 Attention Rollout 及三项消融；[四题讨论](assignment5/analysis.md)

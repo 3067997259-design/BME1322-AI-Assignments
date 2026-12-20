@@ -31,7 +31,8 @@ PLANNER_SYSTEM_PROMPT = """你是 BME1322 课程学习手册智能体的规划�
   "calc_expressions": ["仅当问题本身给出具体数字可直接求值时填写纯数学表达式，如 0.95**10 * (-50)；否则留空数组"]
 }
 规则：
-- 若问题对比多个概念或涉及跨章机制（如 RNN/CNN/Transformer、MDP/RL、HMM/DBN、梯度消失/注意力），将 sub_queries 拆成 2–3 条并设 needs_crossref=true。
+- 若问题对比多个概念或涉及跨章机制（如“结合第 A 章与第 B 章…”），必须为每个独立概念/章节各写一条独立子查询（每条只提对应那一章），并设 needs_crossref=true。
+- 若问题要求代入数字计算、核验具体数值结果或复算算例（如后验概率、折现值、softmax、参数量、准确率等），必须设 needs_calc=true；能直接写出的算式填入 calc_expressions。
 - 只输出 JSON，不要附加解释文本。"""
 
 
@@ -262,7 +263,7 @@ class CourseBookVerifyAgent:
             exprs = list(plan.get("calc_expressions", []))
             if not exprs and ledger.evidence:
                 # Ask lightweight extractor to produce AST expressions grounded in retrieved formulas
-                ctx = ledger.format_context_for_llm(max_sections=4, per_section_chars=1200)
+                ctx = ledger.format_context_for_llm(max_sections=4, per_section_chars=3000)
                 t0 = time.perf_counter()
                 cres = self.llm.chat(
                     messages=[
@@ -312,7 +313,7 @@ class CourseBookVerifyAgent:
         audit_feedback: str = "",
     ) -> tuple[str, int, int]:
         t0 = time.perf_counter()
-        ctx = ledger.format_context_for_llm(max_sections=7, per_section_chars=1500)
+        ctx = ledger.format_context_for_llm(max_sections=7, per_section_chars=3000)
         allowed_ids = ", ".join(f"[{e.section_id}]" for e in ledger.ranked_evidence(limit=7))
         extra_notes = "\n".join(f"- {n}" for n in ledger.audit_notes[-4:])
 
@@ -411,9 +412,11 @@ class CourseBookVerifyAgent:
                 can_retry=can_retry,
                 enable_hard_gate=self.config.enable_hard_citation_gate,
             )
-            # Account for verifier LLM call if it didn't short-circuit at hard gate
-            if not (self.config.enable_hard_citation_gate and not is_abstention_text(draft) and (ver.invalid_citations or ver.ungrounded_citations or not ver.citations_found)):
+            # Account for verifier LLM call and exact token usage
+            if ver.llm_called:
                 calls_sum += 1
+                pt_sum += ver.prompt_tokens
+                ct_sum += ver.completion_tokens
             ledger.add_trace(
                 round_idx,
                 "Step4_Verify",

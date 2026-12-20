@@ -47,6 +47,9 @@ class VerificationReport:
     reason: str = ""
     missing_gap: str = ""
     rewrite_query: str = ""
+    prompt_tokens: int = 0
+    completion_tokens: int = 0
+    llm_called: bool = False
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -138,7 +141,7 @@ class TwoStageVerifier:
                 )
 
         # Stage 2: LLM grounding & coverage audit against ledger context
-        context_text = ledger.format_context_for_llm(max_sections=7, per_section_chars=1400)
+        context_text = ledger.format_context_for_llm(max_sections=7, per_section_chars=3000)
         user_prompt = (
             f"【用户问题】\n{question}\n\n"
             f"【已检索手册证据与算例核验】\n{context_text}\n\n"
@@ -173,6 +176,9 @@ class TwoStageVerifier:
                     reason=reason or "草稿倾向拒答，先尝试改写重检",
                     missing_gap=missing_gap,
                     rewrite_query=rewrite_query,
+                    prompt_tokens=res.prompt_tokens,
+                    completion_tokens=res.completion_tokens,
+                    llm_called=True,
                 )
             return VerificationReport(
                 decision="ABSTAIN",
@@ -183,6 +189,9 @@ class TwoStageVerifier:
                 reason=reason or "核验确认当前手册依据不足，执行规范拒答",
                 missing_gap=missing_gap,
                 rewrite_query="",
+                prompt_tokens=res.prompt_tokens,
+                completion_tokens=res.completion_tokens,
+                llm_called=True,
             )
 
         if supported and verdict == "pass":
@@ -193,6 +202,9 @@ class TwoStageVerifier:
                 ungrounded_citations=ungrounded,
                 supported=True,
                 reason=reason or "证据覆盖充分且引文全部合法",
+                prompt_tokens=res.prompt_tokens,
+                completion_tokens=res.completion_tokens,
+                llm_called=True,
             )
 
         if verdict == "retry" and can_retry:
@@ -205,6 +217,9 @@ class TwoStageVerifier:
                 reason=reason or "证据覆盖不完整，触发改写重检",
                 missing_gap=missing_gap,
                 rewrite_query=rewrite_query or question,
+                prompt_tokens=res.prompt_tokens,
+                completion_tokens=res.completion_tokens,
+                llm_called=True,
             )
 
         # Cannot retry further or verdict is abstain -> abstain safely
@@ -217,4 +232,7 @@ class TwoStageVerifier:
             reason=reason or "经核验手册依据不足，拒绝无依据作答",
             missing_gap=missing_gap,
             rewrite_query="",
+            prompt_tokens=res.prompt_tokens,
+            completion_tokens=res.completion_tokens,
+            llm_called=True,
         )

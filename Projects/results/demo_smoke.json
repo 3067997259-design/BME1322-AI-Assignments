@@ -1,0 +1,768 @@
+[
+  {
+    "system_name": "Ours_VerifyAgent",
+    "question": "根据手册，第 18 章 Transformer 相比第 16 章提到的 RNN 梯度消失以及第 17 章 CNN 的局部感受野分别解决了什么局限？请标明出处。",
+    "answer": "[✓] 根据手册已采信证据，第 18 章 Transformer 针对两类局限的回应如下：\n\n## 一、针对 RNN 的梯度消失/长期依赖问题\n\n- RNN 通过隐藏状态逐时间步传递信息，反向传播时需连乘各时间步局部导数，该乘积取决于循环权重与激活函数，可能使跨时间步梯度消失或爆炸，导致长期依赖难以学习；LSTM/GRU 的门控机制改善了梯度流动，但未彻底解决 [ch18 §18.1]。\n- Transformer 通过**自注意力机制 (Self-Attention)** 直接建模序列中任意两个位置之间的关系，**绕过了梯度逐步传递的限制**，从而回避了上述连乘导致的梯度消失/爆炸路径 [ch18 §18.1]。\n- 本章小结同样指出：RNN 因串行计算和梯度消失而难以捕捉长距离依赖，而自注意力用查询与可见位置的键做缩放点积、softmax 归一化后汇总值向量，实现长距离依赖的直接建模 [ch18 §summary]。\n\n## 二、针对 CNN 的局部感受野问题\n\n- CNN 擅长处理空间数据，但在序列建模（如医学报告生成、蛋白质序列分析）中**感受野有限，难以捕捉长距离依赖** [ch18 §0]；第 17 章小结亦指出 CNN 处理文本、基因序列等序列数据时卷积感受野有限 [ch17 §summary]。\n- Transformer 的自注意力直接建模任意两个位置之间的关系，**编码器的双向自注意力中每个位置都能\"看到\"整个输入序列，实现全局上下文建模**；解码器自注意力则受因果掩码限制，只能关注自身及之前的位置 [ch18 §18.1]；小结重申编码器双向自注意力可关注完整输入序列、实现全局上下文建模 [ch18 §summary]。\n\n## 三、附带说明（并行性）\n\n- RNN 在同一序列内存在时间步间递归依赖，限制了位置间并行计算；Transformer 主干移除时间递归，训练时可并行计算各位置的注意力（自回归生成仍通常逐词元进行）[ch18 §18.1]。\n\n**出处汇总**：[ch18 §18.1]、[ch18 §0]、[ch18 §summary]、[ch17 §summary]。",
+    "abstained": false,
+    "citations": [
+      "ch18 §18.1",
+      "ch18 §summary",
+      "ch18 §0",
+      "ch17 §summary"
+    ],
+    "retrieved_sections": [
+      "ch18 §18.1",
+      "ch18 §0",
+      "ch18 §summary",
+      "ch17 §summary",
+      "ch17 §0",
+      "ch17 §17.2",
+      "ch16 §0",
+      "ch18 §18.4",
+      "ch17 §17.3",
+      "ch16 §16.1.3"
+    ],
+    "steps_count": 8,
+    "retries_used": 0,
+    "elapsed_sec": 6.033,
+    "prompt_tokens": 7403,
+    "completion_tokens": 627,
+    "llm_calls": 3,
+    "metadata": {
+      "verification": {
+        "decision": "PASS",
+        "citations_found": [
+          "ch18 §18.1",
+          "ch18 §summary",
+          "ch18 §0",
+          "ch17 §summary"
+        ],
+        "invalid_citations": [],
+        "ungrounded_citations": [],
+        "supported": true,
+        "reason": "草稿对RNN梯度消失与CNN感受野局限的回应及出处均与证据一致，无编造。",
+        "missing_gap": "",
+        "rewrite_query": ""
+      },
+      "ledger": {
+        "session_id": "default",
+        "query_history": [
+          "根据手册，第 18 章 Transformer 相比第 16 章提到的 RNN 梯度消失以及第 17 章 CNN 的局部感受野分别解决了什么局限？请标明出处。"
+        ],
+        "rewritten_queries": [
+          "第18章 Transformer 自注意力机制 解决 RNN 梯度消失 长程依赖",
+          "第16章 RNN 梯度消失 长程依赖 局限",
+          "第17章 CNN 局部感受野 局限 全局依赖"
+        ],
+        "retries_used": 0,
+        "evidence_count": 11,
+        "evidence": [
+          {
+            "section_id": "ch18 §18.1",
+            "heading": "18.1 从 RNN 到 Transformer",
+            "chapter_num": 18,
+            "line_range": "L8-L15",
+            "score": 0.036522,
+            "bm25_score": 76.1245,
+            "cosine_score": 0.1943,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch18 §0",
+            "heading": "第18章 导言",
+            "chapter_num": 18,
+            "line_range": "L1-L7",
+            "score": 0.036266,
+            "bm25_score": 56.181,
+            "cosine_score": 0.2015,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch18 §summary",
+            "heading": "本章小结",
+            "chapter_num": 18,
+            "line_range": "L129-L131",
+            "score": 0.036002,
+            "bm25_score": 69.9092,
+            "cosine_score": 0.1815,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch17 §summary",
+            "heading": "本章小结",
+            "chapter_num": 17,
+            "line_range": "L186-L188",
+            "score": 0.035754,
+            "bm25_score": 28.1472,
+            "cosine_score": 0.0954,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch17 §0",
+            "heading": "第17章 导言",
+            "chapter_num": 17,
+            "line_range": "L1-L7",
+            "score": 0.035514,
+            "bm25_score": 21.6536,
+            "cosine_score": 0.1177,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch17 §17.2",
+            "heading": "17.2 卷积运算",
+            "chapter_num": 17,
+            "line_range": "L14-L75",
+            "score": 0.03501,
+            "bm25_score": 22.3087,
+            "cosine_score": 0.0666,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch16 §0",
+            "heading": "第16章 导言",
+            "chapter_num": 16,
+            "line_range": "L1-L7",
+            "score": 0.034835,
+            "bm25_score": 14.9588,
+            "cosine_score": 0.1034,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch18 §18.4",
+            "heading": "18.4 Transformer 架构",
+            "chapter_num": 18,
+            "line_range": "L86-L91",
+            "score": 0.034769,
+            "bm25_score": 50.1247,
+            "cosine_score": 0.1448,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch17 §17.3",
+            "heading": "17.3 池化操作",
+            "chapter_num": 17,
+            "line_range": "L76-L114",
+            "score": 0.033857,
+            "bm25_score": 19.3568,
+            "cosine_score": 0.0578,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch16 §16.1.3",
+            "heading": "16.1.3 反向传播计算示例",
+            "chapter_num": 16,
+            "line_range": "L67-L105",
+            "score": 0.033631,
+            "bm25_score": 18.5893,
+            "cosine_score": 0.048,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch17 §17.4.2",
+            "heading": "17.4.2 AlexNet (2012)",
+            "chapter_num": 17,
+            "line_range": "L123-L126",
+            "score": 0.032002,
+            "bm25_score": 31.3182,
+            "cosine_score": 0.0896,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          }
+        ],
+        "expanded_crossrefs": [
+          "ch18 §0",
+          "ch18 §18.1"
+        ],
+        "calc_records": [],
+        "audit_notes": [],
+        "traces": [
+          {
+            "round": 0,
+            "step": "Step1_Plan",
+            "tool": "planner_llm",
+            "args": {
+              "round": 0,
+              "feedback": false
+            },
+            "summary": "intent=cross_chapter, sub_queries=['第18章 Transformer 自注意力机制 解决 RNN 梯度消失 长程依赖', '第16章 RNN 梯度消失 长程依赖 局限', '第17章 CNN 局部感受野 局限 全局依赖'], crossref=True, calc=False",
+            "elapsed_ms": 2966.0
+          },
+          {
+            "round": 0,
+            "step": "Step2_Retrieve",
+            "tool": "hybrid_search",
+            "args": {
+              "query": "第18章 Transformer 自注意力机制 解决 RNN 梯度消失 长程依赖",
+              "top_k": 4
+            },
+            "summary": "返回 ['ch18 §18.1', 'ch18 §0', 'ch18 §summary'], 新增入账 ['ch18 §18.1', 'ch18 §0', 'ch18 §summary', 'ch18 §18.4']",
+            "elapsed_ms": 20.94
+          },
+          {
+            "round": 0,
+            "step": "Step2_Retrieve",
+            "tool": "hybrid_search",
+            "args": {
+              "query": "第16章 RNN 梯度消失 长程依赖 局限",
+              "top_k": 4
+            },
+            "summary": "返回 ['ch16 §0', 'ch16 §16.1.3', 'ch18 §18.1'], 新增入账 ['ch16 §0', 'ch16 §16.1.3', 'ch17 §17.4.2']",
+            "elapsed_ms": 20.01
+          },
+          {
+            "round": 0,
+            "step": "Step2_Retrieve",
+            "tool": "hybrid_search",
+            "args": {
+              "query": "第17章 CNN 局部感受野 局限 全局依赖",
+              "top_k": 4
+            },
+            "summary": "返回 ['ch17 §summary', 'ch17 §0', 'ch17 §17.2'], 新增入账 ['ch17 §summary', 'ch17 §0', 'ch17 §17.2', 'ch17 §17.3']",
+            "elapsed_ms": 19.89
+          },
+          {
+            "round": 0,
+            "step": "Step2_CrossRef",
+            "tool": "follow_crossref",
+            "args": {
+              "section_id": "ch18 §18.1"
+            },
+            "summary": "沿引用图谱展开 ['ch16 §16.1.3'], 新增 []",
+            "elapsed_ms": 23.88
+          },
+          {
+            "round": 0,
+            "step": "Step2_CrossRef",
+            "tool": "follow_crossref",
+            "args": {
+              "section_id": "ch18 §0"
+            },
+            "summary": "沿引用图谱展开 ['ch17 §17.4.2'], 新增 []",
+            "elapsed_ms": 27.96
+          },
+          {
+            "round": 0,
+            "step": "Step3_Synthesize",
+            "tool": "synthesizer_llm",
+            "args": {
+              "evidence_used": 7
+            },
+            "summary": "生成草稿 (911 字符)",
+            "elapsed_ms": 2065.15
+          },
+          {
+            "round": 0,
+            "step": "Step4_Verify",
+            "tool": "two_stage_verifier",
+            "args": {
+              "can_retry": true
+            },
+            "summary": "decision=PASS | 草稿对RNN梯度消失与CNN感受野局限的回应及出处均与证据一致，无编造。",
+            "elapsed_ms": 888.76
+          }
+        ]
+      }
+    }
+  },
+  {
+    "system_name": "Ours_VerifyAgent",
+    "question": "在手册第 18 章 2 个词且 d_k=2 的自注意力数值示例中，给定 Q=K=[[1,0],[0,1]], V=[10,20]，请核验缩放点积、softmax 权重和最终加权输出，并标注小节出处。",
+    "answer": "[✓] 依据手册 [ch18 §18.2] 的 2 词、$d_k=2$ 数值示例，逐步核验如下：\n\n**已知**：$Q=K=\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}$，$V=\\begin{bmatrix}10\\\\20\\end{bmatrix}$，$d_k=2$。\n\n**1. 缩放点积分数**（公式 $\\text{scores}=\\dfrac{QK^T}{\\sqrt{d_k}}$）\n$$QK^T=\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix},\\qquad \\frac{1}{\\sqrt{2}}\\approx 0.707107$$\n$$\\text{scores}=\\begin{bmatrix}0.707107&0\\\\0&0.707107\\end{bmatrix}$$\n（手册示例中记为 $\\begin{bmatrix}0.71&0\\\\0&0.71\\end{bmatrix}$，为四舍五入值。）\n\n**2. softmax 权重**（沿键维度逐行归一化）\n- 第一行：$\\dfrac{e^{0.707107}}{e^{0.707107}+e^{0}}\\approx 0.669762$，$\\dfrac{e^{0}}{e^{0.707107}+e^{0}}\\approx 0.330238$\n- 第二行对称：$0.330238,\\ 0.669762$\n\n$$\\text{weights}\\approx\\begin{bmatrix}0.669762&0.330238\\\\0.330238&0.669762\\end{bmatrix}$$\n（手册示例记为 $\\begin{bmatrix}0.67&0.33\\\\0.33&0.67\\end{bmatrix}$，与精确值一致。）\n\n**3. 加权求和输出**（$\\text{output}=\\text{weights}\\cdot V$）\n$$\\text{output}=\\begin{bmatrix}0.669762\\times10+0.330238\\times20\\\\0.330238\\times10+0.669762\\times20\\end{bmatrix}\\approx\\begin{bmatrix}13.3024\\\\16.6976\\end{bmatrix}$$\n（手册示例记为 $\\begin{bmatrix}13.3\\\\16.7\\end{bmatrix}$，核验一致。）\n\n**结论**：缩放点积、softmax 权重与加权输出均与手册 [ch18 §18.2] 示例吻合；第一个词的表示更多聚合自身（约 0.67）并吸收第二个词的部分信息（约 0.33）。手册同时提示，注意力权重是中间聚合系数，不能单独作为因果解释 [ch18 §18.2]。",
+    "abstained": false,
+    "citations": [
+      "ch18 §18.2"
+    ],
+    "retrieved_sections": [
+      "ch18 §summary",
+      "ch18 §18.2",
+      "ch18 §18.4",
+      "ch18 §18.1",
+      "ch03 §3.2.4",
+      "ch18 §18.3"
+    ],
+    "steps_count": 10,
+    "retries_used": 0,
+    "elapsed_sec": 4.784,
+    "prompt_tokens": 8499,
+    "completion_tokens": 731,
+    "llm_calls": 3,
+    "metadata": {
+      "verification": {
+        "decision": "PASS",
+        "citations_found": [
+          "ch18 §18.2"
+        ],
+        "invalid_citations": [],
+        "ungrounded_citations": [],
+        "supported": true,
+        "reason": "草稿的缩放点积、softmax权重与加权输出均与ch18 §18.2示例及计算器结果一致，出处正确。",
+        "missing_gap": "",
+        "rewrite_query": ""
+      },
+      "ledger": {
+        "session_id": "default",
+        "query_history": [
+          "在手册第 18 章 2 个词且 d_k=2 的自注意力数值示例中，给定 Q=K=[[1,0],[0,1]], V=[10,20]，请核验缩放点积、softmax 权重和最终加权输出，并标注小节出处。"
+        ],
+        "rewritten_queries": [
+          "ch18 自注意力 数值示例 缩放点积 softmax 加权输出",
+          "scaled dot-product attention d_k=2 softmax weights example"
+        ],
+        "retries_used": 0,
+        "evidence_count": 6,
+        "evidence": [
+          {
+            "section_id": "ch18 §summary",
+            "heading": "本章小结",
+            "chapter_num": 18,
+            "line_range": "L129-L131",
+            "score": 0.036787,
+            "bm25_score": 65.1733,
+            "cosine_score": 0.1669,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch18 §18.2",
+            "heading": "18.2 自注意力机制",
+            "chapter_num": 18,
+            "line_range": "L16-L74",
+            "score": 0.036258,
+            "bm25_score": 64.9182,
+            "cosine_score": 0.1359,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch18 §18.4",
+            "heading": "18.4 Transformer 架构",
+            "chapter_num": 18,
+            "line_range": "L86-L91",
+            "score": 0.035746,
+            "bm25_score": 33.0946,
+            "cosine_score": 0.0757,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch18 §18.1",
+            "heading": "18.1 从 RNN 到 Transformer",
+            "chapter_num": 18,
+            "line_range": "L8-L15",
+            "score": 0.03455,
+            "bm25_score": 29.0999,
+            "cosine_score": 0.0551,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch03 §3.2.4",
+            "heading": "3.2.4 完整求解流程：地图着色 Running Example",
+            "chapter_num": 3,
+            "line_range": "L177-L199",
+            "score": 0.031754,
+            "bm25_score": 10.7265,
+            "cosine_score": 0.0587,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch18 §18.3",
+            "heading": "18.3 多头注意力",
+            "chapter_num": 18,
+            "line_range": "L75-L85",
+            "score": 0.031754,
+            "bm25_score": 11.3257,
+            "cosine_score": 0.0474,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          }
+        ],
+        "expanded_crossrefs": [
+          "ch18 §18.2",
+          "ch18 §summary"
+        ],
+        "calc_records": [
+          {
+            "expression": "1/sqrt(2)",
+            "ok": true,
+            "result": 0.707107,
+            "error": null
+          },
+          {
+            "expression": "exp(1/sqrt(2))/(exp(1/sqrt(2))+exp(0))",
+            "ok": true,
+            "result": 0.669762,
+            "error": null
+          },
+          {
+            "expression": "exp(0)/(exp(1/sqrt(2))+exp(0))",
+            "ok": true,
+            "result": 0.330238,
+            "error": null
+          }
+        ],
+        "audit_notes": [],
+        "traces": [
+          {
+            "round": 0,
+            "step": "Step1_Plan",
+            "tool": "planner_llm",
+            "args": {
+              "round": 0,
+              "feedback": false
+            },
+            "summary": "intent=numeric_calc, sub_queries=['ch18 自注意力 数值示例 缩放点积 softmax 加权输出', 'scaled dot-product attention d_k=2 softmax weights example'], crossref=True, calc=True",
+            "elapsed_ms": 1745.47
+          },
+          {
+            "round": 0,
+            "step": "Step2_Retrieve",
+            "tool": "hybrid_search",
+            "args": {
+              "query": "ch18 自注意力 数值示例 缩放点积 softmax 加权输出",
+              "top_k": 4
+            },
+            "summary": "返回 ['ch18 §summary', 'ch18 §18.2', 'ch18 §18.4'], 新增入账 ['ch18 §summary', 'ch18 §18.2', 'ch18 §18.4', 'ch18 §18.1']",
+            "elapsed_ms": 32.62
+          },
+          {
+            "round": 0,
+            "step": "Step2_Retrieve",
+            "tool": "hybrid_search",
+            "args": {
+              "query": "scaled dot-product attention d_k=2 softmax weights example",
+              "top_k": 4
+            },
+            "summary": "返回 ['ch18 §18.2', 'ch03 §3.2.4', 'ch18 §18.3'], 新增入账 ['ch03 §3.2.4', 'ch18 §18.3']",
+            "elapsed_ms": 31.7
+          },
+          {
+            "round": 0,
+            "step": "Step2_CrossRef",
+            "tool": "follow_crossref",
+            "args": {
+              "section_id": "ch18 §summary"
+            },
+            "summary": "沿引用图谱展开 [], 新增 []",
+            "elapsed_ms": 0.06
+          },
+          {
+            "round": 0,
+            "step": "Step2_CrossRef",
+            "tool": "follow_crossref",
+            "args": {
+              "section_id": "ch18 §18.2"
+            },
+            "summary": "沿引用图谱展开 [], 新增 []",
+            "elapsed_ms": 0.01
+          },
+          {
+            "round": 0,
+            "step": "Step2_Calc",
+            "tool": "calc_verify",
+            "args": {
+              "expression": "1/sqrt(2)"
+            },
+            "summary": "ok=True, result=0.707107",
+            "elapsed_ms": 0.22
+          },
+          {
+            "round": 0,
+            "step": "Step2_Calc",
+            "tool": "calc_verify",
+            "args": {
+              "expression": "exp(1/sqrt(2))/(exp(1/sqrt(2))+exp(0))"
+            },
+            "summary": "ok=True, result=0.669762",
+            "elapsed_ms": 0.12
+          },
+          {
+            "round": 0,
+            "step": "Step2_Calc",
+            "tool": "calc_verify",
+            "args": {
+              "expression": "exp(0)/(exp(1/sqrt(2))+exp(0))"
+            },
+            "summary": "ok=True, result=0.330238",
+            "elapsed_ms": 0.06
+          },
+          {
+            "round": 0,
+            "step": "Step3_Synthesize",
+            "tool": "synthesizer_llm",
+            "args": {
+              "evidence_used": 6
+            },
+            "summary": "生成草稿 (1173 字符)",
+            "elapsed_ms": 1691.04
+          },
+          {
+            "round": 0,
+            "step": "Step4_Verify",
+            "tool": "two_stage_verifier",
+            "args": {
+              "can_retry": true
+            },
+            "summary": "decision=PASS | 草稿的缩放点积、softmax权重与加权输出均与ch18 §18.2示例及计算器结果一致，出处正确。",
+            "elapsed_ms": 1282.83
+          }
+        ]
+      }
+    }
+  },
+  {
+    "system_name": "Ours_VerifyAgent",
+    "question": "根据 BME1322 课程手册第 19 章，请给出 DeepSeek-R1 论文中 GRPO（组相对策略优化）的目标函数公式及对应小节编号。",
+    "answer": "[⊘] 手册依据不足：证据仅含第19章导言，未提及DeepSeek-R1或GRPO，草稿正确指出依据不足，未编造内容。。\n已检索并核验的最相关章节：[ch19 §0]（第19章 导言）、[ch10 §10.1.1]（10.1.1 为什么需要策略梯度？）、[ch12 §12.2.2]（12.2.2 软间隔 SVM），均未找到直接支持该问题核心前提或结论的原文依据，故不作无根据推断。",
+    "abstained": true,
+    "citations": [],
+    "retrieved_sections": [
+      "ch19 §0",
+      "ch10 §10.1.1",
+      "ch12 §12.2.2",
+      "ch04 §4.3.2",
+      "ch04 §0",
+      "ch04 §4.7.4",
+      "ch02 §2.4.1",
+      "ch16 §16.1.1",
+      "ch18 §18.5",
+      "ch09 §9.2.2"
+    ],
+    "steps_count": 7,
+    "retries_used": 0,
+    "elapsed_sec": 3.159,
+    "prompt_tokens": 7092,
+    "completion_tokens": 242,
+    "llm_calls": 3,
+    "metadata": {
+      "verification": {
+        "decision": "ABSTAIN",
+        "citations_found": [
+          "ch19 §0"
+        ],
+        "invalid_citations": [],
+        "ungrounded_citations": [],
+        "supported": false,
+        "reason": "证据仅含第19章导言，未提及DeepSeek-R1或GRPO，草稿正确指出依据不足，未编造内容。",
+        "missing_gap": "",
+        "rewrite_query": ""
+      },
+      "ledger": {
+        "session_id": "default",
+        "query_history": [
+          "根据 BME1322 课程手册第 19 章，请给出 DeepSeek-R1 论文中 GRPO（组相对策略优化）的目标函数公式及对应小节编号。"
+        ],
+        "rewritten_queries": [
+          "DeepSeek-R1 GRPO 组相对策略优化 目标函数 公式",
+          "ch19 GRPO objective function formula DeepSeek-R1"
+        ],
+        "retries_used": 0,
+        "evidence_count": 10,
+        "evidence": [
+          {
+            "section_id": "ch19 §0",
+            "heading": "第19章 导言",
+            "chapter_num": 19,
+            "line_range": "L1-L7",
+            "score": 0.036522,
+            "bm25_score": 4.8617,
+            "cosine_score": 0.0446,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch10 §10.1.1",
+            "heading": "10.1.1 为什么需要策略梯度？",
+            "chapter_num": 10,
+            "line_range": "L12-L17",
+            "score": 0.032787,
+            "bm25_score": 22.5251,
+            "cosine_score": 0.0425,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch12 §12.2.2",
+            "heading": "12.2.2 软间隔 SVM",
+            "chapter_num": 12,
+            "line_range": "L119-L149",
+            "score": 0.032002,
+            "bm25_score": 20.9542,
+            "cosine_score": 0.0393,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch04 §4.3.2",
+            "heading": "4.3.2 伪代码",
+            "chapter_num": 4,
+            "line_range": "L128-L154",
+            "score": 0.031514,
+            "bm25_score": 4.4604,
+            "cosine_score": 0.0444,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch04 §0",
+            "heading": "第4章 导言",
+            "chapter_num": 4,
+            "line_range": "L1-L10",
+            "score": 0.031514,
+            "bm25_score": 14.8926,
+            "cosine_score": 0.0417,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch04 §4.7.4",
+            "heading": "4.7.4 生物医学应用：癌症适应性治疗",
+            "chapter_num": 4,
+            "line_range": "L311-L326",
+            "score": 0.031498,
+            "bm25_score": 20.9003,
+            "cosine_score": 0.0392,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch02 §2.4.1",
+            "heading": "2.4.1 核心工具：启发函数 (Heuristic Function, $h(n)$)",
+            "chapter_num": 2,
+            "line_range": "L288-L303",
+            "score": 0.031498,
+            "bm25_score": 4.7477,
+            "cosine_score": 0.0357,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch16 §16.1.1",
+            "heading": "16.1.1 损失函数 (Loss Function)",
+            "chapter_num": 16,
+            "line_range": "L12-L27",
+            "score": 0.031258,
+            "bm25_score": 4.772,
+            "cosine_score": 0.0348,
+            "source_tool": "hybrid_search",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch18 §18.5",
+            "heading": "18.5 位置编码",
+            "chapter_num": 18,
+            "line_range": "L92-L114",
+            "score": 0.02879,
+            "bm25_score": 14.1642,
+            "cosine_score": 0.0267,
+            "source_tool": "follow_crossref(ch19 §0)",
+            "round_added": 0
+          },
+          {
+            "section_id": "ch09 §9.2.2",
+            "heading": "9.2.2 Q-Learning 更新规则",
+            "chapter_num": 9,
+            "line_range": "L40-L126",
+            "score": 0.025327,
+            "bm25_score": 12.484,
+            "cosine_score": 0.016,
+            "source_tool": "follow_crossref(ch10 §10.1.1)",
+            "round_added": 0
+          }
+        ],
+        "expanded_crossrefs": [
+          "ch10 §10.1.1",
+          "ch19 §0"
+        ],
+        "calc_records": [],
+        "audit_notes": [],
+        "traces": [
+          {
+            "round": 0,
+            "step": "Step1_Plan",
+            "tool": "planner_llm",
+            "args": {
+              "round": 0,
+              "feedback": false
+            },
+            "summary": "intent=single_fact, sub_queries=['DeepSeek-R1 GRPO 组相对策略优化 目标函数 公式', 'ch19 GRPO objective function formula DeepSeek-R1'], crossref=True, calc=False",
+            "elapsed_ms": 696.39
+          },
+          {
+            "round": 0,
+            "step": "Step2_Retrieve",
+            "tool": "hybrid_search",
+            "args": {
+              "query": "DeepSeek-R1 GRPO 组相对策略优化 目标函数 公式",
+              "top_k": 4
+            },
+            "summary": "返回 ['ch10 §10.1.1', 'ch12 §12.2.2', 'ch04 §0'], 新增入账 ['ch10 §10.1.1', 'ch12 §12.2.2', 'ch04 §0', 'ch04 §4.7.4']",
+            "elapsed_ms": 23.17
+          },
+          {
+            "round": 0,
+            "step": "Step2_Retrieve",
+            "tool": "hybrid_search",
+            "args": {
+              "query": "ch19 GRPO objective function formula DeepSeek-R1",
+              "top_k": 4
+            },
+            "summary": "返回 ['ch19 §0', 'ch04 §4.3.2', 'ch02 §2.4.1'], 新增入账 ['ch19 §0', 'ch04 §4.3.2', 'ch02 §2.4.1', 'ch16 §16.1.1']",
+            "elapsed_ms": 22.32
+          },
+          {
+            "round": 0,
+            "step": "Step2_CrossRef",
+            "tool": "follow_crossref",
+            "args": {
+              "section_id": "ch19 §0"
+            },
+            "summary": "沿引用图谱展开 ['ch18 §18.5'], 新增 ['ch18 §18.5']",
+            "elapsed_ms": 24.63
+          },
+          {
+            "round": 0,
+            "step": "Step2_CrossRef",
+            "tool": "follow_crossref",
+            "args": {
+              "section_id": "ch10 §10.1.1"
+            },
+            "summary": "沿引用图谱展开 ['ch09 §9.2.2'], 新增 ['ch09 §9.2.2']",
+            "elapsed_ms": 25.25
+          },
+          {
+            "round": 0,
+            "step": "Step3_Synthesize",
+            "tool": "synthesizer_llm",
+            "args": {
+              "evidence_used": 7
+            },
+            "summary": "生成草稿 (173 字符)",
+            "elapsed_ms": 711.43
+          },
+          {
+            "round": 0,
+            "step": "Step4_Verify",
+            "tool": "two_stage_verifier",
+            "args": {
+              "can_retry": true
+            },
+            "summary": "decision=ABSTAIN | 证据仅含第19章导言，未提及DeepSeek-R1或GRPO，草稿正确指出依据不足，未编造内容。",
+            "elapsed_ms": 1655.45
+          }
+        ]
+      }
+    }
+  }
+]

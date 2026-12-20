@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -21,12 +22,14 @@ class LLMUsage:
     prompt_tokens: int = 0
     completion_tokens: int = 0
     elapsed_sec: float = 0.0
+    _lock: threading.Lock = field(default_factory=threading.Lock, repr=False, compare=False)
 
     def add(self, prompt_t: int, comp_t: int, dt: float) -> None:
-        self.calls += 1
-        self.prompt_tokens += int(prompt_t)
-        self.completion_tokens += int(comp_t)
-        self.elapsed_sec += float(dt)
+        with self._lock:
+            self.calls += 1
+            self.prompt_tokens += int(prompt_t)
+            self.completion_tokens += int(comp_t)
+            self.elapsed_sec += float(dt)
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -121,6 +124,8 @@ class OpenAICompatClient:
         }
         if json_mode:
             payload["response_format"] = {"type": "json_object"}
+        if self.config.disable_thinking and "deepseek" in self.config.base_url.lower():
+            payload["thinking"] = {"type": "disabled"}
 
         headers = {
             "Content-Type": "application/json",
@@ -139,13 +144,17 @@ class OpenAICompatClient:
                 dt = time.perf_counter() - t0
                 choice = body["choices"][0]
                 msg = choice.get("message", {})
-                content = msg.get("content") or ""
+                content = (msg.get("content") or "").strip()
                 usage_obj = body.get("usage") or {}
                 pt = int(usage_obj.get("prompt_tokens", 0))
                 ct = int(usage_obj.get("completion_tokens", 0))
                 self.usage.add(pt, ct, dt)
+                # Guard against reasoning-model truncation exhausting max_tokens before emitting content
+                if not content and choice.get("finish_reason") == "length" and payload["max_tokens"] < 2400:
+                    payload["max_tokens"] = 2400
+                    continue
                 return ChatResult(
-                    content=content.strip(),
+                    content=content,
                     prompt_tokens=pt,
                     completion_tokens=ct,
                     elapsed_sec=dt,
@@ -157,7 +166,11 @@ class OpenAICompatClient:
                     err_body = exc.read().decode("utf-8", errors="ignore")[:400]
                 except Exception:  # noqa: BLE001
                     pass
-                # Some compatible providers reject response_format=json_object -> auto fallback once
+                # Auto-strip provider-specific optional fields on HTTP 400
+                if exc.code == 400 and "thinking" in payload:
+                    payload.pop("thinking", None)
+                    last_err = RuntimeError(f"HTTP {exc.code}: {err_body}")
+                    continue
                 if json_mode and exc.code == 400 and "response_format" in payload:
                     payload.pop("response_format", None)
                     last_err = RuntimeError(f"HTTP {exc.code}: {err_body}")
