@@ -10,6 +10,7 @@
 |---|---|---|---|
 | **AI 编程助手** | Antigravity / Claude & Gemini 辅助编程环境 | 架构讨论、Python 代码模块编写（`src/`）、72 题评测集初稿整理、结果图绘制脚本与报告结构草拟 | 所有关键逻辑均经本地离线单元测试（`src/test_suite.py`）、原手册 `6baec81` 逐条校验及实跑日志核查，不以 AI 生成替代真实运行验证 |
 | **被测语言模型后端** | OpenAI 兼容协议（实验采用 `deepseek-flash`，`temperature=0.0`，禁用隐式长思考模式以保证跨系统公平对照） | 作为 `B1_DirectLLM`、`B2_NaiveRAG`、`Ours_VerifyAgent` 与消融组的统一推理后端 | 仅允许在 `Projects/.env`（已 `.gitignore`）中配置凭证，严禁提交密钥；所有检索、跨章展开、AST 算例计算与评测打分均为本地确定性代码，不使用 LLM 充当评测裁判 |
+| **演示视频旁白合成** | Microsoft Edge Neural TTS（`edge-tts`，`zh-CN-YunjianNeural`）+ `ffmpeg` 合成 | 用于 `Projects/video.mp4` 的中文旁白配音（因宿舍环境不具备安静录音条件） | 口播脚本、图表数据与中间 59 秒真实运行日志均经本人核验；演示画面对应 2026-12-25 本地真实执行 `python -m src.cli --demo` 的原始返回与耗时，未做任何数值修饰 |
 
 ---
 
